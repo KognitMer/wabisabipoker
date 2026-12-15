@@ -30,51 +30,24 @@ window.WS_DATOS = {
      - El próximo evento por fecha es el que sale en la portada.
      --------------------------------------------------------------- */
   eventos: [
-    { nombre: "[Torneo en vivo de ejemplo]", ciudad: "Bangkok", pais: "Tailandia", lat: 13.75, lon: 100.5,
-      inicio: "2026-12-14T08:00:00-03:00", fin: "2026-12-20T23:00:00-03:00", enVivo: true,
-      formato: "[Formato o serie]", descripcion: "[Una línea sobre el evento.]", link: "" },
-
-    { nombre: "[Nombre del torneo]", ciudad: "Barcelona", pais: "España", lat: 41.39, lon: 2.17,
+    /* Ejemplo: copialo sin las marcas de comentario y completalo:
+    { nombre: "Nombre del torneo", ciudad: "Barcelona", pais: "España", lat: 41.39, lon: 2.17,
       inicio: "2027-01-10T14:00:00-03:00", fin: "2027-01-16T23:00:00-03:00",
-      formato: "[Formato o serie]",
-      descripcion: "[Una línea sobre el evento: formato, premios, por qué vale la pena seguirlo.]", link: "" },
-
-    { nombre: "[Nombre del torneo]", ciudad: "Las Vegas", pais: "Estados Unidos", lat: 36.17, lon: -115.14,
-      inicio: "2027-02-03T16:00:00-03:00", fin: "2027-02-10T23:00:00-03:00",
-      formato: "[Formato o serie]", descripcion: "[Una línea sobre el evento.]", link: "" },
-
-    { nombre: "[Nombre del torneo]", ciudad: "Montreal", pais: "Canadá", lat: 45.5, lon: -73.57,
-      inicio: "2027-02-20T15:00:00-03:00", fin: "2027-02-25T23:00:00-03:00",
-      formato: "[Formato o serie]", descripcion: "[Una línea sobre el evento.]", link: "" },
-
-    { nombre: "[Nombre del torneo]", ciudad: "Punta del Este", pais: "Uruguay", lat: -34.96, lon: -54.95,
-      inicio: "2027-03-12T18:00:00-03:00", fin: "2027-03-15T23:00:00-03:00",
-      formato: "[Formato o serie]", descripcion: "[Una línea sobre el evento.]", link: "" },
-
-    { nombre: "[Nombre del torneo]", ciudad: "Londres", pais: "Reino Unido", lat: 51.5, lon: -0.12,
-      inicio: "2027-04-05T12:00:00-03:00", fin: "2027-04-09T23:00:00-03:00",
-      formato: "[Formato o serie]", descripcion: "[Una línea sobre el evento.]", link: "" }
+      formato: "Formato o serie", descripcion: "Una línea sobre el evento.", link: "https://..." },
+    */
   ],
 
   /* ---------------------------------------------------------------
      NOTAS (Noticias, Entrevistas y River)
      - Cada nota: titulo, fecha ("DD/MM/AAAA"), minutos de lectura y url
-       (la página de la nota; si todavía no existe, dejala vacía "").
+       (la página de la nota, dentro de la carpeta notas).
+     - foto (opcional): imagen redonda de la nota, por ejemplo "/img/maria.jpg".
      - La más nueva va primero.
+     - Si una lista está vacía, el sitio muestra un aviso en el mismo estilo.
      --------------------------------------------------------------- */
-  noticias: [
-    { titulo: "[Título de la nota]", fecha: "DD/MM/AAAA", minutos: 3, url: "" },
-    { titulo: "[Título de la nota]", fecha: "DD/MM/AAAA", minutos: 3, url: "" },
-    { titulo: "[Título de la nota]", fecha: "DD/MM/AAAA", minutos: 3, url: "" }
-  ],
-  entrevistas: [
-    { titulo: "[Título de la nota]", fecha: "DD/MM/AAAA", minutos: 3, url: "" },
-    { titulo: "[Título de la nota]", fecha: "DD/MM/AAAA", minutos: 3, url: "" },
-    { titulo: "[Título de la nota]", fecha: "DD/MM/AAAA", minutos: 3, url: "" }
-  ],
+  noticias: [],
+  entrevistas: [],
   river: [
-    { titulo: "Hola, soy María", fecha: "DD/MM/AAAA", minutos: 2, url: "/notas/hola-soy-maria.html", primera: true },
-    { titulo: "[Título de la nota]", fecha: "DD/MM/AAAA", minutos: 3, url: "" },
-    { titulo: "[Título de la nota]", fecha: "DD/MM/AAAA", minutos: 3, url: "" }
+    { titulo: "Hola, soy María", fecha: "15/12/2026", minutos: 2, url: "/notas/hola-soy-maria.html", foto: "/img/maria.jpg", primera: true }
   ]
 };

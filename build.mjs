@@ -87,23 +87,24 @@ pagina({
   desc: 'Noticias de poker, entrevistas y eventos para seguir, y River, la sección libre de María (MER) desde Uruguay.',
   ld: [sitioLD],
   cuerpo: `<h1 class="solo-lectores">WABI SABI POKER, el blog de poker de María</h1>
-<section class="hero${h.der ? ' der' : ''}" id="hero">
-  <div class="hero-stage">
-    <svg viewBox="0 0 1280 459" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapamundi con lupas sobre los eventos en vivo y el próximo evento"><image href="/img/mapa.svg" width="1280" height="459"/></svg>
-    <div class="hero-shade"></div>
-    <svg viewBox="0 0 1280 459" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs><clipPath id="lupaClip"><circle r="92"/></clipPath><clipPath id="lupaLive"><circle r="44"/></clipPath></defs>
-      <g id="lupas">${h.lupas}</g>
-    </svg>
-  </div>
+<section class="hero" id="hero">
   <div class="wrap hero-inner">
-    <div class="hero-text">
+    <div class="hero-col">
       <span class="chip" id="hero-chip">${esc(h.chip)}</span>
       <h2 class="hero-titulo" id="hero-titulo">${esc(h.titulo)}</h2>
+    </div>
+    <div class="hero-col hero-text">
       <span class="hero-meta" id="hero-meta">${esc(h.meta)}</span>
       <p id="hero-desc">${esc(h.desc)}</p>
       <a class="boton" href="/eventos.html" target="_blank" rel="noopener">Ver calendario de eventos →</a>
     </div>
+  </div>
+  <div class="hero-stage">
+    <svg viewBox="0 0 1280 550" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapamundi con lupas sobre los eventos en vivo y el próximo evento"><image href="/img/mapa.svg" width="1280" height="550"/></svg>
+    <svg viewBox="0 0 1280 550" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><clipPath id="lupaClip"><circle r="92"/></clipPath><clipPath id="lupaLive"><circle r="44"/></clipPath></defs>
+      <g id="lupas">${h.lupas}</g>
+    </svg>
   </div>
 </section>
 <div class="palos" aria-hidden="true">
