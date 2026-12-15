@@ -46,7 +46,7 @@
     return '<g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') scale(.8)">' +
       '<line x1="67" y1="67" x2="142" y2="142" stroke="#0a4659" stroke-opacity="0.55" stroke-width="31" stroke-linecap="round"/>' +
       '<line x1="67" y1="67" x2="142" y2="142" stroke="#ffd36a" stroke-width="25" stroke-linecap="round"/>' +
-      '<g clip-path="url(#lupaClip)"><rect x="-92" y="-92" width="184" height="61.3" fill="#3f9b4b"/><rect x="-92" y="-30.7" width="184" height="61.8" fill="#ffd36a"/><rect x="-92" y="30.7" width="184" height="62.3" fill="#d8352a"/></g>' +
+      '<circle r="92" fill="#fdf6e6" fill-opacity="0.92"/><path d="M0 -30C18 -8 34 4 34 18C34 30 22 36 12 32C15 40 17 46 20 52L-20 52C-17 46 -15 40 -12 32C-22 36 -34 30 -34 18C-34 4 -18 -8 0 -30Z" fill="#0a2f3c" transform="translate(0 -4) scale(1.15)"/>' +
       '<circle r="92" fill="none" stroke="#ffd36a" stroke-width="14"/><circle r="101" fill="none" stroke="#0a4659" stroke-opacity="0.5" stroke-width="2"/>' +
       '<path d="M-57 -28A64 64 0 0 1 -18 -61" fill="none" stroke="#fdf6e6" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>' +
       '<g class="lupa-etq">' + rect + ' text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#0a2f3c">PRÓXIMO EN VIVO</text></g></g>';
@@ -58,7 +58,7 @@
       '<circle class="ws-ping" r="50" fill="none" stroke="#f2733f" stroke-width="6"/>' +
       '<line x1="33" y1="33" x2="69" y2="69" stroke="#0a4659" stroke-opacity="0.55" stroke-width="18" stroke-linecap="round"/>' +
       '<line x1="33" y1="33" x2="69" y2="69" stroke="#f2733f" stroke-width="12" stroke-linecap="round"/>' +
-      '<g clip-path="url(#lupaLive)"><rect x="-44" y="-44" width="88" height="29.3" fill="#2a5db0"/><rect x="-44" y="-14.7" width="88" height="29.8" fill="#fdf6e6"/><rect x="-44" y="14.7" width="88" height="30.3" fill="#d8352a"/></g>' +
+      '<circle r="44" fill="#fdf6e6" fill-opacity="0.92"/><path d="M0 -30C18 -8 34 4 34 18C34 30 22 36 12 32C15 40 17 46 20 52L-20 52C-17 46 -15 40 -12 32C-22 36 -34 30 -34 18C-34 4 -18 -8 0 -30Z" fill="#f2733f" transform="translate(0 -2) scale(.55)"/>' +
       '<circle r="44" fill="none" stroke="#f2733f" stroke-width="7"/><circle r="49" fill="none" stroke="#0a4659" stroke-opacity="0.5" stroke-width="2"/>' +
       '<path d="M-27 -13A31 31 0 0 1 -9 -29" fill="none" stroke="#fdf6e6" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round"/>' +
       '<g class="ws-blink lupa-etq">' + rect + ' text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#0a2f3c">EN VIVO AHORA</text></g></g>';
