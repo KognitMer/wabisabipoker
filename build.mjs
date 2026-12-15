@@ -117,7 +117,7 @@ pagina({
   <section class="kognit">
     <b>KOGNIT</b>
     <span>Mente y rendimiento para jugadores: la app en la que estoy trabajando.</span>
-    <a href="#">Conocer Kognit →</a>
+    <a href="https://kognit.in" target="_blank" rel="noopener">Conocer Kognit →</a>
   </section>
 </main>`
 });
