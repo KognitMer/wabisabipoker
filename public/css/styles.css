@@ -63,6 +63,8 @@ nav a[aria-current="page"]{background:var(--oro);color:var(--tinta)}
 .salas{margin-top:28px;background:var(--crema);color:var(--hondo);border-radius:16px;padding:26px 34px}
 .salas h2{font-family:'Stardos Stencil',serif;font-size:26px;margin:0 0 14px}
 .salas-links{display:flex;flex-wrap:wrap;gap:12px}
+.salas-links a img{display:block;height:30px;width:auto}
+.salas-links a:has(img){background:#fff;border:2px solid var(--hondo);padding:0 20px;min-height:56px}
 .salas-links a{background:var(--hondo);color:var(--oro);font-weight:600;font-size:16px;min-height:44px;padding:0 22px;border-radius:999px;display:flex;align-items:center;text-decoration:none}
 .salas{overflow:hidden}
 .cinta{margin:24px -34px -26px;background:var(--oro);color:var(--tinta);overflow:hidden;white-space:nowrap;padding:11px 0;font-size:13px;font-weight:700;letter-spacing:1.6px}
