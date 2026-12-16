@@ -94,9 +94,15 @@
       '<g class="lupa-etq">' + rect + ' text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="1" fill="#0a2f3c">' + txt + '</text></g></g></a>';
   }
 
+  /* Latinoamérica tiene prioridad en el titular y en las lupas de la portada */
+  var LATAM = ['argentina','uruguay','chile','brasil','paraguay','bolivia','peru','colombia','ecuador','venezuela','mexico','panama','costa rica','republica dominicana','guatemala','el salvador','honduras','nicaragua','cuba','puerto rico'];
+  function esLatam(x) { return LATAM.indexOf(clave(x.e.pais)) >= 0; }
+  function primeroLatam(lista) { return lista.filter(esLatam)[0] || lista[0]; }
+
   /* Datos de la portada: texto del héroe y lupas */
   function hero(D, ahora) {
-    var o = ordenar(D, ahora), prox = o.prog[0], vivo = o.vivos[0], ev = prox || vivo;
+    var o = ordenar(D, ahora), prox = primeroLatam(o.prog), vivo = primeroLatam(o.vivos);
+    var ev = (vivo && esLatam(vivo)) ? vivo : (prox && esLatam(prox)) ? prox : (prox || vivo);
     var r = { chip: 'PRÓXIMAMENTE', titulo: 'Nuevo evento en camino', meta: '', desc: 'Todavía no hay un evento cargado. Pronto vuelvo con el calendario.', lupas: '', der: false };
     if (ev) {
       var p = partes(ev.e.inicio);
@@ -106,6 +112,8 @@
       r.desc = ev.e.descripcion || '';
     }
     var xs = [];
+    /* si los dos eventos caen casi en el mismo punto del mapa, se muestra solo el principal */
+    if (prox && vivo) { var pa = proyectar(prox.e.lon, prox.e.lat), pb = proyectar(vivo.e.lon, vivo.e.lat); if (Math.hypot(pa[0] - pb[0], pa[1] - pb[1]) < 160) { if (ev === vivo) prox = null; else vivo = null; } }
     if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, 'PRÓXIMO · ' + prox.e.ciudad); xs.push(a[0]); }
     if (vivo) { var b = proyectar(vivo.e.lon, vivo.e.lat); b[1] = Math.max(52, b[1]); r.lupas += lupaVivo(b[0], b[1], vivo.e.pais, 'EN VIVO · ' + vivo.e.ciudad); if (!prox) xs.push(b[0]); }
     r.der = xs.length > 0 && xs[0] < 600;
