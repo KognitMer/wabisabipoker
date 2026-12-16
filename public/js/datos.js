@@ -30,6 +30,9 @@ window.WS_DATOS = {
      - El próximo evento por fecha es el que sale en la portada.
      --------------------------------------------------------------- */
   eventos: [
+    { nombre: "WSOP Paradise", ciudad: "Nasáu", pais: "Bahamas", lat: 25.07, lon: -77.40,
+      inicio: "2026-12-10T12:00:00-03:00", fin: "2026-12-18T23:00:00-03:00",
+      formato: "World Series of Poker · Baha Mar", descripcion: "Super Main Event de 26.000 dólares desde el 10 de diciembre; la fecha de cierre es la de la serie, que termina el 18.", link: "https://www.wsop.com/news/super-main-event-underway-at-wsop-paradise-2026/" },
     { nombre: "WPT World Championship", ciudad: "Las Vegas", pais: "Estados Unidos", lat: 36.13, lon: -115.17,
       inicio: "2026-12-13T12:00:00-03:00", fin: "2026-12-20T23:00:00-03:00",
       formato: "World Poker Tour · Wynn Las Vegas", descripcion: "Main Event de 10.400 dólares con 1 millón agregado, dentro del festival que va del 27 de noviembre al 21 de diciembre.", link: "https://www.cardplayer.com/?p=1747756" },

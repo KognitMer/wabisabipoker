@@ -55,8 +55,9 @@ window.WS_I18N = {
       salas: { h2: 'Poker rooms I recommend', cinta: 'ADULTS ONLY (18+) · PLAY RESPONSIBLY · REFERRAL LINKS · ' }
     },
     paises: { 'estados unidos': 'United States', 'taiwan': 'Taiwan', 'camboya': 'Cambodia', 'francia': 'France', 'monaco': 'Monaco', 'belgica': 'Belgium', 'espana': 'Spain', 'republica checa': 'Czech Republic' },
-    ciudades: { 'Taipéi': 'Taipei', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte Carlo', 'San Julián': 'St. Julian’s', 'Praga': 'Prague' },
+    ciudades: { 'Nasáu': 'Nassau', 'Taipéi': 'Taipei', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte Carlo', 'San Julián': 'St. Julian’s', 'Praga': 'Prague' },
     eventos: {
+      'WSOP Paradise': { descripcion: 'US$26,000 Super Main Event from 10 December; the closing date is that of the series, which ends on the 18th.' },
       'WPT World Championship': { descripcion: 'US$10,400 Main Event with $1 million added, part of the festival running from 27 November to 21 December.' },
       'Circuito Argentino de Poker · Gran Final (Fecha 8)': { nombre: 'Argentine Poker Circuit · Grand Final (Leg 8)', formato: 'Argentine Poker Circuit · City Center Rosario', descripcion: 'Grand final of the Argentine Poker Circuit. The US$500 Main Event starts on 15 December; the dates shown are those of the festival, which ends on the 20th.' },
       'WPT Prime Taiwan Championship': { descripcion: 'Championship with $1 million guaranteed, part of the festival from 2 to 11 January.' },
@@ -97,8 +98,9 @@ window.WS_I18N = {
       salas: { h2: 'Salles de poker que je recommande', cinta: 'RÉSERVÉ AUX MAJEURS (18+) · JOUEZ AVEC MODÉRATION · LIENS DE PARRAINAGE · ' }
     },
     paises: { 'estados unidos': 'États-Unis', 'argentina': 'Argentine', 'taiwan': 'Taïwan', 'camboya': 'Cambodge', 'francia': 'France', 'monaco': 'Monaco', 'belgica': 'Belgique', 'espana': 'Espagne', 'malta': 'Malte', 'republica checa': 'République tchèque' },
-    ciudades: { 'Taipéi': 'Taipei', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte-Carlo', 'San Julián': 'Saint-Julien', 'Praga': 'Prague' },
+    ciudades: { 'Nasáu': 'Nassau', 'Taipéi': 'Taipei', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte-Carlo', 'San Julián': 'Saint-Julien', 'Praga': 'Prague' },
     eventos: {
+      'WSOP Paradise': { descripcion: 'Super Main Event à 26 000 $ à partir du 10 décembre ; la date de fin est celle de la série, qui se termine le 18.' },
       'WPT World Championship': { descripcion: 'Main Event à 10 400 $ avec 1 million ajouté, dans le cadre du festival qui court du 27 novembre au 21 décembre.' },
       'Circuito Argentino de Poker · Gran Final (Fecha 8)': { nombre: 'Circuit argentin de poker · Grande finale (étape 8)', formato: 'Circuit argentin de poker · City Center Rosario', descripcion: 'Grande finale du Circuit argentin de poker. Le Main Event à 500 $ commence le 15 décembre ; les dates indiquées sont celles du festival, qui se termine le 20.' },
       'WPT Prime Taiwan Championship': { descripcion: 'Championnat avec 1 million de dollars garantis, dans le cadre du festival du 2 au 11 janvier.' },
@@ -139,8 +141,9 @@ window.WS_I18N = {
       salas: { h2: 'Salas de poker que eu recomendo', cinta: 'SOMENTE MAIORES DE 18 · JOGUE COM RESPONSABILIDADE · LINKS DE INDICAÇÃO · ' }
     },
     paises: { 'camboya': 'Camboja', 'francia': 'França', 'uruguay': 'Uruguai', 'monaco': 'Mônaco', 'belgica': 'Bélgica', 'espana': 'Espanha', 'republica checa': 'República Tcheca' },
-    ciudades: { 'Taipéi': 'Taipé', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte Carlo', 'San Julián': 'São Julião', 'Praga': 'Praga' },
+    ciudades: { 'Nasáu': 'Nassau', 'Taipéi': 'Taipé', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte Carlo', 'San Julián': 'São Julião', 'Praga': 'Praga' },
     eventos: {
+      'WSOP Paradise': { descripcion: 'Super Main Event de US$ 26.000 a partir de 10 de dezembro; a data de encerramento é a da série, que termina no dia 18.' },
       'WPT World Championship': { descripcion: 'Main Event de US$ 10.400 com 1 milhão adicionado, dentro do festival que vai de 27 de novembro a 21 de dezembro.' },
       'Circuito Argentino de Poker · Gran Final (Fecha 8)': { nombre: 'Circuito Argentino de Poker · Grande Final (Etapa 8)', formato: 'Circuito Argentino de Poker · City Center Rosario', descripcion: 'Grande final do Circuito Argentino de Poker. O Main Event de US$ 500 começa em 15 de dezembro; as datas são as do festival, que termina no dia 20.' },
       'WPT Prime Taiwan Championship': { descripcion: 'Campeonato com 1 milhão de dólares garantidos, dentro do festival de 2 a 11 de janeiro.' },
