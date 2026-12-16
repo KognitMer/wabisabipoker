@@ -60,6 +60,11 @@ nav a[aria-current="page"]{background:var(--oro);color:var(--tinta)}
 .kognit{margin-top:56px;background:var(--hondo);border:2px solid var(--oro);border-radius:16px;padding:26px 34px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px}
 .kognit b{font-family:'Stardos Stencil',serif;font-size:30px;letter-spacing:1px;color:var(--oro)}
 .kognit span{flex:1 1 300px;font-size:17px;line-height:1.5}
+.salas{margin-top:28px;background:var(--crema);color:var(--hondo);border-radius:16px;padding:26px 34px}
+.salas h2{font-family:'Stardos Stencil',serif;font-size:26px;margin:0 0 14px}
+.salas-links{display:flex;flex-wrap:wrap;gap:12px}
+.salas-links a{background:var(--hondo);color:var(--oro);font-weight:600;font-size:16px;min-height:44px;padding:0 22px;border-radius:999px;display:flex;align-items:center;text-decoration:none}
+.salas-nota{margin:14px 0 0;font-size:13px;line-height:1.5;opacity:.8}
 .kognit a{color:var(--oro);font-weight:600;font-size:16px;min-height:44px;display:flex;align-items:center;text-decoration:underline}
 
 /* Páginas de sección */

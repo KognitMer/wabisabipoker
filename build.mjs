@@ -119,6 +119,11 @@ pagina({
     <span>Mente y rendimiento para jugadores: la app en la que estoy trabajando.</span>
     <a href="https://kognit.in" target="_blank" rel="noopener">Conocer Kognit →</a>
   </section>
+  <section class="salas">
+    <h2>Salas de poker que recomiendo</h2>
+    <div class="salas-links">${(D.salas || []).map((x) => `<a href="${R.esc(x.url)}" target="_blank" rel="sponsored noopener">${R.esc(x.nombre)}</a>`).join('')}</div>
+    <p class="salas-nota">Son enlaces de referido: si te registrás desde acá, puedo recibir una comisión sin costo para vos. Solo mayores de 18. Jugá con responsabilidad.</p>
+  </section>
 </main>`
 });
 

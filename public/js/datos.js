@@ -81,6 +81,12 @@ window.WS_DATOS = {
      - La más nueva va primero.
      - Si una lista está vacía, el sitio muestra un aviso en el mismo estilo.
      --------------------------------------------------------------- */
+  /* Salas de poker recomendadas (enlaces de referido). Para agregar o sacar una, editá esta lista. */
+  salas: [
+    { nombre: "CoinPoker", url: "https://play.coinpoker.com/register?refer_by=RVNQSVJBWjQ5TTdRDQ==" },
+    { nombre: "GG Poker", url: "https://join.ggpass.com?qtag1=RFGG9092799&lang=en&brand-id=GGPCOM" },
+    { nombre: "KK Poker", url: "https://kkpoker.club/AA88KK" }
+  ],
   noticias: [
     { titulo: "Me presento", fecha: "15/12/2026", minutos: 2, url: "/notas/conoce-a-vigia.html", foto: "/img/vigia-avatar.png" }
   ],
