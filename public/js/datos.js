@@ -97,6 +97,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Kabrhel, Mercier y Negreanu, la pelea que se comió el WSOP Paradise", fecha: "15/12/2026", minutos: 4, url: "/notas/kabrhel-mercier-negreanu-paradise.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Me presento", fecha: "15/12/2026", minutos: 2, url: "/notas/conoce-a-vigia.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Papo MC lo hizo de nuevo!", fecha: "01/10/2026", minutos: 2, url: "/notas/papo-mc-lo-hizo-de-nuevo.html", foto: "/img/noticias/papo-mc.jpg" }
   ],
