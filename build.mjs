@@ -24,6 +24,24 @@ const real = (t) => t && !String(t).trim().startsWith('[');
 fs.rmSync('dist', { recursive: true, force: true });
 fs.cpSync('public', 'dist', { recursive: true });
 
+/* Notas traducidas: cada archivo notas/<idioma>/*.html se registra solo (título para las listas),
+   también en el js que usa el navegador. */
+const leerNota = (archivo) => {
+  const txt = fs.readFileSync(archivo, 'utf8');
+  const m = txt.match(/^<!--(\{.*?\})-->\s*/s);
+  return { meta: m ? JSON.parse(m[1]) : { titulo: path.basename(archivo), descripcion: '' }, cuerpo: m ? txt.slice(m[0].length) : txt };
+};
+const archivos = (lg) => {
+  const dir = lg === 'es' ? 'notas' : path.join('notas', lg);
+  return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.html')) : [];
+};
+let extraJs = '';
+for (const l of ['en', 'fr', 'pt']) {
+  for (const f of archivos(l)) I[l].notas['/notas/' + f] = { titulo: leerNota(path.join('notas', l, f)).meta.titulo };
+  extraJs += `\nwindow.WS_I18N.${l}.notas = ${JSON.stringify(I[l].notas)};`;
+}
+fs.appendFileSync('dist/js/idiomas.js', extraJs + '\n');
+
 const nav = (lg, act, alts, fallback) => {
   const u = X[lg].ui, pre = X[lg].pre;
   const links = SECC.map((k) => `<a href="${pre}/${k}.html"${k === act ? ' aria-current="page"' : ''}>${esc(u.nav[k])}</a>`).join('');
@@ -180,15 +198,6 @@ for (const lg of LANGS) {
 /* Notas individuales: notas/*.html (español) y notas/<idioma>/*.html (traducidas).
    La primera línea de cada archivo trae sus datos en JSON. */
 fs.mkdirSync('notas', { recursive: true });
-const leerNota = (archivo) => {
-  const txt = fs.readFileSync(archivo, 'utf8');
-  const m = txt.match(/^<!--(\{.*?\})-->\s*/s);
-  return { meta: m ? JSON.parse(m[1]) : { titulo: path.basename(archivo), descripcion: '' }, cuerpo: m ? txt.slice(m[0].length) : txt };
-};
-const archivos = (lg) => {
-  const dir = lg === 'es' ? 'notas' : path.join('notas', lg);
-  return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.html')) : [];
-};
 const hay = {}; // hay[slug] = idiomas con esa nota
 for (const lg of LANGS) for (const f of archivos(lg)) (hay[f] = hay[f] || []).push(lg);
 for (const [f, ls] of Object.entries(hay)) if (!ls.includes('es')) console.warn(`Aviso: ${f} está traducida pero no existe la nota en español.`);
