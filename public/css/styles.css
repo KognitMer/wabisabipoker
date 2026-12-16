@@ -111,6 +111,7 @@ nav a[aria-current="page"]{background:var(--oro);color:var(--tinta)}
 .nota .datos span.min{font-size:15px;color:var(--tinta2)}
 .nota h1{margin:0;font-family:'Stardos Stencil',serif;font-weight:700;font-size:clamp(36px,7vw,52px);line-height:1.1}
 .nota p{margin:0;font-size:20px;line-height:1.75}
+.nota p.fuentes{font-size:15px;line-height:1.6}
 .nota a{color:var(--tinta);font-weight:600;text-decoration:underline}
 .nota a.volver{align-self:flex-start;min-height:44px;display:flex;align-items:center;font-size:16px}
 
