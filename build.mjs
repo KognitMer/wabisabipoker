@@ -198,15 +198,15 @@ for (const lg of LANGS) {
 /* Etiquetas y banderitas: se cargan solo en la primera línea de la nota en español y valen para todos los idiomas.
    "etiquetas": ["WSOP Paradise 2026"]   "banderas": { "Juan Bologna": "argentina" } */
 const TXT = {
-  es: { mas: 'Más sobre este tema', temas: 'Temas', desc: 'Todas las notas sobre', paises: {} },
-  en: { mas: 'More on this', temas: 'Topics', desc: 'All posts about', paises: { 'argentina': 'Argentina', 'brasil': 'Brazil', 'canada': 'Canada', 'bulgaria': 'Bulgaria', 'georgia': 'Georgia', 'libano': 'Lebanon', 'reino unido': 'United Kingdom', 'irlanda': 'Ireland', 'estados unidos': 'United States', 'republica checa': 'Czechia' } },
-  fr: { mas: 'À lire aussi', temas: 'Sujets', desc: 'Tous les articles sur', paises: { 'argentina': 'Argentine', 'brasil': 'Brésil', 'canada': 'Canada', 'bulgaria': 'Bulgarie', 'georgia': 'Géorgie', 'libano': 'Liban', 'reino unido': 'Royaume-Uni', 'irlanda': 'Irlande', 'estados unidos': 'États-Unis', 'republica checa': 'Tchéquie' } },
-  pt: { mas: 'Mais sobre este assunto', temas: 'Assuntos', desc: 'Todas as matérias sobre', paises: { 'argentina': 'Argentina', 'brasil': 'Brasil', 'canada': 'Canadá', 'bulgaria': 'Bulgária', 'georgia': 'Geórgia', 'libano': 'Líbano', 'reino unido': 'Reino Unido', 'irlanda': 'Irlanda', 'estados unidos': 'Estados Unidos', 'republica checa': 'Tchéquia' } }
+  es: { mas: 'Más sobre este tema', temas: 'Temas', desc: 'Todas las notas sobre', vacio: 'Todavía no hay noticias de este evento.', paises: {} },
+  en: { mas: 'More on this', temas: 'Topics', desc: 'All posts about', vacio: 'No news about this event yet.', paises: { 'argentina': 'Argentina', 'brasil': 'Brazil', 'canada': 'Canada', 'bulgaria': 'Bulgaria', 'georgia': 'Georgia', 'libano': 'Lebanon', 'reino unido': 'United Kingdom', 'irlanda': 'Ireland', 'estados unidos': 'United States', 'republica checa': 'Czechia' } },
+  fr: { mas: 'À lire aussi', temas: 'Sujets', desc: 'Tous les articles sur', vacio: 'Pas encore d’actualités sur cet événement.', paises: { 'argentina': 'Argentine', 'brasil': 'Brésil', 'canada': 'Canada', 'bulgaria': 'Bulgarie', 'georgia': 'Géorgie', 'libano': 'Liban', 'reino unido': 'Royaume-Uni', 'irlanda': 'Irlande', 'estados unidos': 'États-Unis', 'republica checa': 'Tchéquie' } },
+  pt: { mas: 'Mais sobre este assunto', temas: 'Assuntos', desc: 'Todas as matérias sobre', vacio: 'Ainda não há notícias deste evento.', paises: { 'argentina': 'Argentina', 'brasil': 'Brasil', 'canada': 'Canadá', 'bulgaria': 'Bulgária', 'georgia': 'Geórgia', 'libano': 'Líbano', 'reino unido': 'Reino Unido', 'irlanda': 'Irlanda', 'estados unidos': 'Estados Unidos', 'republica checa': 'Tchéquia' } }
 };
 const PAIS_ES = { 'canada': 'Canadá', 'libano': 'Líbano', 'brasil': 'Brasil', 'reino unido': 'Reino Unido', 'estados unidos': 'Estados Unidos', 'republica checa': 'República Checa' };
 const TEMAS_TR = { 'Personas detrás de las cartas': { en: 'The people behind the cards', fr: 'Les personnes derrière les cartes', pt: 'As pessoas por trás das cartas' } };
 const nombreTema = (n, lg) => (TEMAS_TR[n] && TEMAS_TR[n][lg]) || n;
-const slugTema = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slugTema = R.slugTema;
 const metas = {}, temas = {};
 const publicadas = new Set(['noticias', 'entrevistas', 'river'].flatMap((k) => D[k].map((n) => path.basename(n.url))));
 for (const f of archivos('es')) {
@@ -214,6 +214,9 @@ for (const f of archivos('es')) {
   if (!publicadas.has(f)) continue;
   for (const n of metas[f].etiquetas || []) (temas[slugTema(n)] ||= { nombre: n, archivos: [] }).archivos.push(f);
 }
+
+/* Cada evento tiene su página de noticias (a donde lleva la lupa en vivo), aunque todavía esté vacía */
+for (const e of D.eventos) temas[slugTema(R.temaEvento(e))] ||= { nombre: R.temaEvento(e), archivos: [] };
 
 /* Pone la banderita después de la primera vez que aparece cada nombre en el texto (no en títulos ni enlaces) */
 function conBanderas(cuerpo, banderas, lg) {
@@ -289,7 +292,7 @@ for (const lg of LANGS) {
       lg, ruta, pag: 'etiqueta',
       titulo: `${nombre} · WABI SABI POKER`, desc: `${t.desc} ${nombre}.`,
       cuerpo: `<section class="titulo-pagina"><div class="wrap"><h1>${esc(nombre)}</h1><p>${esc(t.desc)} ${esc(nombre)}.</p></div></section>
-<main class="wrap"><div class="lista">${lista.join('')}</div></main>`
+<main class="wrap"><div class="lista">${lista.join('') || `<div class="vacio"><p>${esc(t.vacio)} <a href="${x.pre}/eventos.html">${esc(x.ui.btnCal)}</a></p></div>`}</div></main>`
     });
   }
 }

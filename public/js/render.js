@@ -78,6 +78,10 @@
     return '<g transform="scale(' + k + ')">' + f() + '</g>';
   }
 
+  /* Etiqueta de un evento: su campo "etiqueta" o, si no tiene, el nombre hasta el "·" más el año (ej. "WPT World Championship 2026") */
+  function temaEvento(e) { return e.etiqueta || String(e.nombre).split(' · ')[0] + ' ' + String(e.inicio).slice(0, 4); }
+  function slugTema(s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+
   function lupaGrande(x, y, pais, X, nombre) {
     var abajo = y < 120, txt = esc(String(nombre || 'PRÓXIMO EN VIVO').toUpperCase()), w = Math.round(txt.length * 8.8 + 28);
     var rect = abajo ? '<rect x="' + (-w / 2) + '" y="110" width="' + w + '" height="26" rx="4" fill="#ffd36a"/><text x="0" y="128"' : '<rect x="' + (-w / 2) + '" y="-132" width="' + w + '" height="26" rx="4" fill="#ffd36a"/><text x="0" y="-114"';
@@ -89,10 +93,10 @@
       '<path d="M-57 -28A64 64 0 0 1 -18 -61" fill="none" stroke="#fdf6e6" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>' +
       '<g class="lupa-etq">' + rect + ' text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="1" fill="#0a2f3c">' + txt + '</text></g></g></a>';
   }
-  function lupaVivo(x, y, pais, X, nombre) {
+  function lupaVivo(x, y, pais, X, nombre, tema) {
     var abajo = y < 90, txt = esc(String(nombre || 'EN VIVO AHORA').toUpperCase()), w = Math.round(txt.length * 8.8 + 28);
     var rect = abajo ? '<rect x="' + (-w) + '" y="56" width="' + w + '" height="26" rx="4" fill="#f2733f"/><text x="' + (-w / 2) + '" y="74"' : '<rect x="' + (-w / 2) + '" y="-92" width="' + w + '" height="26" rx="4" fill="#f2733f"/><text x="0" y="-74"';
-    return '<a class="lupa-enlace" href="' + X.pre + '/eventos.html" aria-label="' + esc(X.ui.calAria) + '"><g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ')">' +
+    return '<a class="lupa-enlace" href="' + X.pre + '/etiquetas/' + slugTema(tema) + '.html" aria-label="' + esc(X.ui.notiAria + ' ' + tema) + '"><g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ')">' +
       '<circle class="ws-ping" r="50" fill="none" stroke="#f2733f" stroke-width="6"/>' +
       '<line x1="33" y1="33" x2="69" y2="69" stroke="#0a4659" stroke-opacity="0.55" stroke-width="18" stroke-linecap="round"/>' +
       '<line x1="33" y1="33" x2="69" y2="69" stroke="#f2733f" stroke-width="12" stroke-linecap="round"/>' +
@@ -139,7 +143,7 @@
       r.meta = X.ciudad(ev.e.ciudad) + ', ' + X.pais(ev.e.pais) + ' · ' + p.fecha;
       r.desc = t.descripcion || '';
     }
-    o.vivos.forEach(function (v) { var q = proyectar(v.e.lon, v.e.lat); q[1] = Math.max(52, q[1]); r.lupas += lupaVivo(q[0], q[1], v.e.pais, X, X.ui.lupaVivo + ' · ' + X.ciudad(v.e.ciudad)); });
+    o.vivos.forEach(function (v) { var q = proyectar(v.e.lon, v.e.lat); q[1] = Math.max(52, q[1]); r.lupas += lupaVivo(q[0], q[1], v.e.pais, X, X.ui.lupaVivo + ' · ' + X.ciudad(v.e.ciudad), temaEvento(v.e)); });
     if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, X, X.ui.lupaProx + ' · ' + X.ciudad(prox.e.ciudad)); }
     var pe = ev ? proyectar(ev.e.lon, ev.e.lat) : null;
     r.der = !!pe && pe[0] < 600;
@@ -212,5 +216,5 @@
     return f ? '<svg class="bandera" viewBox="-90 -60 180 120" role="img" aria-label="' + esc(etiqueta) + '"><title>' + esc(etiqueta) + '</title>' + f() + '</svg>' : '';
   }
 
-  return { esc: esc, banderita: banderita, partes: partes, ordenar: ordenar, hero: hero, secciones: secciones, eventos: eventos, notas: notas, ctx: ctx };
+  return { esc: esc, temaEvento: temaEvento, slugTema: slugTema, banderita: banderita, partes: partes, ordenar: ordenar, hero: hero, secciones: secciones, eventos: eventos, notas: notas, ctx: ctx };
 });
