@@ -154,7 +154,7 @@ ${PALOS}
 <main class="wrap">
   <div class="secciones" id="secciones">${R.secciones(D, ahora, x)}</div>
   <section class="kognit">
-    <b>KOGNIT</b>
+    <div class="kognit-marca"><img src="/img/kognit.png" width="150" height="40" alt="Kognit"></div>
     <span>${esc(u.kognit.texto)}</span>
     <a href="https://kognit.in" target="_blank" rel="noopener">${esc(u.kognit.link)}</a>
   </section>
