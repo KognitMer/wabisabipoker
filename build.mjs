@@ -145,10 +145,10 @@ const eventosLD = D.eventos.filter((e) => real(e.nombre)).map((e) => ({
   location: { '@type': 'Place', name: e.ciudad, address: { '@type': 'PostalAddress', addressLocality: e.ciudad, addressCountry: e.pais } },
   ...(e.descripcion ? { description: e.descripcion } : {}), ...(e.link ? { url: e.link } : {})
 }));
-seccion('eventos', 'Eventos', 'Calendario de torneos y cobertura. El primero en vivo se destaca en la portada.', R.eventos(D, ahora), LEY, eventosLD);
-seccion('noticias', 'Noticias', 'Lo que pasa en las mesas y en la industria.', R.notas(D.noticias, 'NOTICIA'));
-seccion('entrevistas', 'Entrevistas', 'Charlas con jugadores y gente del ambiente.', R.notas(D.entrevistas, 'ENTREVISTA'));
-seccion('river', 'River', 'Modo libre: lo que quiera, cuando quiera.', R.notas(D.river, 'LIBRE'));
+seccion('eventos', 'Eventos', 'Calendario de torneos de poker en vivo: WPT, EPT, Circuito Argentino y Enjoy Poker Tour, con fechas, ciudad y sede de cada evento.', R.eventos(D, ahora), LEY, eventosLD);
+seccion('noticias', 'Noticias', 'Noticias de poker contadas por María: resultados, torneos y momentos clave de las mesas, con fuentes citadas y mirada propia.', R.notas(D.noticias, 'NOTICIA'));
+seccion('entrevistas', 'Entrevistas', 'Entrevistas a jugadores y gente del ambiente del poker: la serie Personas detrás de las cartas, historias de adentro y afuera de la mesa.', R.notas(D.entrevistas, 'ENTREVISTA'));
+seccion('river', 'River', 'River: la sección libre de María (MER) sobre poker, mente y todo lo que se le cruza entre mano y mano.', R.notas(D.river, 'LIBRE'));
 
 /* Notas individuales: notas/*.html (primera línea: datos de la nota en JSON) */
 fs.mkdirSync('notas', { recursive: true });
