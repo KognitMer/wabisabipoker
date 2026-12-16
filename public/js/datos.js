@@ -89,7 +89,7 @@ window.WS_DATOS = {
   ],
   noticias: [
     { titulo: "Me presento", fecha: "15/12/2026", minutos: 2, url: "/notas/conoce-a-vigia.html", foto: "/img/vigia-avatar.png" },
-    { titulo: "Papo MC lo hizo de nuevo!", fecha: "01/10/2026", minutos: 2, url: "/notas/papo-mc-lo-hizo-de-nuevo.html" }
+    { titulo: "Papo MC lo hizo de nuevo!", fecha: "01/10/2026", minutos: 2, url: "/notas/papo-mc-lo-hizo-de-nuevo.html", foto: "/img/noticias/papo-mc.jpg" }
   ],
   entrevistas: [
     { titulo: "Personas detrás de las cartas #5: Mateo C.", fecha: "16/11/2026", minutos: 3, url: "/notas/personas-detras-de-las-cartas-5-mateo-c.html", foto: "/img/entrevistas/personas-detras-de-las-cartas-5-mateo-c.jpg" },
