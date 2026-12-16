@@ -64,7 +64,12 @@ nav a[aria-current="page"]{background:var(--oro);color:var(--tinta)}
 .salas h2{font-family:'Stardos Stencil',serif;font-size:26px;margin:0 0 14px}
 .salas-links{display:flex;flex-wrap:wrap;gap:12px}
 .salas-links a{background:var(--hondo);color:var(--oro);font-weight:600;font-size:16px;min-height:44px;padding:0 22px;border-radius:999px;display:flex;align-items:center;text-decoration:none}
-.salas-nota{margin:14px 0 0;font-size:13px;line-height:1.5;opacity:.8}
+.salas{overflow:hidden}
+.cinta{margin:24px -34px -26px;background:var(--oro);color:var(--tinta);overflow:hidden;white-space:nowrap;padding:11px 0;font-size:13px;font-weight:700;letter-spacing:1.6px}
+.cinta-pista{display:inline-block;animation:cinta 40s linear infinite}
+.cinta-pista:hover{animation-play-state:paused}
+@keyframes cinta{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.cinta{white-space:normal;padding:12px 34px;letter-spacing:1px}.cinta-pista{animation:none}.cinta-pista span+span{display:none}}
 .kognit a{color:var(--oro);font-weight:600;font-size:16px;min-height:44px;display:flex;align-items:center;text-decoration:underline}
 
 /* Páginas de sección */
@@ -173,6 +178,8 @@ footer a{font-size:15px;min-height:44px;display:flex;align-items:center}
   .fila .estado{margin-left:84px;font-size:11px;letter-spacing:1.5px;padding:4px 10px}
   .fila a.leer{margin-left:72px;min-height:40px}
   .kognit{padding:20px 18px}
+  .salas{padding:20px 18px}
+  .cinta{margin:20px -18px -20px}
   .nota{padding-top:24px}
   .nota p{font-size:18px;line-height:1.7}
   .nota .foto{width:88px;height:88px}
