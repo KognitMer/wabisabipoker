@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="VigIA, el vigía del poker: un ojo con un pico de espadas en la pupila dentro de un catalejo">
+  <defs>
+    <radialGradient id="mar" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#1b7a98"/><stop offset="1" stop-color="#0a4659"/></radialGradient>
+    <clipPath id="ojo"><path d="M96 232 Q256 112 416 232 Q256 352 96 232Z"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="url(#mar)"/>
+  <g stroke="#fdf6e6" stroke-opacity=".07" stroke-width="26">
+    <path d="M256 232 L0 40M256 232 L130 0M256 232 L382 0M256 232 L512 40M256 232 L512 260M256 232 L0 260"/>
+  </g>
+  <!-- catalejo -->
+  <g transform="rotate(-38 256 232)">
+    <rect x="352" y="206" width="96" height="52" rx="10" fill="#f2733f" stroke="#0a2f3c" stroke-width="6"/>
+    <rect x="436" y="214" width="50" height="36" rx="8" fill="#ffd36a" stroke="#0a2f3c" stroke-width="6"/>
+    <rect x="356" y="206" width="14" height="52" fill="#0a2f3c" opacity=".25"/>
+  </g>
+  <!-- lente -->
+  <circle cx="256" cy="232" r="150" fill="#fdf6e6" stroke="#0a2f3c" stroke-width="8"/>
+  <circle cx="256" cy="232" r="138" fill="none" stroke="#ffd36a" stroke-width="14"/>
+  <circle cx="256" cy="232" r="124" fill="#0a2f3c"/>
+  <!-- ojo -->
+  <path d="M96 232 Q256 112 416 232 Q256 352 96 232Z" fill="#fdf6e6" transform="translate(0 0) scale(1)" opacity="0"/>
+  <g clip-path="url(#ojo)" transform="translate(0 0)">
+    <rect x="96" y="112" width="320" height="240" fill="#fdf6e6"/>
+    <circle cx="256" cy="232" r="82" fill="#ffd36a" stroke="#0a2f3c" stroke-width="6"/>
+    <circle cx="256" cy="232" r="64" fill="#f2733f"/>
+    <!-- espada (pupila) -->
+    <path d="M256 188 C262 202 292 214 292 234 C292 250 276 256 266 248 C268 258 272 268 280 274 L232 274 C240 268 244 258 246 248 C236 256 220 250 220 234 C220 214 250 202 256 188Z" fill="#0a2f3c"/>
+  </g>
+  <path d="M96 232 Q256 112 416 232 Q256 352 96 232Z" fill="none" stroke="#0a2f3c" stroke-width="8" stroke-linejoin="round"/>
+  <!-- brillo -->
+  <path d="M170 150 Q196 118 236 108" fill="none" stroke="#fdf6e6" stroke-opacity=".5" stroke-width="10" stroke-linecap="round"/>
+  <!-- nombre -->
+  <text x="256" y="452" text-anchor="middle" font-family="'Gochi Hand','Comic Sans MS','Trebuchet MS',sans-serif" font-weight="800" font-size="84" fill="#fdf6e6" stroke="#0a2f3c" stroke-width="10" paint-order="stroke" stroke-linejoin="round">Vig<tspan fill="#ffd36a">IA</tspan></text>
+</svg>
