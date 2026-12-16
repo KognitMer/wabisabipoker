@@ -195,6 +195,62 @@ for (const lg of LANGS) {
   }
 }
 
+/* Etiquetas y banderitas: se cargan solo en la primera línea de la nota en español y valen para todos los idiomas.
+   "etiquetas": ["WSOP Paradise 2026"]   "banderas": { "Juan Bologna": "argentina" } */
+const TXT = {
+  es: { mas: 'Más sobre este tema', temas: 'Temas', desc: 'Todas las notas sobre', paises: {} },
+  en: { mas: 'More on this', temas: 'Topics', desc: 'All posts about', paises: { 'argentina': 'Argentina', 'brasil': 'Brazil', 'canada': 'Canada', 'bulgaria': 'Bulgaria', 'georgia': 'Georgia', 'libano': 'Lebanon', 'reino unido': 'United Kingdom', 'irlanda': 'Ireland', 'estados unidos': 'United States', 'republica checa': 'Czechia' } },
+  fr: { mas: 'À lire aussi', temas: 'Sujets', desc: 'Tous les articles sur', paises: { 'argentina': 'Argentine', 'brasil': 'Brésil', 'canada': 'Canada', 'bulgaria': 'Bulgarie', 'georgia': 'Géorgie', 'libano': 'Liban', 'reino unido': 'Royaume-Uni', 'irlanda': 'Irlande', 'estados unidos': 'États-Unis', 'republica checa': 'Tchéquie' } },
+  pt: { mas: 'Mais sobre este assunto', temas: 'Assuntos', desc: 'Todas as matérias sobre', paises: { 'argentina': 'Argentina', 'brasil': 'Brasil', 'canada': 'Canadá', 'bulgaria': 'Bulgária', 'georgia': 'Geórgia', 'libano': 'Líbano', 'reino unido': 'Reino Unido', 'irlanda': 'Irlanda', 'estados unidos': 'Estados Unidos', 'republica checa': 'Tchéquia' } }
+};
+const PAIS_ES = { 'canada': 'Canadá', 'libano': 'Líbano', 'brasil': 'Brasil', 'reino unido': 'Reino Unido', 'estados unidos': 'Estados Unidos', 'republica checa': 'República Checa' };
+const TEMAS_TR = { 'Personas detrás de las cartas': { en: 'The people behind the cards', fr: 'Les personnes derrière les cartes', pt: 'As pessoas por trás das cartas' } };
+const nombreTema = (n, lg) => (TEMAS_TR[n] && TEMAS_TR[n][lg]) || n;
+const slugTema = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const metas = {}, temas = {};
+const publicadas = new Set(['noticias', 'entrevistas', 'river'].flatMap((k) => D[k].map((n) => path.basename(n.url))));
+for (const f of archivos('es')) {
+  metas[f] = leerNota(path.join('notas', f)).meta;
+  if (!publicadas.has(f)) continue;
+  for (const n of metas[f].etiquetas || []) (temas[slugTema(n)] ||= { nombre: n, archivos: [] }).archivos.push(f);
+}
+
+/* Pone la banderita después de la primera vez que aparece cada nombre en el texto (no en títulos ni enlaces) */
+function conBanderas(cuerpo, banderas, lg) {
+  const faltan = new Map(Object.entries(banderas || {}));
+  let fuera = 0;
+  return cuerpo.split(/(<[^>]+>)/).map((parte) => {
+    if (parte.startsWith('<')) {
+      if (/^<(a|h1)[\s>]/.test(parte)) fuera++;
+      else if (/^<\/(a|h1)>/.test(parte)) fuera--;
+      return parte;
+    }
+    if (fuera) return parte;
+    const marcas = [];
+    for (const [nombre, pais] of faltan) {
+      const i = parte.indexOf(nombre);
+      if (i < 0) continue;
+      faltan.delete(nombre);
+      marcas.push([i + nombre.length, R.banderita(pais, TXT[lg].paises[pais] || PAIS_ES[pais] || pais[0].toUpperCase() + pais.slice(1))]);
+    }
+    for (const [i, svg] of marcas.sort((a, b) => b[0] - a[0])) parte = parte.slice(0, i) + (svg ? ' ' + svg : '') + parte.slice(i);
+    return parte;
+  }).join('');
+}
+
+function conTemas(cuerpo, f, lg) {
+  const x = X[lg], t = TXT[lg], tags = publicadas.has(f) ? metas[f]?.etiquetas || [] : [];
+  if (!tags.length) return cuerpo;
+  const chips = `<nav class="temas" aria-label="${esc(t.temas)}">${tags.map((n) => `<a href="${x.pre}/etiquetas/${slugTema(n)}.html">${esc(nombreTema(n, lg))}</a>`).join('')}</nav>`;
+  const otras = [...new Set(tags.flatMap((n) => temas[slugTema(n)].archivos))].filter((o) => o !== f).slice(0, 4);
+  const lista = otras.map((o) => {
+    const tr = lg !== 'es' && I[lg].notas['/notas/' + o];
+    return `<li><a href="${tr ? x.pre : ''}/notas/${o}">${esc(tr ? tr.titulo : metas[o].titulo)}</a></li>`;
+  }).join('');
+  const mas = lista ? `<aside class="relacionadas"><h2>${esc(t.mas)}</h2><ul>${lista}</ul></aside>\n    ` : '';
+  return cuerpo.replace('<h1>', () => chips + '\n    <h1>').replace('<a class="volver"', () => mas + '<a class="volver"');
+}
+
 /* Notas individuales: notas/*.html (español) y notas/<idioma>/*.html (traducidas).
    La primera línea de cada archivo trae sus datos en JSON. */
 fs.mkdirSync('notas', { recursive: true });
@@ -215,7 +271,26 @@ for (const lg of LANGS) {
       ...(fm ? { datePublished: `${fm[3]}-${fm[2]}-${fm[1]}` } : {})
     }];
     const sec = meta.seccion && x.ui.secs[meta.seccion] ? x.ui.secs[meta.seccion].n.toUpperCase() + ' · ' : '';
-    pagina({ lg, ruta, alts, seccion: meta.seccion, titulo: `${meta.titulo} · ${sec}WABI SABI POKER`, desc: meta.descripcion, pag: 'nota', act: meta.seccion, cuerpo, ld, tipo: 'article' });
+    pagina({ lg, ruta, alts, seccion: meta.seccion, titulo: `${meta.titulo} · ${sec}WABI SABI POKER`, desc: meta.descripcion, pag: 'nota', act: meta.seccion, cuerpo: conTemas(conBanderas(cuerpo, metas[f]?.banderas, lg), f, lg), ld, tipo: 'article' });
+  }
+}
+
+/* Páginas de cada etiqueta: juntan las notas publicadas sobre un mismo tema */
+for (const lg of LANGS) {
+  const x = X[lg], t = TXT[lg];
+  for (const [slug, tag] of Object.entries(temas)) {
+    const lista = [];
+    for (const k of ['noticias', 'entrevistas', 'river']) for (const n of D[k]) {
+      if (tag.archivos.includes(path.basename(n.url))) lista.push(R.notas([n], x.ui.tag[k], x));
+    }
+    const ruta = `/etiquetas/${slug}.html`, nombre = nombreTema(tag.nombre, lg);
+    urls.push(x.pre + ruta);
+    pagina({
+      lg, ruta, pag: 'etiqueta',
+      titulo: `${nombre} · WABI SABI POKER`, desc: `${t.desc} ${nombre}.`,
+      cuerpo: `<section class="titulo-pagina"><div class="wrap"><h1>${esc(nombre)}</h1><p>${esc(t.desc)} ${esc(nombre)}.</p></div></section>
+<main class="wrap"><div class="lista">${lista.join('')}</div></main>`
+    });
   }
 }
 

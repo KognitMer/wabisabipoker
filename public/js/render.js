@@ -44,6 +44,13 @@
   /* Banderas dentro de la lupa. Cada una se dibuja en una caja de 180x120 centrada en 0,0. */
   function R(x, y, w, h, c) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '"/>'; }
   var BANDERAS = {
+    'brasil': function () { return R(-90, -60, 180, 120, '#009c3b') + '<path d="M-74 0L0 -46L74 0L0 46Z" fill="#ffdf00"/><circle r="25" fill="#002776"/><path d="M-24 -6Q2 -10 24 8" fill="none" stroke="#ffffff" stroke-width="5"/>'; },
+    'canada': function () { return R(-90, -60, 180, 120, '#ffffff') + R(-90, -60, 45, 120, '#d52b1e') + R(45, -60, 45, 120, '#d52b1e') + '<path d="M0 -42L9 -23L19 -28L15 -2L28 -15L32 -6L42 -8L37 8L43 12L18 31L21 40L3 37V50H-3V37L-21 40L-18 31L-43 12L-37 8L-42 -8L-32 -6L-28 -15L-15 -2L-19 -28L-9 -23Z" fill="#d52b1e"/>'; },
+    'bulgaria': function () { return R(-90, -60, 180, 40, '#ffffff') + R(-90, -20, 180, 40, '#00966e') + R(-90, 20, 180, 40, '#d62612'); },
+    'georgia': function () { var o = R(-90, -60, 180, 120, '#ffffff') + R(-90, -11, 180, 22, '#ff0000') + R(-11, -60, 22, 120, '#ff0000'); [[-50, -35], [50, -35], [-50, 35], [50, 35]].forEach(function (c) { o += R(c[0] - 13, c[1] - 4, 26, 8, '#ff0000') + R(c[0] - 4, c[1] - 13, 8, 26, '#ff0000'); }); return o; },
+    'libano': function () { return R(-90, -60, 180, 120, '#ffffff') + R(-90, -60, 180, 30, '#ed1c24') + R(-90, 30, 180, 30, '#ed1c24') + '<path d="M0 -26L14 -12H6L24 2H12L34 18H5V26H-5V18H-34L-12 2H-24L-6 -12H-14Z" fill="#00a651"/>'; },
+    'reino unido': function () { return R(-90, -60, 180, 120, '#012169') + '<path d="M-90 -60L90 60M90 -60L-90 60" stroke="#ffffff" stroke-width="24"/><path d="M-90 -60L90 60M90 -60L-90 60" stroke="#c8102e" stroke-width="9"/>' + R(-90, -20, 180, 40, '#ffffff') + R(-20, -60, 40, 120, '#ffffff') + R(-90, -12, 180, 24, '#c8102e') + R(-12, -60, 24, 120, '#c8102e'); },
+    'irlanda': function () { return R(-90, -60, 60, 120, '#169b62') + R(-30, -60, 60, 120, '#ffffff') + R(30, -60, 60, 120, '#ff883e'); },
     'italia': function () { return R(-90, -60, 60, 120, '#009246') + R(-30, -60, 60, 120, '#ffffff') + R(30, -60, 60, 120, '#ce2b37'); },
     'francia': function () { return R(-90, -60, 60, 120, '#0055a4') + R(-30, -60, 60, 120, '#ffffff') + R(30, -60, 60, 120, '#ef4135'); },
     'belgica': function () { return R(-90, -60, 60, 120, '#111111') + R(-30, -60, 60, 120, '#fae042') + R(30, -60, 60, 120, '#ed2939'); },
@@ -199,5 +206,11 @@
     }).join('');
   }
 
-  return { esc: esc, partes: partes, ordenar: ordenar, hero: hero, secciones: secciones, eventos: eventos, notas: notas, ctx: ctx };
+  /* Banderita suelta para poner al lado de un nombre dentro de una nota */
+  function banderita(pais, etiqueta) {
+    var f = BANDERAS[clave(pais)];
+    return f ? '<svg class="bandera" viewBox="-90 -60 180 120" role="img" aria-label="' + esc(etiqueta) + '"><title>' + esc(etiqueta) + '</title>' + f() + '</svg>' : '';
+  }
+
+  return { esc: esc, banderita: banderita, partes: partes, ordenar: ordenar, hero: hero, secciones: secciones, eventos: eventos, notas: notas, ctx: ctx };
 });
