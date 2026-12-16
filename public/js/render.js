@@ -137,7 +137,7 @@
       if (s.lista) {
         items = s.lista.slice(0, 3).map(function (n) {
           var t = esc(n.titulo);
-          if (n.url) t = '<a href="' + esc(n.url) + '" target="_blank" rel="noopener" style="color:inherit">' + t + '</a>';
+          if (n.url) t = '<a href="' + esc(n.url) + '" style="color:inherit">' + t + '</a>';
           return { t: t, m: esc(n.fecha) + ' · ' + esc(n.minutos) + ' min', foto: n.foto };
         });
       } else {
@@ -145,7 +145,7 @@
           return { t: esc(x.e.nombre), m: partes(x.e.inicio).fecha + ' · ' + esc(x.e.ciudad), foto: '', pais: x.e.pais };
         });
       }
-      return '<section class="tarjeta" id="' + s.nombre.toLowerCase() + '"><div class="tarjeta-cab"><h2>' + s.nombre + '</h2><a class="todo" href="' + s.href + '" target="_blank" rel="noopener">Ver todo →</a></div>' +
+      return '<section class="tarjeta" id="' + s.nombre.toLowerCase() + '"><div class="tarjeta-cab"><h2>' + s.nombre + '</h2><a class="todo" href="' + s.href + '">Ver todo →</a></div>' +
         '<p class="lema">' + s.lema + '</p>' +
         (items.length ? items.map(function (i) { return '<article class="item">' + disco(i) + '<div><span class="etiqueta">' + s.tag + '</span><h3>' + i.t + '</h3><small>' + i.m + '</small></div></article>'; }).join('') : vacio(s.vacio)) + '</section>';
     }).join('');
@@ -168,7 +168,7 @@
     if (!lista || !lista.length) return vacio('Todavía no hay notas acá. La primera aparece pronto.');
     return lista.map(function (n) {
       return '<article class="fila">' + (n.foto ? '<img class="circ" src="' + esc(n.foto) + '" alt="" width="84" height="84">' : '<div class="circ"></div>') + '<div class="cuerpo"><span class="etiqueta">' + (n.primera ? 'PRIMERA NOTA' : tag) + '</span><h2>' + esc(n.titulo) + '</h2><span class="meta">' + esc(n.fecha) + ' · ' + esc(n.minutos) + ' min</span></div>' +
-        (n.url ? '<a class="leer" href="' + esc(n.url) + '" target="_blank" rel="noopener">Leer →</a>' : '') + '</article>';
+        (n.url ? '<a class="leer" href="' + esc(n.url) + '">Leer →</a>' : '') + '</article>';
     }).join('');
   }
 

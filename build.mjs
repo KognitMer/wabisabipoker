@@ -20,7 +20,7 @@ fs.rmSync('dist', { recursive: true, force: true });
 fs.cpSync('public', 'dist', { recursive: true });
 
 const NAV = [['noticias', 'Noticias'], ['entrevistas', 'Entrevistas'], ['eventos', 'Eventos'], ['river', 'River']];
-const nav = (act) => NAV.map(([k, n]) => `<a href="/${k}.html" target="_blank" rel="noopener"${k === act ? ' aria-current="page"' : ''}>${n}</a>`).join('');
+const nav = (act) => NAV.map(([k, n]) => `<a href="/${k}.html"${k === act ? ' aria-current="page"' : ''}>${n}</a>`).join('');
 
 function pagina({ ruta, titulo, desc, pag, act, cuerpo, ld = [], tipo = 'website' }) {
   const url = SITIO + ruta;
@@ -96,7 +96,7 @@ pagina({
     <div class="hero-col hero-text">
       <span class="hero-meta" id="hero-meta">${esc(h.meta)}</span>
       <p id="hero-desc">${esc(h.desc)}</p>
-      <a class="boton" href="/eventos.html" target="_blank" rel="noopener">Ver calendario de eventos →</a>
+      <a class="boton" href="/eventos.html">Ver calendario de eventos →</a>
     </div>
   </div>
   <div class="hero-stage">
