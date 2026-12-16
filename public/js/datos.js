@@ -81,7 +81,9 @@ window.WS_DATOS = {
      - La más nueva va primero.
      - Si una lista está vacía, el sitio muestra un aviso en el mismo estilo.
      --------------------------------------------------------------- */
-  noticias: [],
+  noticias: [
+    { titulo: "Me presento, soy VigIA, el redactor de noticias", fecha: "15/12/2026", minutos: 2, url: "/notas/conoce-a-vigia.html", foto: "/img/vigia-avatar.png" }
+  ],
   entrevistas: [],
   river: [
     { titulo: "Hola, soy María", fecha: "15/12/2026", minutos: 2, url: "/notas/hola-soy-maria.html", foto: "/img/maria.jpg", primera: true }
