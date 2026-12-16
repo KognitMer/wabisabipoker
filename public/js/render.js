@@ -119,8 +119,10 @@
   /* Datos de la portada: texto del héroe y lupas */
   function hero(D, ahora, X) {
     X = X || ctx(null, 'es');
-    var o = ordenar(D, ahora), prox = primeroLatam(o.prog), vivo = primeroLatam(o.vivos);
-    var ev = (vivo && esLatam(vivo)) ? vivo : (prox && esLatam(prox)) ? prox : (prox || vivo);
+    var o = ordenar(D, ahora), prox = o.prog[0];
+    /* el titular da prioridad a Latinoamérica; las lupas muestran todos los que están en vivo y el próximo */
+    var lv = o.vivos.filter(esLatam)[0], lp = o.prog.filter(esLatam)[0];
+    var ev = lv || lp || prox || o.vivos[0];
     var r = { chip: X.ui.chipSoon, titulo: X.ui.heroVacioT, meta: '', desc: X.ui.heroVacioD, lupas: '', der: false };
     if (ev) {
       var p = partes(ev.e.inicio, X.loc), t = X.ev(ev.e);
@@ -129,12 +131,10 @@
       r.meta = X.ciudad(ev.e.ciudad) + ', ' + X.pais(ev.e.pais) + ' · ' + p.fecha;
       r.desc = t.descripcion || '';
     }
-    var xs = [];
-    /* si los dos eventos caen casi en el mismo punto del mapa, se muestra solo el principal */
-    if (prox && vivo) { var pa = proyectar(prox.e.lon, prox.e.lat), pb = proyectar(vivo.e.lon, vivo.e.lat); if (Math.hypot(pa[0] - pb[0], pa[1] - pb[1]) < 160) { if (ev === vivo) prox = null; else vivo = null; } }
-    if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, X, X.ui.lupaProx + ' · ' + X.ciudad(prox.e.ciudad)); xs.push(a[0]); }
-    if (vivo) { var b = proyectar(vivo.e.lon, vivo.e.lat); b[1] = Math.max(52, b[1]); r.lupas += lupaVivo(b[0], b[1], vivo.e.pais, X, X.ui.lupaVivo + ' · ' + X.ciudad(vivo.e.ciudad)); if (!prox) xs.push(b[0]); }
-    r.der = xs.length > 0 && xs[0] < 600;
+    o.vivos.forEach(function (v) { var q = proyectar(v.e.lon, v.e.lat); q[1] = Math.max(52, q[1]); r.lupas += lupaVivo(q[0], q[1], v.e.pais, X, X.ui.lupaVivo + ' · ' + X.ciudad(v.e.ciudad)); });
+    if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, X, X.ui.lupaProx + ' · ' + X.ciudad(prox.e.ciudad)); }
+    var pe = ev ? proyectar(ev.e.lon, ev.e.lat) : null;
+    r.der = !!pe && pe[0] < 600;
     return r;
   }
 
