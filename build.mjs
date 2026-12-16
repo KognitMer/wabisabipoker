@@ -121,7 +121,7 @@ pagina({
   </section>
   <section class="salas">
     <h2>Salas de poker que recomiendo</h2>
-    <div class="salas-links">${(D.salas || []).map((x) => `<a href="${R.esc(x.url)}" target="_blank" rel="sponsored noopener" aria-label="${R.esc(x.nombre)}">${x.logo ? `<img src="${R.esc(x.logo)}" alt="${R.esc(x.nombre)}" height="30">` : R.esc(x.nombre)}</a>`).join('')}</div>
+    <div class="salas-links">${(D.salas || []).map((x) => `<a href="${R.esc(x.url)}" target="_blank" rel="sponsored noopener" aria-label="${R.esc(x.nombre)}"${x.fondo ? ` class="con-logo" style="background:${R.esc(x.fondo)}"` : ''}>${x.logo ? `<img src="${R.esc(x.logo)}" alt="" height="30">` : ''}${x.texto || !x.logo ? `<span>${R.esc(x.texto || x.nombre)}</span>` : ''}</a>`).join('')}</div>
     <div class="cinta" role="note"><div class="cinta-pista"><span>SOLO MAYORES DE 18 · JUGÁ CON RESPONSABILIDAD · ENLACES DE REFERIDO · </span><span aria-hidden="true">SOLO MAYORES DE 18 · JUGÁ CON RESPONSABILIDAD · ENLACES DE REFERIDO · </span></div></div>
   </section>
 </main>`
