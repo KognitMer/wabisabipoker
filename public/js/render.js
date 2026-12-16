@@ -52,6 +52,7 @@
     'espana': function () { return R(-90, -60, 180, 120, '#aa151b') + R(-90, -30, 180, 60, '#f1bf00'); },
     'camboya': function () { return R(-90, -60, 180, 120, '#032ea1') + R(-90, -30, 180, 60, '#e00025') + '<path d="M-28 18H28V10H20V2L10 -4L4 -16H-4L-10 -4L-20 2V10H-28Z" fill="#ffffff"/>'; },
     'taiwan': function () { return R(-90, -60, 180, 120, '#fe0000') + R(-90, -60, 90, 60, '#000095') + '<circle cx="-45" cy="-30" r="15" fill="#ffffff"/><circle cx="-45" cy="-30" r="9" fill="#000095"/><circle cx="-45" cy="-30" r="7" fill="#ffffff"/>'; },
+    'argentina': function () { return R(-90, -60, 180, 40, '#74acdf') + R(-90, -20, 180, 40, '#ffffff') + R(-90, 20, 180, 40, '#74acdf') + '<circle r="9" fill="#f6b40e"/>'; },
     'estados unidos': function () {
       var o = '', i;
       for (i = 0; i < 13; i++) o += R(-90, -60 + i * 120 / 13, 180, 120 / 13 + 0.4, i % 2 ? '#ffffff' : '#b22234');
