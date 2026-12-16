@@ -106,8 +106,8 @@
       r.desc = ev.e.descripcion || '';
     }
     var xs = [];
-    if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, prox.e.nombre); xs.push(a[0]); }
-    if (vivo) { var b = proyectar(vivo.e.lon, vivo.e.lat); b[1] = Math.max(52, b[1]); r.lupas += lupaVivo(b[0], b[1], vivo.e.pais, vivo.e.nombre); if (!prox) xs.push(b[0]); }
+    if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, 'PRÓXIMO · ' + prox.e.ciudad); xs.push(a[0]); }
+    if (vivo) { var b = proyectar(vivo.e.lon, vivo.e.lat); b[1] = Math.max(52, b[1]); r.lupas += lupaVivo(b[0], b[1], vivo.e.pais, 'EN VIVO · ' + vivo.e.ciudad); if (!prox) xs.push(b[0]); }
     r.der = xs.length > 0 && xs[0] < 600;
     return r;
   }
