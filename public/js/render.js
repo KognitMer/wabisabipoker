@@ -44,6 +44,7 @@
   /* Banderas dentro de la lupa. Cada una se dibuja en una caja de 180x120 centrada en 0,0. */
   function R(x, y, w, h, c) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '"/>'; }
   var BANDERAS = {
+    'italia': function () { return R(-90, -60, 60, 120, '#009246') + R(-30, -60, 60, 120, '#ffffff') + R(30, -60, 60, 120, '#ce2b37'); },
     'francia': function () { return R(-90, -60, 60, 120, '#0055a4') + R(-30, -60, 60, 120, '#ffffff') + R(30, -60, 60, 120, '#ef4135'); },
     'belgica': function () { return R(-90, -60, 60, 120, '#111111') + R(-30, -60, 60, 120, '#fae042') + R(30, -60, 60, 120, '#ed2939'); },
     'malta': function () { return R(-90, -60, 90, 120, '#ffffff') + R(0, -60, 90, 120, '#cf142b'); },
