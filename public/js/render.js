@@ -100,7 +100,7 @@
       var p = partes(ev.e.inicio);
       r.chip = ev.est === 'vivo' ? 'EN VIVO AHORA' : 'PRÓXIMO EN VIVO';
       r.titulo = ev.e.nombre;
-      r.meta = ev.e.ciudad + ', ' + ev.e.pais + ' · ' + p.fecha + ' · ' + p.hora + ' (hora de Uruguay)';
+      r.meta = ev.e.ciudad + ', ' + ev.e.pais + ' · ' + p.fecha;
       r.desc = ev.e.descripcion || '';
     }
     var xs = [];
@@ -113,7 +113,12 @@
   function vacio(msg) {
     return '<div class="vacio"><span class="vacio-palos" aria-hidden="true">♥ · ♠ · ♣</span><p>' + esc(msg) + '</p></div>';
   }
+  var nDisco = 0;
   function disco(n) {
+    if (n && n.pais) {
+      var id = 'dc' + (nDisco++);
+      return '<svg class="disco" viewBox="-60 -60 120 120" role="img" aria-label="Bandera de ' + esc(n.pais) + '"><defs><clipPath id="' + id + '"><circle r="60"/></clipPath></defs><g clip-path="url(#' + id + ')">' + bandera(n.pais, 60, '#0a2f3c') + '</g></svg>';
+    }
     return n && n.foto ? '<img class="disco" src="' + esc(n.foto) + '" alt="" width="84" height="84">' : '<div class="disco"></div>';
   }
 
@@ -135,7 +140,7 @@
         });
       } else {
         items = o.todos.filter(function (x) { return x.est !== 'fin'; }).slice(0, 3).map(function (x) {
-          return { t: esc(x.e.nombre), m: partes(x.e.inicio).fecha + ' · ' + esc(x.e.ciudad), foto: '' };
+          return { t: esc(x.e.nombre), m: partes(x.e.inicio).fecha + ' · ' + esc(x.e.ciudad), foto: '', pais: x.e.pais };
         });
       }
       return '<section class="tarjeta" id="' + s.nombre.toLowerCase() + '"><div class="tarjeta-cab"><h2>' + s.nombre + '</h2><a class="todo" href="' + s.href + '" target="_blank" rel="noopener">Ver todo →</a></div>' +
@@ -152,7 +157,7 @@
       var nombre = e.link ? '<a href="' + esc(e.link) + '" target="_blank" rel="noopener" style="color:inherit">' + esc(e.nombre) + '</a>' : esc(e.nombre);
       return '<article class="fila ' + (x.est === 'fin' ? 'fin' : '') + '">' +
         '<div class="fecha ' + (x.est === 'vivo' ? 'vivo' : x.est === 'prox' ? 'prox' : '') + '"><b>' + p.dia + '</b><span>' + p.mes + '</span></div>' +
-        '<div class="cuerpo"><h2>' + nombre + '</h2><span class="meta">' + esc(e.ciudad) + ', ' + esc(e.pais) + ' · ' + p.hora + ' (hora de Uruguay)' + (e.formato ? ' · ' + esc(e.formato) : '') + '</span></div>' +
+        '<div class="cuerpo"><h2>' + nombre + '</h2><span class="meta">' + esc(e.ciudad) + ', ' + esc(e.pais) + (e.formato ? ' · ' + esc(e.formato) : '') + '</span></div>' +
         '<span class="estado ' + x.est + '">' + (x.est === 'vivo' ? '<span class="punto ws-blink"></span>' : '') + ETQ[x.est] + '</span></article>';
     }).join('');
   }
