@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Juan Bologna va tercero entre los últimos 24 del Super Main del WSOP Paradise", fecha: "16/12/2026", minutos: 3, url: "/notas/bologna-super-main-wsop-paradise.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Snoop Dogg le ganó un pozo a Phil Ivey con siete-dos y ahora es embajador del WPT", fecha: "15/12/2026", minutos: 3, url: "/notas/snoop-dogg-siete-dos-ivey.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Kabrhel, Mercier y Negreanu, la pelea que se comió el WSOP Paradise", fecha: "15/12/2026", minutos: 4, url: "/notas/kabrhel-mercier-negreanu-paradise.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Me presento", fecha: "15/12/2026", minutos: 2, url: "/notas/conoce-a-vigia.html", foto: "/img/vigia-avatar.png" },
