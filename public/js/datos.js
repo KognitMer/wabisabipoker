@@ -82,7 +82,7 @@ window.WS_DATOS = {
      - Si una lista está vacía, el sitio muestra un aviso en el mismo estilo.
      --------------------------------------------------------------- */
   noticias: [
-    { titulo: "Me presento, soy VigIA, el redactor de noticias", fecha: "15/12/2026", minutos: 2, url: "/notas/conoce-a-vigia.html", foto: "/img/vigia-avatar.png" }
+    { titulo: "Me presento", fecha: "15/12/2026", minutos: 2, url: "/notas/conoce-a-vigia.html", foto: "/img/vigia-avatar.png" }
   ],
   entrevistas: [],
   river: [
