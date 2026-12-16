@@ -155,7 +155,7 @@ footer a{font-size:15px;min-height:44px;display:flex;align-items:center}
 @media (max-width:600px){
   .top{padding-block:16px;gap:12px}
   .logo img{height:50px}
-  nav{width:100%;flex-wrap:nowrap;gap:6px;justify-content:space-between}
+  nav{width:100%;flex-wrap:wrap;gap:6px;justify-content:space-between}
   nav a{flex:1 1 auto;justify-content:center;padding:0 6px;font-size:14px;min-height:42px}
   .hero-titulo{font-size:34px}
   .hero p{font-size:16px}
@@ -193,3 +193,15 @@ footer a{font-size:15px;min-height:44px;display:flex;align-items:center}
 .lupa-enlace{cursor:pointer}
 .lupa-enlace:hover .lupa-etq rect{filter:brightness(1.08)}
 .lupa-enlace:focus-visible{outline:3px solid #fdf6e6;outline-offset:4px}
+
+/* Selector de idioma */
+.idioma{position:relative}
+.idioma summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px;padding:0 16px;border:2px solid var(--oro);border-radius:999px;font-size:15px;font-weight:600;color:var(--oro)}
+.idioma summary::-webkit-details-marker{display:none}
+.idioma summary:hover,.idioma[open] summary{background:rgba(255,211,106,.15)}
+.idioma summary:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.idioma ul{position:absolute;right:0;top:calc(100% + 8px);z-index:20;margin:0;padding:6px;list-style:none;min-width:160px;background:var(--crema);border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.idioma ul a{display:block;min-height:0;padding:10px 14px;border:0;border-radius:8px;color:var(--tinta);font-size:15px;font-weight:600}
+.idioma ul a:hover{background:rgba(15,90,115,.12);text-decoration:none;color:var(--tinta)}
+.idioma ul a[aria-current="true"]{background:var(--oro)}
+@media (max-width:700px){.idioma{flex:0 0 auto}.idioma summary{padding:0 10px;min-height:42px;font-size:14px}}

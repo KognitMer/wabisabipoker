@@ -5,7 +5,6 @@
   else root.WS_RENDER = factory();
 })(typeof self !== 'undefined' ? self : this, function () {
   var TZ = 'America/Montevideo';
-  var ETQ = { vivo: 'EN VIVO AHORA', prox: 'PRÓXIMO EN VIVO', prog: 'PROGRAMADO', fin: 'FINALIZADO' };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
@@ -24,11 +23,12 @@
     if (fin < ahora) return 'fin';
     return 'prog';
   }
-  function partes(iso) {
-    var f = new Intl.DateTimeFormat('es-UY', { timeZone: TZ, day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false });
+  function partes(iso, loc) {
+    loc = loc || 'es-UY';
+    var f = new Intl.DateTimeFormat(loc, { timeZone: TZ, day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false });
     var o = {};
     f.formatToParts(new Date(iso)).forEach(function (p) { o[p.type] = p.value; });
-    var mes = new Intl.DateTimeFormat('es-UY', { timeZone: TZ, month: 'short' }).format(new Date(iso)).replace('.', '').toUpperCase();
+    var mes = new Intl.DateTimeFormat(loc, { timeZone: TZ, month: 'short' }).format(new Date(iso)).replace('.', '').toUpperCase();
     return { dia: o.day, mes: mes, fecha: o.day + '/' + o.month + '/' + o.year, hora: (o.hour === '24' ? '00' : o.hour) + ':' + o.minute };
   }
   function ordenar(D, ahora) {
@@ -70,10 +70,10 @@
     return '<g transform="scale(' + k + ')">' + f() + '</g>';
   }
 
-  function lupaGrande(x, y, pais, nombre) {
+  function lupaGrande(x, y, pais, X, nombre) {
     var abajo = y < 120, txt = esc(String(nombre || 'PRÓXIMO EN VIVO').toUpperCase()), w = Math.round(txt.length * 8.8 + 28);
     var rect = abajo ? '<rect x="' + (-w / 2) + '" y="110" width="' + w + '" height="26" rx="4" fill="#ffd36a"/><text x="0" y="128"' : '<rect x="' + (-w / 2) + '" y="-132" width="' + w + '" height="26" rx="4" fill="#ffd36a"/><text x="0" y="-114"';
-    return '<a class="lupa-enlace" href="/eventos.html" aria-label="Ver el calendario de eventos"><g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') scale(.8)">' +
+    return '<a class="lupa-enlace" href="' + X.pre + '/eventos.html" aria-label="' + esc(X.ui.calAria) + '"><g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') scale(.8)">' +
       '<line x1="67" y1="67" x2="142" y2="142" stroke="#0a4659" stroke-opacity="0.55" stroke-width="31" stroke-linecap="round"/>' +
       '<line x1="67" y1="67" x2="142" y2="142" stroke="#ffd36a" stroke-width="25" stroke-linecap="round"/>' +
       '<g clip-path="url(#lupaClip)">' + bandera(pais, 92, '#0a2f3c') + '</g>' +
@@ -81,10 +81,10 @@
       '<path d="M-57 -28A64 64 0 0 1 -18 -61" fill="none" stroke="#fdf6e6" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>' +
       '<g class="lupa-etq">' + rect + ' text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="1" fill="#0a2f3c">' + txt + '</text></g></g></a>';
   }
-  function lupaVivo(x, y, pais, nombre) {
+  function lupaVivo(x, y, pais, X, nombre) {
     var abajo = y < 90, txt = esc(String(nombre || 'EN VIVO AHORA').toUpperCase()), w = Math.round(txt.length * 8.8 + 28);
     var rect = abajo ? '<rect x="' + (-w) + '" y="56" width="' + w + '" height="26" rx="4" fill="#f2733f"/><text x="' + (-w / 2) + '" y="74"' : '<rect x="' + (-w / 2) + '" y="-92" width="' + w + '" height="26" rx="4" fill="#f2733f"/><text x="0" y="-74"';
-    return '<a class="lupa-enlace" href="/eventos.html" aria-label="Ver el calendario de eventos"><g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ')">' +
+    return '<a class="lupa-enlace" href="' + X.pre + '/eventos.html" aria-label="' + esc(X.ui.calAria) + '"><g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ')">' +
       '<circle class="ws-ping" r="50" fill="none" stroke="#f2733f" stroke-width="6"/>' +
       '<line x1="33" y1="33" x2="69" y2="69" stroke="#0a4659" stroke-opacity="0.55" stroke-width="18" stroke-linecap="round"/>' +
       '<line x1="33" y1="33" x2="69" y2="69" stroke="#f2733f" stroke-width="12" stroke-linecap="round"/>' +
@@ -99,23 +99,41 @@
   function esLatam(x) { return LATAM.indexOf(clave(x.e.pais)) >= 0; }
   function primeroLatam(lista) { return lista.filter(esLatam)[0] || lista[0]; }
 
+  /* Contexto de idioma: textos de la interfaz y traducciones de lugares, eventos y notas */
+  function ctx(I, lg) {
+    I = I || (typeof window !== 'undefined' && window.WS_I18N) || {};
+    lg = I[lg] ? lg : 'es';
+    var B = I[lg], pre = lg === 'es' ? '' : '/' + lg;
+    return {
+      lg: lg, loc: B.loc, ui: B.ui, pre: pre,
+      pais: function (p) { return (B.paises && B.paises[clave(p)]) || p; },
+      ciudad: function (c) { return (B.ciudades && B.ciudades[c]) || c; },
+      ev: function (e) { var t = (B.eventos && B.eventos[e.nombre]) || {}; return { nombre: t.nombre || e.nombre, formato: t.formato || e.formato, descripcion: t.descripcion || e.descripcion }; },
+      nota: function (n) {
+        var t = lg !== 'es' && B.notas && B.notas[n.url];
+        return t ? { titulo: t.titulo, url: pre + n.url, es: false } : { titulo: n.titulo, url: n.url, es: lg !== 'es' };
+      }
+    };
+  }
+
   /* Datos de la portada: texto del héroe y lupas */
-  function hero(D, ahora) {
+  function hero(D, ahora, X) {
+    X = X || ctx(null, 'es');
     var o = ordenar(D, ahora), prox = primeroLatam(o.prog), vivo = primeroLatam(o.vivos);
     var ev = (vivo && esLatam(vivo)) ? vivo : (prox && esLatam(prox)) ? prox : (prox || vivo);
-    var r = { chip: 'PRÓXIMAMENTE', titulo: 'Nuevo evento en camino', meta: '', desc: 'Todavía no hay un evento cargado. Pronto vuelvo con el calendario.', lupas: '', der: false };
+    var r = { chip: X.ui.chipSoon, titulo: X.ui.heroVacioT, meta: '', desc: X.ui.heroVacioD, lupas: '', der: false };
     if (ev) {
-      var p = partes(ev.e.inicio);
-      r.chip = ev.est === 'vivo' ? 'EN VIVO AHORA' : 'PRÓXIMO EN VIVO';
-      r.titulo = ev.e.nombre;
-      r.meta = ev.e.ciudad + ', ' + ev.e.pais + ' · ' + p.fecha;
-      r.desc = ev.e.descripcion || '';
+      var p = partes(ev.e.inicio, X.loc), t = X.ev(ev.e);
+      r.chip = ev.est === 'vivo' ? X.ui.estados.vivo : X.ui.estados.prox;
+      r.titulo = t.nombre;
+      r.meta = X.ciudad(ev.e.ciudad) + ', ' + X.pais(ev.e.pais) + ' · ' + p.fecha;
+      r.desc = t.descripcion || '';
     }
     var xs = [];
     /* si los dos eventos caen casi en el mismo punto del mapa, se muestra solo el principal */
     if (prox && vivo) { var pa = proyectar(prox.e.lon, prox.e.lat), pb = proyectar(vivo.e.lon, vivo.e.lat); if (Math.hypot(pa[0] - pb[0], pa[1] - pb[1]) < 160) { if (ev === vivo) prox = null; else vivo = null; } }
-    if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, 'PRÓXIMO · ' + prox.e.ciudad); xs.push(a[0]); }
-    if (vivo) { var b = proyectar(vivo.e.lon, vivo.e.lat); b[1] = Math.max(52, b[1]); r.lupas += lupaVivo(b[0], b[1], vivo.e.pais, 'EN VIVO · ' + vivo.e.ciudad); if (!prox) xs.push(b[0]); }
+    if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, X, X.ui.lupaProx + ' · ' + X.ciudad(prox.e.ciudad)); xs.push(a[0]); }
+    if (vivo) { var b = proyectar(vivo.e.lon, vivo.e.lat); b[1] = Math.max(52, b[1]); r.lupas += lupaVivo(b[0], b[1], vivo.e.pais, X, X.ui.lupaVivo + ' · ' + X.ciudad(vivo.e.ciudad)); if (!prox) xs.push(b[0]); }
     r.der = xs.length > 0 && xs[0] < 600;
     return r;
   }
@@ -124,61 +142,61 @@
     return '<div class="vacio"><span class="vacio-palos" aria-hidden="true">♥ · ♠ · ♣</span><p>' + esc(msg) + '</p></div>';
   }
   var nDisco = 0;
-  function disco(n) {
+  function disco(n, X) {
     if (n && n.pais) {
       var id = 'dc' + (nDisco++);
-      return '<svg class="disco" viewBox="-60 -60 120 120" role="img" aria-label="Bandera de ' + esc(n.pais) + '"><defs><clipPath id="' + id + '"><circle r="60"/></clipPath></defs><g clip-path="url(#' + id + ')">' + bandera(n.pais, 60, '#0a2f3c') + '</g></svg>';
+      return '<svg class="disco" viewBox="-60 -60 120 120" role="img" aria-label="' + esc(X.ui.bandera) + ' ' + esc(X.pais(n.pais)) + '"><defs><clipPath id="' + id + '"><circle r="60"/></clipPath></defs><g clip-path="url(#' + id + ')">' + bandera(n.pais, 60, '#0a2f3c') + '</g></svg>';
     }
     return n && n.foto ? '<img class="disco" src="' + esc(n.foto) + '" alt="" width="84" height="84">' : '<div class="disco"></div>';
   }
 
-  function secciones(D, ahora) {
+  var CLAVES = ['noticias', 'entrevistas', 'eventos', 'river'];
+  function secciones(D, ahora, X) {
+    X = X || ctx(null, 'es');
     var o = ordenar(D, ahora);
-    var secs = [
-      { nombre: 'Noticias', href: '/noticias.html', lema: 'Lo que pasa en las mesas y en la industria', tag: 'NOTICIA', vacio: 'Todavía no hay noticias. Las primeras aparecen pronto.', lista: D.noticias },
-      { nombre: 'Entrevistas', href: '/entrevistas.html', lema: 'Charlas con jugadores y gente del ambiente', tag: 'ENTREVISTA', vacio: 'Todavía no hay entrevistas. Las primeras aparecen pronto.', lista: D.entrevistas },
-      { nombre: 'Eventos', href: '/eventos.html', lema: 'Torneos, fechas y cobertura', tag: 'EVENTO', vacio: 'Todavía no hay eventos cargados. El calendario llega pronto.', lista: null },
-      { nombre: 'River', href: '/river.html', lema: 'Modo libre: lo que quiera, cuando quiera', tag: 'LIBRE', vacio: 'Todavía no hay notas. La primera aparece pronto.', lista: D.river }
-    ];
-    return secs.map(function (s) {
-      var items;
-      if (s.lista) {
-        items = s.lista.slice(0, 3).map(function (n) {
-          var t = esc(n.titulo);
+    var listas = { noticias: D.noticias, entrevistas: D.entrevistas, eventos: null, river: D.river };
+    return CLAVES.map(function (k) {
+      var S = X.ui.secs[k], tag = X.ui.tag[k], items;
+      if (listas[k]) {
+        items = listas[k].slice(0, 3).map(function (n0) {
+          var n = X.nota(n0), t = esc(n.titulo);
           if (n.url) t = '<a href="' + esc(n.url) + '" style="color:inherit">' + t + '</a>';
-          return { t: t, m: esc(n.fecha) + ' · ' + esc(n.minutos) + ' min', foto: n.foto };
+          return { t: t, m: esc(n0.fecha) + ' · ' + esc(n0.minutos) + ' ' + X.ui.min + (n.es ? ' · ' + esc(X.ui.soloEs) : ''), foto: n0.foto };
         });
       } else {
         items = o.todos.filter(function (x) { return x.est !== 'fin'; }).slice(0, 3).map(function (x) {
-          return { t: esc(x.e.nombre), m: partes(x.e.inicio).fecha + ' · ' + esc(x.e.ciudad), foto: '', pais: x.e.pais };
+          return { t: esc(X.ev(x.e).nombre), m: partes(x.e.inicio, X.loc).fecha + ' · ' + esc(X.ciudad(x.e.ciudad)), foto: '', pais: x.e.pais };
         });
       }
-      return '<section class="tarjeta" id="' + s.nombre.toLowerCase() + '"><div class="tarjeta-cab"><h2>' + s.nombre + '</h2><a class="todo" href="' + s.href + '">Ver todo →</a></div>' +
-        '<p class="lema">' + s.lema + '</p>' +
-        (items.length ? items.map(function (i) { return '<article class="item">' + disco(i) + '<div><span class="etiqueta">' + s.tag + '</span><h3>' + i.t + '</h3><small>' + i.m + '</small></div></article>'; }).join('') : vacio(s.vacio)) + '</section>';
+      return '<section class="tarjeta" id="' + k + '"><div class="tarjeta-cab"><h2>' + esc(S.n) + '</h2><a class="todo" href="' + X.pre + '/' + k + '.html">' + esc(X.ui.verTodo) + '</a></div>' +
+        '<p class="lema">' + esc(S.lema) + '</p>' +
+        (items.length ? items.map(function (i) { return '<article class="item">' + disco(i, X) + '<div><span class="etiqueta">' + esc(tag) + '</span><h3>' + i.t + '</h3><small>' + i.m + '</small></div></article>'; }).join('') : vacio(S.vacio)) + '</section>';
     }).join('');
   }
 
-  function eventos(D, ahora) {
+  function eventos(D, ahora, X) {
+    X = X || ctx(null, 'es');
     var todos = ordenar(D, ahora).todos;
-    if (!todos.length) return vacio('Todavía no hay eventos cargados. El calendario llega pronto.');
+    if (!todos.length) return vacio(X.ui.vacioEventos);
     return todos.map(function (x) {
-      var e = x.e, p = partes(e.inicio);
-      var nombre = e.link ? '<a href="' + esc(e.link) + '" target="_blank" rel="noopener" style="color:inherit">' + esc(e.nombre) + '</a>' : esc(e.nombre);
+      var e = x.e, p = partes(e.inicio, X.loc), t = X.ev(e);
+      var nombre = e.link ? '<a href="' + esc(e.link) + '" target="_blank" rel="noopener" style="color:inherit">' + esc(t.nombre) + '</a>' : esc(t.nombre);
       return '<article class="fila ' + (x.est === 'fin' ? 'fin' : '') + '">' +
         '<div class="fecha ' + (x.est === 'vivo' ? 'vivo' : x.est === 'prox' ? 'prox' : '') + '"><b>' + p.dia + '</b><span>' + p.mes + '</span></div>' +
-        '<div class="cuerpo"><h2>' + nombre + '</h2><span class="meta">' + esc(e.ciudad) + ', ' + esc(e.pais) + (e.formato ? ' · ' + esc(e.formato) : '') + '</span></div>' +
-        '<span class="estado ' + x.est + '">' + (x.est === 'vivo' ? '<span class="punto ws-blink"></span>' : '') + ETQ[x.est] + '</span></article>';
+        '<div class="cuerpo"><h2>' + nombre + '</h2><span class="meta">' + esc(X.ciudad(e.ciudad)) + ', ' + esc(X.pais(e.pais)) + (t.formato ? ' · ' + esc(t.formato) : '') + '</span></div>' +
+        '<span class="estado ' + x.est + '">' + (x.est === 'vivo' ? '<span class="punto ws-blink"></span>' : '') + esc(X.ui.estados[x.est]) + '</span></article>';
     }).join('');
   }
 
-  function notas(lista, tag) {
-    if (!lista || !lista.length) return vacio('Todavía no hay notas acá. La primera aparece pronto.');
-    return lista.map(function (n) {
-      return '<article class="fila">' + (n.foto ? '<img class="circ" src="' + esc(n.foto) + '" alt="" width="84" height="84">' : '<div class="circ"></div>') + '<div class="cuerpo"><span class="etiqueta">' + (n.primera ? 'PRIMERA NOTA' : tag) + '</span><h2>' + esc(n.titulo) + '</h2><span class="meta">' + esc(n.fecha) + ' · ' + esc(n.minutos) + ' min</span></div>' +
-        (n.url ? '<a class="leer" href="' + esc(n.url) + '">Leer →</a>' : '') + '</article>';
+  function notas(lista, tag, X) {
+    X = X || ctx(null, 'es');
+    if (!lista || !lista.length) return vacio(X.ui.vacioNotas);
+    return lista.map(function (n0) {
+      var n = X.nota(n0);
+      return '<article class="fila">' + (n0.foto ? '<img class="circ" src="' + esc(n0.foto) + '" alt="" width="84" height="84">' : '<div class="circ"></div>') + '<div class="cuerpo"><span class="etiqueta">' + esc(n0.primera ? X.ui.primera : tag) + '</span><h2>' + esc(n.titulo) + '</h2><span class="meta">' + esc(n0.fecha) + ' · ' + esc(n0.minutos) + ' ' + esc(X.ui.min) + (n.es ? ' · ' + esc(X.ui.soloEs) : '') + '</span></div>' +
+        (n.url ? '<a class="leer" href="' + esc(n.url) + '">' + esc(X.ui.leer) + '</a>' : '') + '</article>';
     }).join('');
   }
 
-  return { esc: esc, partes: partes, ordenar: ordenar, hero: hero, secciones: secciones, eventos: eventos, notas: notas };
+  return { esc: esc, partes: partes, ordenar: ordenar, hero: hero, secciones: secciones, eventos: eventos, notas: notas, ctx: ctx };
 });
