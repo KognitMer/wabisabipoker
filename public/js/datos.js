@@ -92,11 +92,11 @@ window.WS_DATOS = {
   ],
   entrevistas: [
     { titulo: "Personas detrás de las cartas #5: Mateo C.", fecha: "16/11/2026", minutos: 3, url: "/notas/personas-detras-de-las-cartas-5-mateo-c.html" },
-    { titulo: "Las personas detrás de las cartas #4: Héctor (Fiukz)", fecha: "14/11/2026", minutos: 2, url: "/notas/las-personas-detras-de-las-cartas-4-hector-fiukz.html" },
-    { titulo: "Personas detrás de las cartas #3: Martín Celume", fecha: "04/11/2026", minutos: 2, url: "/notas/personas-detras-de-las-cartas-3-martin-celume.html" },
-    { titulo: "Personas detrás de las cartas #2: Jose (EPT) González", fecha: "26/09/2026", minutos: 5, url: "/notas/personas-detras-de-las-cartas-2-jose-ept-gonzalez.html" },
-    { titulo: "Personas detrás de las cartas #1: Tullio Bertoli", fecha: "11/09/2026", minutos: 4, url: "/notas/personas-detras-de-las-cartas-1-tullio-bertoli.html" },
-    { titulo: "Personas detrás de las cartas.", fecha: "11/09/2026", minutos: 2, url: "/notas/personas-detras-de-las-cartas.html", primera: true }
+    { titulo: "Las personas detrás de las cartas #4: Héctor (Fiukz)", fecha: "14/11/2026", minutos: 2, url: "/notas/las-personas-detras-de-las-cartas-4-hector-fiukz.html", foto: "/img/entrevistas/las-personas-detras-de-las-cartas-4-hector-fiukz.jpg" },
+    { titulo: "Personas detrás de las cartas #3: Martín Celume", fecha: "04/11/2026", minutos: 2, url: "/notas/personas-detras-de-las-cartas-3-martin-celume.html", foto: "/img/entrevistas/personas-detras-de-las-cartas-3-martin-celume.jpg" },
+    { titulo: "Personas detrás de las cartas #2: Jose (EPT) González", fecha: "26/09/2026", minutos: 5, url: "/notas/personas-detras-de-las-cartas-2-jose-ept-gonzalez.html", foto: "/img/entrevistas/personas-detras-de-las-cartas-2-jose-ept-gonzalez.jpg" },
+    { titulo: "Personas detrás de las cartas #1: Tullio Bertoli", fecha: "11/09/2026", minutos: 4, url: "/notas/personas-detras-de-las-cartas-1-tullio-bertoli.html", foto: "/img/entrevistas/personas-detras-de-las-cartas-1-tullio-bertoli.jpg" },
+    { titulo: "Personas detrás de las cartas.", fecha: "11/09/2026", minutos: 2, url: "/notas/personas-detras-de-las-cartas.html", foto: "/img/entrevistas/personas-detras-de-las-cartas.jpg", primera: true }
   ],
   river: [
     { titulo: "Hola, soy María", fecha: "15/12/2026", minutos: 2, url: "/notas/hola-soy-maria.html", foto: "/img/maria.jpg", primera: true }
