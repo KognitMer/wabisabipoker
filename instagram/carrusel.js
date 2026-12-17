@@ -16,7 +16,7 @@ const W = 1080, H = 1350, n = spec.laminas.length;
 
 const css = font('St', 'stardos-stencil-latin-700', 700) + font('In', 'inter-latin-400', 400) + font('In', 'inter-latin-600', 600) + font('Ma', 'permanent-marker-latin-400', 400) + `
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:${W}px;height:${H}px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 36%,#167357,#0c4a39 62%,#072e25);color:#fdf6e6;font-family:In}
+body{width:${W}px;height:${H}px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 36%,#14708f,#0f5a73 55%,#0a4659);color:#fdf6e6;font-family:In}
 .riel{position:absolute;left:0;top:0}
 main{position:absolute;left:80px;right:80px;top:64px;bottom:236px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:40px}
 h1{font-family:St;font-size:118px;line-height:1.02;text-shadow:0 6px 0 rgba(0,0,0,.3)}
@@ -24,7 +24,7 @@ h2{font-family:St;font-size:76px;line-height:1.08}
 p{font-size:42px;line-height:1.4;max-width:860px}
 .mano{font-family:Ma;color:#ffd36a;font-size:58px;line-height:1.2;transform:rotate(-4deg)}
 .lupa{position:relative;width:660px;height:660px;flex:none;margin-bottom:36px}
-.lupa .vidrio{position:absolute;inset:0;border-radius:50%;background:#fdf6e6;color:#10261f;border:26px solid #ffd36a;box-shadow:0 0 0 8px #0a4659,0 30px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:40px}
+.lupa .vidrio{position:absolute;inset:0;border-radius:50%;background:#fdf6e6;color:#0a2f3c;border:26px solid #ffd36a;box-shadow:0 0 0 8px #0a4659,0 30px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:40px}
 .lupa .mango{position:absolute;width:250px;height:66px;border-radius:40px;background:#f2733f;border:8px solid #0a4659;right:-90px;bottom:0;transform:rotate(45deg)}
 .lupa b{font-family:St;font-size:var(--t,104px);line-height:1;color:#0f5a73;white-space:nowrap}
 .lupa span{font-size:38px;max-width:500px;line-height:1.35}
@@ -38,14 +38,14 @@ footer .yo{display:flex;align-items:center;gap:20px}footer img{width:92px;height
 footer .sigue{font-family:Ma;color:#ffd36a;font-size:46px}
 .avatar{width:330px;height:330px;border-radius:50%;border:12px solid #ffd36a;box-shadow:0 30px 60px rgba(0,0,0,.45)}
 .l-mano{gap:14px}.l-mano h2{margin-bottom:6px}.l-mano .c{width:128px;height:164px;font-size:56px;border-radius:16px}.l-mano .cartas{padding:12px 0}.l-mano .quien{margin-bottom:-12px}.l-mano .mano{margin-top:10px;font-size:54px}
-.boton{background:#f2733f;color:#10261f;font-weight:600;font-size:44px;border-radius:999px;padding:24px 52px}
+.boton{background:#f2733f;color:#0a2f3c;font-weight:600;font-size:44px;border-radius:999px;padding:24px 52px}
 `;
 
 /* El riel de la mesa sigue de una lámina a la otra, así el carrusel se lee como una sola mesa */
 function riel(i) {
   let d = `M -40 1150`;
   for (let k = 0; k < n; k++) d += ` C ${k * W + 300} 1095 ${k * W + 780} 1205 ${(k + 1) * W} 1150`;
-  return `<svg class="riel" width="${W}" height="${H}" viewBox="${i * W} 0 ${W} ${H}"><path d="${d}" fill="none" stroke="#5a3420" stroke-width="34"/><path d="${d}" fill="none" stroke="#ffd36a" stroke-width="4" stroke-dasharray="2 22" stroke-linecap="round"/></svg>`;
+  return `<svg class="riel" width="${W}" height="${H}" viewBox="${i * W} 0 ${W} ${H}"><path d="${d}" fill="none" stroke="#9ad08f" stroke-width="34"/><path d="${d}" fill="none" stroke="#0a4659" stroke-width="5" stroke-dasharray="2 22" stroke-linecap="round"/></svg>`;
 }
 const carta = (s, gana) => `<div class="c ${/[♥♦]/.test(s) ? 'r' : ''} ${gana.includes(s) ? 'gana' : ''}"><span>${esc(s.slice(0, -1))}</span><span>${s.slice(-1)}\uFE0E</span></div>`;
 const abanico = (cs, gana) => `<div class="cartas">${cs.map((s, i) => { const k = i - (cs.length - 1) / 2; return carta(s, gana).replace('<div ', `<div style="transform:translateY(${(k * k * 6).toFixed(0)}px) rotate(${(k * 5).toFixed(1)}deg)" `); }).join('')}</div>`;
@@ -56,7 +56,7 @@ function fichas(total, puesto) {
   let o = '';
   for (let i = 0; i < total; i++) {
     const yo = i === puesto - 1, pisos = yo ? 9 : Math.max(2, 8 - i), x = i * paso + paso / 2;
-    for (let j = 0; j < pisos; j++) o += `<ellipse cx="${x}" cy="${270 - j * 22}" rx="${paso * 0.42}" ry="17" fill="${yo ? '#f2733f' : '#0f5a73'}" stroke="#fdf6e6" stroke-width="4" stroke-dasharray="${yo || j % 2 ? '14 8' : '8 14'}"/>`;
+    for (let j = 0; j < pisos; j++) o += `<ellipse cx="${x}" cy="${270 - j * 22}" rx="${paso * 0.42}" ry="17" fill="${yo ? '#f2733f' : '#9ad08f'}" stroke="#0a4659" stroke-width="4" stroke-dasharray="${yo || j % 2 ? '14 8' : '8 14'}"/>`;
     if (yo) o += `<path d="M ${x} 6 l 0 38 m -16 -16 l 16 18 l 16 -18" fill="none" stroke="#ffd36a" stroke-width="9" stroke-linecap="round"/>`;
   }
   return `<svg width="900" height="300" viewBox="0 0 900 300">${o}</svg>`;
