@@ -5,6 +5,7 @@
 // aparece en las láminas. Solo nacionalidades confirmadas (las de la nota). Países en minúsculas y sin tildes, los de BANDERAS en render.js.
 // En la portada, "ciudad" ("vegas" o "nasau", ver paisajes.js) dibuja el paisaje de la sede y "fondo" (ruta a una foto propia o con permiso) la reemplaza.
 // En torneos online no va ciudad.
+// Antes de la vista previa o de publicar, correr python3 instagram/glosario.py <json>, que explica la jerga al final del caption (pedido de María).
 // Las frases se escriben como habla la gente (María), sin traducciones raras del inglés. La jerga del poker que usa todo el mundo va tal cual, por ejemplo "semejante field" y no "campo gigante". Sin números de lámina (pedido de María).
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
