@@ -7,6 +7,7 @@
 // Todo torneo en vivo lleva su ciudad en la portada, nunca fondo liso. Si la sede no está en paisajes.js, se dibuja ahí.
 // En torneos online no va ciudad.
 // Con "arriba": true la portada junta todo en la mitad de arriba, para fondos que tienen lo importante abajo.
+// "aire" (px) baja el texto de la franja para dejar a la vista lo que hay en el medio del fondo.
 // Antes de la vista previa o de publicar, correr python3 instagram/glosario.py <json>, que explica la jerga al final del caption (pedido de María).
 // Las frases se escriben como habla la gente (María), sin traducciones raras del inglés. La jerga del poker que usa todo el mundo va tal cual, por ejemplo "semejante field" y no "campo gigante". Sin números de lámina (pedido de María).
 const { chromium } = require('playwright');
@@ -103,7 +104,7 @@ function fondo(s) {
   return s.ciudad ? `<svg class="riel" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${paisajes[s.ciudad]()}</svg>` : '';
 }
 const LAMINA = {
-  portada: (s) => s.ciudad || s.fondo ? `<div class="mano">${t(s.grito)}</div><h1>${t(s.titulo)}${bandera(s.pais)}</h1><img class="${s.foto ? 'retrato chico' : 'avatar chico'}" src="${s.foto ? uri(path.join(root, 'public', s.foto), 'image/jpeg') : vigia}"><p class="franja">${t(s.texto)}</p>` : `<div class="mano">${esc(s.grito)}</div><h1>${t(s.titulo)}${bandera(s.pais)}</h1>${s.foto ? `<img class="retrato" src="${uri(path.join(root, 'public', s.foto), 'image/jpeg')}">` : `<img class="avatar" src="${vigia}">`}<p>${t(s.texto)}</p>`,
+  portada: (s) => s.ciudad || s.fondo ? `<div class="mano">${t(s.grito)}</div><h1>${t(s.titulo)}${bandera(s.pais)}</h1><img class="${s.foto ? 'retrato chico' : 'avatar chico'}" src="${s.foto ? uri(path.join(root, 'public', s.foto), 'image/jpeg') : vigia}"><p class="franja"${s.aire ? ` style="margin-top:${s.aire}px"` : ''}>${t(s.texto)}</p>` : `<div class="mano">${esc(s.grito)}</div><h1>${t(s.titulo)}${bandera(s.pais)}</h1>${s.foto ? `<img class="retrato" src="${uri(path.join(root, 'public', s.foto), 'image/jpeg')}">` : `<img class="avatar" src="${vigia}">`}<p>${t(s.texto)}</p>`,
   dato: (s) => `<h2>${t(s.titulo)}</h2>${s.imagen ? lupaFoto(s) : lupa(s.grande, s.chico, s.tam)}<div class="mano">${t(s.nota)}</div>`,
   versiones: (s) => `<h2>${t(s.titulo)}</h2>${s.lados.map((l) => `<div class="version"><b>${t(l.quien)} dice</b><span>${t(l.dice)}</span></div>`).join('')}<div class="mano">${t(s.nota)}</div>`,
   fichas: (s) => `<h2>${t(s.titulo)}</h2><p>${t(s.texto)}</p>${fichas(s.pilas, s.valor)}<p>${t(s.pie)}</p><div class="mano">${t(s.nota)}</div>`,

@@ -3,10 +3,12 @@
  "laminas": [
   {
    "tipo": "portada",
-   "ciudad": "nuevayork",
    "grito": "¡abrió y se llenó!",
    "titulo": "Poker en Nueva York",
-   "texto": "La primera sala legal de la historia de la ciudad"
+   "texto": "La primera sala legal de la historia de la ciudad",
+   "fondo": "instagram/fotos/portada-nuevayork.jpg",
+   "arriba": true,
+   "aire": 230
   },
   {
    "tipo": "dato",
