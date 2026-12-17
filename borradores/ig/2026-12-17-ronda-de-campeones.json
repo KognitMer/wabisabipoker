@@ -3,10 +3,11 @@
  "laminas": [
   {
    "tipo": "portada",
-   "ciudad": "campeones",
    "grito": "¡ronda de campeones!",
    "titulo": "Festejo latino",
-   "texto": "Brazalete en Bahamas y más títulos"
+   "texto": "Brazalete en Bahamas y más títulos",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
   },
   {
    "tipo": "dato",

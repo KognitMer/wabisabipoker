@@ -6,6 +6,7 @@
 // En la portada, "ciudad" ("vegas", "nasau" o "rosario", ver paisajes.js) dibuja el paisaje de la sede y "fondo" (ruta a una foto propia o con permiso) la reemplaza.
 // Todo torneo en vivo lleva su ciudad en la portada, nunca fondo liso. Si la sede no está en paisajes.js, se dibuja ahí.
 // En torneos online no va ciudad.
+// Con "arriba": true la portada junta todo en la mitad de arriba, para fondos que tienen lo importante abajo.
 // Antes de la vista previa o de publicar, correr python3 instagram/glosario.py <json>, que explica la jerga al final del caption (pedido de María).
 // Las frases se escriben como habla la gente (María), sin traducciones raras del inglés. La jerga del poker que usa todo el mundo va tal cual, por ejemplo "semejante field" y no "campo gigante". Sin números de lámina (pedido de María).
 const { chromium } = require('playwright');
@@ -67,6 +68,7 @@ footer .sigue{font-family:Ma;color:#ffd36a;font-size:46px}
 .lupa.foto{width:520px;height:520px;margin-bottom:12px}main:has(.lupa.foto){gap:28px}main:has(.lupa.foto) h2{font-size:64px}.lupa.foto .vidrio{overflow:hidden;padding:0}.lupa.foto img{width:100%;height:100%;object-fit:cover}
 .l-dato p.franja{border-radius:40px;line-height:1.3}.franja b{font-family:St;font-size:60px;color:#ffd36a}
 .credito{font-size:20px;opacity:.75;margin-top:-28px}
+main.arriba{justify-content:flex-start;gap:28px;top:54px}main.arriba .avatar.chico{width:210px;height:210px}
 .boton{background:#f2733f;color:#0a2f3c;font-weight:600;font-size:44px;border-radius:999px;padding:24px 52px}
 `;
 
@@ -113,7 +115,7 @@ const LAMINA = {
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: W, height: H } });
   for (let i = 0; i < n; i++) {
     const s = spec.laminas[i];
-    await p.setContent(`<!doctype html><meta charset="utf-8"><style>${css}</style>${fondo(s)}${riel(i)}<main class="l-${s.tipo}${s.ciudad || s.fondo ? ' escena' : ''}">${LAMINA[s.tipo](s)}</main><footer><span class="yo"><img src="${vigia}">@elvigiaredactor</span>${i < n - 1 ? '<span class="sigue">seguí →</span>' : '<span class="sigue">Wabi Sabi Poker</span>'}</footer>`);
+    await p.setContent(`<!doctype html><meta charset="utf-8"><style>${css}</style>${fondo(s)}${riel(i)}<main class="l-${s.tipo}${s.ciudad || s.fondo ? ' escena' : ''}${s.arriba ? ' arriba' : ''}">${LAMINA[s.tipo](s)}</main><footer><span class="yo"><img src="${vigia}">@elvigiaredactor</span>${i < n - 1 ? '<span class="sigue">seguí →</span>' : '<span class="sigue">Wabi Sabi Poker</span>'}</footer>`);
     await p.evaluate(() => document.fonts.ready);
     const desborda = await p.evaluate(() => { const m = document.querySelector('main'), r = m.getBoundingClientRect(); return [...m.children].some((e) => { const c = e.getBoundingClientRect(); return c.top < r.top - 20 || c.bottom > r.bottom + 20; }); });
     const pisan = await p.evaluate(() => { const c = [...document.querySelector('main').children].map((e) => e.getBoundingClientRect()); return c.some((a, i) => i && a.top < c[i - 1].bottom - 2); });
