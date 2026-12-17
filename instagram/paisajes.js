@@ -38,4 +38,30 @@ function vegas() {
   o += palma(60, 1100, 1, '#071f2a') + palma(1020, 1100, 1.15, '#071f2a');
   return o;
 }
-module.exports = { nasau, vegas };
+function rosario() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4659"/><stop offset=".45" stop-color="#0f5a73"/><stop offset=".64" stop-color="#f2733f"/><stop offset=".74" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  o += `<circle cx="620" cy="935" r="90" fill="#fdf6e6"/>`;
+  // puente Rosario Victoria, atirantado
+  [720, 960].forEach((px) => {
+    for (let k = 1; k <= 5; k++) o += `<path d="M${px - k * 24} 950 L${px} ${705 + k * 14} L${px + k * 24} 950" fill="none" stroke="#fdf6e6" stroke-width="2.5" opacity=".75"/>`;
+    o += r(px - 7, 690, 14, 320, '#0a2f3c', 3);
+  });
+  o += r(500, 945, 580, 14, '#0a2f3c');
+  // Monumento a la Bandera
+  o += `<path d="M118 1010 L134 600 L170 560 L206 600 L222 1010Z" fill="#fdf6e6"/><path d="M170 560 L206 600 L222 1010 H170Z" fill="#d9d2c0"/>` + r(163, 640, 14, 300, '#0f5a73', 7) + r(167, 470, 6, 92, '#fdf6e6');
+  o += `<g transform="translate(173 472)"><path d="M0 0 C30 -12 60 12 96 0 V20 C60 32 30 8 0 20Z" fill="#74c3e8"/><path d="M0 20 C30 8 60 32 96 20 V40 C60 52 30 28 0 40Z" fill="#fff"/><path d="M0 40 C30 28 60 52 96 40 V60 C60 72 30 48 0 60Z" fill="#74c3e8"/><circle cx="48" cy="30" r="8" fill="#ffd36a"/></g>`;
+  o += r(60, 940, 220, 70, '#fdf6e6', 4) + r(40, 985, 260, 25, '#d9d2c0', 3);
+  for (let x = 76; x < 270; x += 32) o += r(x, 952, 12, 34, '#0f5a73', 6);
+  // edificios de la costanera
+  [[300, 70, 150], [378, 58, 205], [444, 76, 120]].forEach(([x, w, h], k) => {
+    o += r(x, 1010 - h, w, h, k % 2 ? '#0a2f3c' : '#0a4659');
+    for (let j = 1028 - h; j < 990; j += 28) for (let i = x + 10; i < x + w - 12; i += 22) if ((i * 7 + j * 3) % 5 > 1) o += r(i, j, 9, 13, '#ffd36a');
+  });
+  // río Paraná
+  o += r(0, 1008, 1080, 342, '#00899e') + r(0, 1062, 1080, 288, '#00abc9');
+  [1025, 1045, 1085].forEach((y, i) => { for (let x = 40 + i * 70; x < 1080; x += 230) o += r(x, y, 90, 6, '#fdf6e6', 3); });
+  o += r(0, 1004, 540, 14, '#9ad08f') + palma(62, 1100, 1, '#0a2f3c') + palma(1020, 1105, 1.1, '#0a2f3c');
+  return o;
+}
+
+module.exports = { nasau, vegas, rosario };
