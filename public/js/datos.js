@@ -120,3 +120,38 @@ window.WS_DATOS = {
     { titulo: "Hola, soy María", fecha: "15/12/2026", minutos: 2, url: "/notas/hola-soy-maria.html", foto: "/img/maria.jpg", primera: true }
   ]
 };
+
+/* Cinta del inicio, una frase motivadora por día (van rotando en orden). Se pueden editar o sumar. */
+window.WS_DATOS.frases = [
+  {"es": "Una mala mano no define tu juego", "en": "One bad hand does not define your game", "fr": "Une mauvaise main ne définit pas ton jeu", "pt": "Uma mão ruim não define o seu jogo"},
+  {"es": "Decidí bien y dejá que las cartas hagan lo suyo", "en": "Decide well and let the cards do their thing", "fr": "Décide bien et laisse les cartes faire le reste", "pt": "Decida bem e deixe as cartas fazerem o resto"},
+  {"es": "La paciencia también es una jugada", "en": "Patience is a move too", "fr": "La patience est aussi un coup", "pt": "Paciência também é jogada"},
+  {"es": "Foldear a tiempo es ganar algo", "en": "Folding in time is a win too", "fr": "Se coucher à temps, c’est déjà gagner", "pt": "Foldar na hora certa também é ganhar"},
+  {"es": "Cada error es una mano más de aprendizaje", "en": "Every mistake is one more hand of learning", "fr": "Chaque erreur est une main de plus pour apprendre", "pt": "Cada erro é mais uma mão de aprendizado"},
+  {"es": "Respirá antes de pagar", "en": "Breathe before you call", "fr": "Respire avant de payer", "pt": "Respire antes de pagar"},
+  {"es": "No persigas lo perdido, cuidá lo que viene", "en": "Do not chase what is gone, look after what comes next", "fr": "Ne cours pas après le perdu, soigne la suite", "pt": "Não corra atrás do perdido, cuide do que vem"},
+  {"es": "Lo imperfecto también tiene su belleza", "en": "Imperfection has its own beauty", "fr": "L’imparfait a aussi sa beauté", "pt": "O imperfeito também tem beleza"},
+  {"es": "Jugá tu juego, no el ego de otro", "en": "Play your game, not someone else’s ego", "fr": "Joue ton jeu, pas l’ego des autres", "pt": "Jogue o seu jogo, não o ego dos outros"},
+  {"es": "Mientras tengas fichas, hay partida", "en": "A chip and a chair is still a game", "fr": "Tant qu’il te reste un jeton, la partie continue", "pt": "Enquanto houver ficha, há jogo"},
+  {"es": "El resultado de hoy no cuenta toda la historia", "en": "Today’s result is not the whole story", "fr": "Le résultat du jour ne dit pas tout", "pt": "O resultado de hoje não conta tudo"},
+  {"es": "Estudiar un rato vale más que quejarse dos", "en": "A little study beats a lot of complaining", "fr": "Étudier un peu vaut mieux que râler beaucoup", "pt": "Estudar um pouco vale mais que reclamar muito"},
+  {"es": "La calma es una ventaja", "en": "Calm is an edge", "fr": "Le calme est un avantage", "pt": "Calma é vantagem"},
+  {"es": "Saber parar también es saber jugar", "en": "Knowing when to stop is part of the game", "fr": "Savoir s’arrêter, c’est aussi savoir jouer", "pt": "Saber parar também é saber jogar"},
+  {"es": "Confiá en tu lectura y aprendé de ella", "en": "Trust your read and learn from it", "fr": "Fie-toi à ta lecture et apprends d’elle", "pt": "Confie na sua leitura e aprenda com ela"},
+  {"es": "El river no perdona, pero enseña", "en": "The river can be harsh, but it teaches", "fr": "La river ne pardonne pas, mais elle enseigne", "pt": "O river não perdoa, mas ensina"},
+  {"es": "Una decisión a la vez", "en": "One decision at a time", "fr": "Une décision à la fois", "pt": "Uma decisão de cada vez"},
+  {"es": "La constancia le gana al apuro", "en": "Consistency beats hurry", "fr": "La constance bat la précipitation", "pt": "Constância vence a pressa"},
+  {"es": "Hoy es buen día para jugar tu mejor versión", "en": "Today is a good day to play your best game", "fr": "Aujourd’hui, joue ta meilleure version", "pt": "Hoje é um bom dia para jogar a sua melhor versão"},
+  {"es": "Perder una mano no es perder el rumbo", "en": "Losing a hand is not losing your way", "fr": "Perdre une main, ce n’est pas perdre le cap", "pt": "Perder uma mão não é perder o rumo"},
+  {"es": "Mirá la mesa, ahí está la información", "en": "Watch the table, the information is there", "fr": "Regarde la table, l’information est là", "pt": "Olhe a mesa, a informação está ali"},
+  {"es": "El que aprende siempre suma", "en": "Whoever keeps learning keeps adding up", "fr": "Qui apprend avance toujours", "pt": "Quem aprende sempre soma"},
+  {"es": "Primero la cabeza, después las fichas", "en": "Head first, chips second", "fr": "La tête d’abord, les jetons ensuite", "pt": "Primeiro a cabeça, depois as fichas"},
+  {"es": "No hace falta jugar todas", "en": "You do not have to play every hand", "fr": "Pas besoin de jouer toutes les mains", "pt": "Não precisa jogar todas"},
+  {"es": "La suerte va y viene, el criterio se queda", "en": "Luck comes and goes, judgment stays", "fr": "La chance va et vient, le jugement reste", "pt": "A sorte vai e vem, o critério fica"},
+  {"es": "Disfrutá el camino, también es parte del premio", "en": "Enjoy the road, it is part of the prize", "fr": "Savoure le chemin, il fait partie du prix", "pt": "Curta o caminho, ele também é prêmio"},
+  {"es": "Un buen descanso mejora cualquier estrategia", "en": "Good rest improves any strategy", "fr": "Un bon repos améliore toute stratégie", "pt": "Um bom descanso melhora qualquer estratégia"},
+  {"es": "Animate, pero con un plan", "en": "Be bold, but have a plan", "fr": "Ose, mais avec un plan", "pt": "Arrisque, mas com um plano"},
+  {"es": "La mesa de mañana empieza en lo que aprendés hoy", "en": "Tomorrow’s table starts with what you learn today", "fr": "La table de demain commence avec ce que tu apprends aujourd’hui", "pt": "A mesa de amanhã começa no que você aprende hoje"},
+  {"es": "Tratá bien a la mesa y a tu cabeza", "en": "Be kind to the table and to your mind", "fr": "Prends soin de la table et de ta tête", "pt": "Trate bem a mesa e a sua cabeça"},
+  {"es": "Equivocarse es parte del juego, seguí", "en": "Mistakes are part of the game, keep going", "fr": "Se tromper fait partie du jeu, continue", "pt": "Errar faz parte do jogo, siga"},
+];

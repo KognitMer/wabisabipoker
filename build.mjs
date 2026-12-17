@@ -136,6 +136,7 @@ for (const lg of LANGS) {
     lg, ruta: '/index.html', pag: 'inicio',
     titulo: u.home.titulo, desc: u.home.desc, ld: [sitioLD(lg)],
     cuerpo: `<h1 class="solo-lectores">${esc(u.home.h1)}</h1>
+<div class="cinta cinta-dia" role="note"><div class="cinta-pista" id="cinta-dia">${R.cinta(D, ahora, lg)}</div></div>
 <section class="hero" id="hero">
   <div class="wrap hero-inner">
     <div class="hero-col">

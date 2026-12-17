@@ -8,6 +8,7 @@
   var ahora = Date.now(), pag = document.body.getAttribute('data-pagina');
   if (pag === 'inicio') {
     var h = R.hero(D, ahora, X);
+    $('#cinta-dia').innerHTML = R.cinta(D, ahora, document.documentElement.lang || 'es');
     $('#hero-chip').textContent = h.chip;
     $('#hero-titulo').textContent = h.titulo;
     $('#hero-meta').textContent = h.meta;

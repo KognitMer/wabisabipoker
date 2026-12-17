@@ -242,3 +242,10 @@ footer a{font-size:15px;min-height:44px;display:flex;align-items:center}
   .fichas-caen svg:nth-child(8){right:34px;width:28px;height:28px;animation-duration:18s;animation-delay:-9s}
 }
 @keyframes caer{from{transform:translateY(0) rotate(0deg)}to{transform:translateY(calc(100vh + 140px)) rotate(360deg)}}
+
+/* Cinta con la frase del día, entre la cabecera y la portada */
+.cinta-dia{margin:0;text-transform:uppercase;font-size:14px}
+.cinta-dia .frase{display:inline-block;padding-right:64px}
+.cinta-dia .mitad{display:inline-block}
+@media (min-width:1900px){.cinta-dia .frase{padding-right:200px}}
+@media (prefers-reduced-motion:reduce){.cinta-dia{text-align:center}.cinta-dia .frase~.frase,.cinta-dia .mitad~.mitad{display:none}.cinta-dia .frase{padding:0}}
