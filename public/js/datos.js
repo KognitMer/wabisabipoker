@@ -13,7 +13,7 @@ window.WS_DATOS = {
        hay textos de ejemplo). Cuando ya tengas contenido real, ponelo en true.
      --------------------------------------------------------------- */
   config: {
-    sitio: "https://wabisabipoker.com",
+    sitio: "https://www.wabisabipoker.com",
     indexar: true,
     instagram: "wabisabimerr",
     autora: "María (MER)"
