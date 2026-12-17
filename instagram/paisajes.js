@@ -95,11 +95,20 @@ function campeones() {
   for (let i = 0; i < 110; i++) { const x = (i * 263) % 1080, y = (i * 157) % 860; o += `<rect x="${x}" y="${y}" width="${9 + (i % 3) * 4}" height="${20 + (i % 4) * 4}" rx="3" fill="${colores[i % 5]}" opacity=".85" transform="rotate(${(i * 47) % 180} ${x} ${y})"/>`; }
   // mesa
   o += `<ellipse cx="540" cy="1190" rx="760" ry="230" fill="#0a2f3c"/><ellipse cx="540" cy="1190" rx="700" ry="196" fill="#1f7a4d"/>`;
-  // trofeos
-  const trofeo = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-52 -190 H52 C52 -100 26 -78 10 -72 V-30 H34 V-14 H48 V10 H-48 V-14 H-34 V-30 H-10 V-72 C-26 -78 -52 -100 -52 -190Z" fill="#ffd36a"/><path d="M-52 -172 C-100 -172 -92 -104 -38 -104 M52 -172 C100 -172 92 -104 38 -104" fill="none" stroke="#ffd36a" stroke-width="13"/><rect x="-48" y="-6" width="96" height="16" fill="#c89b3c"/><text x="0" y="-122" text-anchor="middle" font-size="58" fill="#0a4659">♠</text></g>`;
-  o += trofeo(150, 1040, 1.25) + trofeo(940, 1050, 1);
+  // trofeo de ficha gigante con dos cartas arriba
+  const carta = (x, y, g, p, c) => `<g transform="translate(${x} ${y}) rotate(${g})"><rect x="-34" y="-96" width="68" height="96" rx="9" fill="#fdf6e6" stroke="#0a2f3c" stroke-width="3"/><text x="-14" y="-60" text-anchor="middle" font-size="34" font-weight="700" fill="${c}">A</text><text x="4" y="-22" text-anchor="middle" font-size="44" fill="${c}">${p}</text></g>`;
+  o += `<g transform="translate(112 1090)">` + carta(-18, -206, -20, '\u2660', '#141312') + carta(22, -206, 18, '\u2665', '#b30f0f') +
+    `<circle cy="-142" r="80" fill="#f2733f" stroke="#ffd36a" stroke-width="9"/><circle cy="-142" r="66" fill="none" stroke="#fdf6e6" stroke-width="17" stroke-dasharray="26 25.8"/><circle cy="-142" r="45" fill="#0a4659" stroke="#ffd36a" stroke-width="5"/><text y="-122" text-anchor="middle" font-size="58" fill="#ffd36a">\u2663</text>` +
+    `<path d="M-14 -64 H14 L28 -20 H-28Z" fill="#c89b3c"/><rect x="-66" y="-22" width="132" height="24" rx="6" fill="#ffd36a"/><rect x="-78" y="0" width="156" height="30" rx="6" fill="#0a2f3c" stroke="#c89b3c" stroke-width="4"/></g>`;
+  // brazalete de campeón sobre su soporte
+  o += `<g transform="translate(958 1090)"><path d="M-84 30 L-62 -40 H62 L84 30Z" fill="#7a1f3d"/><rect x="-92" y="24" width="184" height="20" rx="8" fill="#0a2f3c" stroke="#c89b3c" stroke-width="4"/>` +
+    `<g transform="translate(0 -118) rotate(-9)"><ellipse rx="86" ry="96" fill="none" stroke="#c89b3c" stroke-width="34"/><ellipse rx="86" ry="96" fill="none" stroke="#ffd36a" stroke-width="24" stroke-dasharray="21 6"/>` +
+    `<circle cy="92" r="50" fill="#ffd36a" stroke="#c89b3c" stroke-width="7"/><circle cy="92" r="35" fill="#0a4659"/><text y="110" text-anchor="middle" font-size="52" fill="#fdf6e6">\u2660</text>` +
+    Array.from({ length: 10 }, (_, i) => `<circle cx="${(43 * Math.cos(i * Math.PI / 5)).toFixed(1)}" cy="${(92 + 43 * Math.sin(i * Math.PI / 5)).toFixed(1)}" r="4.5" fill="#fdf6e6"/>`).join('') + `</g></g></g>`;
+  // destellos
+  [[52, 800], [196, 868], [884, 815], [1030, 880]].forEach(([x, y]) => { o += `<path d="M${x} ${y - 24} Q${x} ${y} ${x + 24} ${y} Q${x} ${y} ${x} ${y + 24} Q${x} ${y} ${x - 24} ${y} Q${x} ${y} ${x} ${y - 24}Z" fill="#fdf6e6"/>`; });
   // pilas de fichas
-  [[290, 1085, 7, '#f2733f'], [380, 1110, 4, '#74c3e8'], [715, 1110, 5, '#9ad08f'], [805, 1085, 8, '#f2733f']].forEach(([x, y, n, c]) => { for (let j = 0; j < n; j++) o += `<ellipse cx="${x}" cy="${y - j * 16}" rx="50" ry="13" fill="${c}" stroke="#0a2f3c" stroke-width="3" stroke-dasharray="${j % 2 ? '14 8' : '8 14'}"/>`; });
+  [[265, 1120, 6, '#74c3e8'], [350, 1140, 4, '#f2733f'], [735, 1140, 5, '#9ad08f'], [820, 1120, 7, '#f2733f']].forEach(([x, y, n, c]) => { for (let j = 0; j < n; j++) o += `<ellipse cx="${x}" cy="${y - j * 16}" rx="46" ry="12" fill="${c}" stroke="#0a2f3c" stroke-width="3" stroke-dasharray="${j % 2 ? '14 8' : '8 14'}"/>`; });
   return o;
 }
 
