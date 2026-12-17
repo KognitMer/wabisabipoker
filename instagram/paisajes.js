@@ -64,4 +64,25 @@ function rosario() {
   return o;
 }
 
-module.exports = { nasau, vegas, rosario };
+function nuevayork() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".45" stop-color="#0f5a73"/><stop offset=".66" stop-color="#f2733f"/><stop offset=".76" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  for (let i = 0; i < 50; i++) o += `<circle cx="${(i * 197) % 1080}" cy="${(i * 89) % 520}" r="${1.5 + (i % 3)}" fill="#fdf6e6" opacity=".6"/>`;
+  // rascacielos
+  [[0, 90, 230], [95, 75, 300], [260, 80, 250], [345, 70, 190], [520, 85, 280], [610, 70, 210], [800, 80, 330], [885, 70, 240], [960, 120, 190]].forEach(([x, w, h], k) => {
+    o += r(x, 1010 - h, w, h, k % 2 ? '#0a2f3c' : '#0a4659');
+    for (let j = 1030 - h; j < 990; j += 30) for (let i = x + 10; i < x + w - 12; i += 22) if ((i * 7 + j * 3) % 5 > 1) o += r(i, j, 9, 14, (i + j) % 3 ? '#ffd36a' : '#fdf6e6');
+  });
+  // Empire State
+  o += r(180, 700, 76, 310, '#0a2f3c') + r(192, 640, 52, 62, '#0a2f3c') + r(204, 592, 28, 50, '#0a2f3c') + r(215, 520, 6, 74, '#0a2f3c') + r(204, 600, 28, 8, '#ffd36a') + r(192, 648, 52, 8, '#ffd36a');
+  for (let j = 718; j < 990; j += 30) for (let i = 192; i < 245; i += 18) o += r(i, j, 7, 15, '#ffd36a');
+  // edificio de corona escalonada
+  o += r(700, 720, 70, 290, '#0a2f3c') + [0, 1, 2].map((k) => `<path d="M${704 + k * 9} ${722 - k * 34} Q735 ${650 - k * 34} ${766 - k * 9} ${722 - k * 34}Z" fill="#fdf6e6" opacity="${0.95 - k * 0.1}"/>`).join('') + r(732, 560, 6, 70, '#fdf6e6');
+  // río
+  o += r(0, 1008, 1080, 342, '#00899e') + r(0, 1062, 1080, 288, '#00abc9');
+  [1028, 1048, 1086].forEach((y, i) => { for (let x = 40 + i * 70; x < 1080; x += 230) o += r(x, y, 90, 6, '#fdf6e6', 3); });
+  // Estatua de la Libertad
+  o += r(880, 1015, 120, 34, '#0a2f3c') + r(905, 958, 70, 58, '#d9d2c0') + `<path d="M920 958 L928 868 H952 L962 958Z" fill="#9ad08f"/><circle cx="940" cy="852" r="17" fill="#9ad08f"/><path d="M924 842 L918 822 L933 836 L940 814 L947 836 L962 822 L956 842Z" fill="#9ad08f"/><path d="M928 880 L896 828 L906 822 L942 870Z" fill="#9ad08f"/><path d="M892 826 Q888 800 902 790 Q914 806 908 826Z" fill="#ffd36a"/>`;
+  return o;
+}
+
+module.exports = { nasau, vegas, rosario, nuevayork };

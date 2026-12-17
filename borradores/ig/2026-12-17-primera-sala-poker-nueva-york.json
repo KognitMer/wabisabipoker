@@ -1,0 +1,41 @@
+{
+ "caption": "🗽 Nueva York ya tiene su primera sala de poker legal\n\nAbrió este jueves en Resorts World New York City y arrancó llena 👀 Por ahora solo cash, los torneos se esperan para febrero\n\n¿Te tienta ir a conocerla? Te leo 👇\n\n📲 Mandáselo a ese amigo que no se pierde ni un torneo\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #nuevayork #cashgame #pokerenvivo #pokerlatino\n\n📖 Cash game: mesa por plata, no es torneo",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "nuevayork",
+   "grito": "¡abrió y se llenó!",
+   "titulo": "Poker en Nueva York",
+   "texto": "La primera sala legal de la historia de la ciudad"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Para arrancar",
+   "grande": "40",
+   "chico": "mesas en Resorts World New York City",
+   "nota": "y van a sumar más 👀"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "La mesa más chica",
+   "grande": "$2/$5",
+   "chico": "No-Limit Hold'em, con entrada de US$300 a US$1.000",
+   "nota": "no es barato 😬"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "¿Y los torneos?",
+   "grande": "Febrero",
+   "tam": 96,
+   "chico": "por ahora solo se juega cash game",
+   "nota": "a esperar un poco ⏳"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Irías a jugar?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ]
+}

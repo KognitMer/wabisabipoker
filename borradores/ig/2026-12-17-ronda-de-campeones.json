@@ -1,0 +1,56 @@
+{
+ "caption": "🏆 Ronda de campeones\n\nGabriel Andrade, nacido en Ecuador, se llevó su primer brazalete en Bahamas 🌴 y el argentino Ariel Mantel ganó en Las Vegas. En Rosario también hubo festejos 🎉\n\n¿A cuál querés felicitar? Te leo 👇\n\n📲 Mandáselo a ese amigo que no se pierde ni un torneo\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsopparadise #pokerlatino #pokerargentino #ecuador\n\n📖 River: la última carta de la mesa",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "nasau",
+   "grito": "¡ronda de campeones!",
+   "titulo": "Festejo latino",
+   "texto": "Brazalete en Bahamas y más títulos"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Gabriel Andrade, su primer brazalete",
+   "grande": "US$515.000",
+   "tam": 80,
+   "chico": "PLOSSUS de US$10.000 en el WSOP Paradise, 254 entradas",
+   "nota": "escalera en el river 🔥"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Ariel Mantel gana en Las Vegas",
+   "grande": "US$35.494",
+   "tam": 84,
+   "chico": "Mixed Triple Draw de US$1.100 del WPT, 137 entradas",
+   "nota": "¡vamos! 💪"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "En Rosario, José Picans",
+   "grande": "US$11.370",
+   "tam": 84,
+   "chico": "Big Stack del Circuito Argentino de Poker, 60 entradas",
+   "nota": "aplausos 👏"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Y el cumpleañero Zachary Fischer",
+   "grande": "US$34.686",
+   "tam": 84,
+   "chico": "entre premio y recompensas en el Aria, volvió a ganar el día de su cumple",
+   "nota": "qué regalo 🎂"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién sigue festejando?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "Ariel Mantel": "argentina",
+  "José Picans": "argentina",
+  "Zachary Fischer": "estados unidos"
+ }
+}
