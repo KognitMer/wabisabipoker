@@ -1,0 +1,111 @@
+{
+ "caption": "🏝️ El Super Main del WSOP Paradise ya tiene mesa final\n\nQuedan siete y hoy se juegan US$8.000.000 💰 Bologna terminó 12º y los brasileños también quedaron en el camino 🥲\n\n¿Quién se lo lleva? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #bahamas #pokerlatino\n\n📖 Call: pagar la apuesta",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "nasau",
+   "grito": "¡quedan siete!",
+   "titulo": "Mesa final en Bahamas",
+   "texto": "Super Main Event del WSOP Paradise, entrada de US$26.000"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Para el campeón",
+   "grande": "US$8 M",
+   "tam": 120,
+   "chico": "y los siete ya tienen asegurados US$1.100.000",
+   "nota": "¡una locura! 🤯"
+  },
+  {
+   "tipo": "fichas",
+   "titulo": "Los cuatro de arriba",
+   "texto": "Así arrancan la mesa final",
+   "valor": 16000000,
+   "pilas": [
+    {
+     "nombre": "Eychenne",
+     "cifra": "254 M",
+     "millones": 254000000,
+     "yo": true
+    },
+    {
+     "nombre": "Lamb",
+     "cifra": "251 M",
+     "millones": 251000000
+    },
+    {
+     "nombre": "Srur",
+     "cifra": "141 M",
+     "millones": 141000000
+    },
+    {
+     "nombre": "Foxen",
+     "cifra": "121 M",
+     "millones": 121000000
+    }
+   ],
+   "pie": "Cada ficha de la pila vale unos 16 millones",
+   "nota": "casi pegados 👀"
+  },
+  {
+   "tipo": "mano",
+   "titulo": "El call de Srur",
+   "filas": [
+    {
+     "quien": "Srur",
+     "cartas": [
+      "10♥",
+      "7♠"
+     ]
+    },
+    {
+     "quien": "Eychenne",
+     "cartas": [
+      "J♦",
+      "9♦"
+     ]
+    },
+    {
+     "quien": "La mesa",
+     "cartas": [
+      "Q♠",
+      "7♣",
+      "4♠",
+      "A♠",
+      "10♠"
+     ]
+    }
+   ],
+   "gana": [
+    "7♠",
+    "Q♠",
+    "4♠",
+    "A♠",
+    "10♠"
+   ],
+   "nota": "color, y era bluff"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El argentino",
+   "grande": "12º",
+   "tam": 150,
+   "chico": "Juan Bologna cobra US$335.000",
+   "nota": "¡grande igual! 👏"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién gana este?",
+   "texto": "Dejame tu candidato en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "Eychenne": "francia",
+  "Lamb": "estados unidos",
+  "Srur": "estados unidos",
+  "Foxen": "estados unidos",
+  "Juan Bologna": "argentina"
+ }
+}

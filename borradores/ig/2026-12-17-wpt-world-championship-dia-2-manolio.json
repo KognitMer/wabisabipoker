@@ -1,0 +1,63 @@
+{
+ "caption": "🎰 El WPT World Championship entra en zona caliente\n\nQuedan 316 en Las Vegas, cobran 214 y Julian Manolio va arriba 👀 Phil Ivey sigue adentro\n\n¿Quién llega a la mesa final? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #wptworldchampionship #lasvegas #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "vegas",
+   "grito": "¡se viene la burbuja!",
+   "titulo": "Manolio al frente",
+   "texto": "WPT World Championship, entrada de US$10.400"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Después del Día 2",
+   "grande": "316",
+   "chico": "jugadores en carrera y cobran 214",
+   "nota": "a cuidar las fichas 😬"
+  },
+  {
+   "tipo": "fichas",
+   "titulo": "Los que van arriba",
+   "texto": "Al cierre del Día 2",
+   "valor": 130000,
+   "pilas": [
+    {
+     "nombre": "Manolio",
+     "cifra": "2.091.000",
+     "millones": 2091000,
+     "yo": true
+    },
+    {
+     "nombre": "Lopez Romero",
+     "cifra": "2.020.000",
+     "millones": 2020000
+    },
+    {
+     "nombre": "Harvell",
+     "cifra": "1.872.000",
+     "millones": 1872000
+    }
+   ],
+   "pie": "Cada ficha de la pila vale unas 130 mil",
+   "nota": "y Ivey con 836.000 👀"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Para el campeón",
+   "grande": "US$2,42 M",
+   "tam": 90,
+   "chico": "contando la entrada para la próxima temporada",
+   "nota": "a soñar 🤩"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién llega a la mesa final?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "Ivey": "estados unidos"
+ }
+}
