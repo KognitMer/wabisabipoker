@@ -1,0 +1,51 @@
+{
+ "caption": "🎰 El WPT World Championship ya juntó 1.465 entradas en Las Vegas\n\n782 jugadores pasan al Día 2 y Yifu He arranca arriba 👀 La inscripción tardía seguía abierta, así que el número puede crecer\n\n¿Quién pinta para la mesa final? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #wptworldchampionship #lasvegas #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡arrancó el grande!",
+   "titulo": "782 siguen en carrera",
+   "texto": "WPT World Championship, entrada de US$10.400"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Después de los Días 1",
+   "grande": "1.465",
+   "chico": "entradas y un pozo de más de US$14,3 millones, antes de cerrar la inscripción tardía",
+   "nota": "y puede crecer 📈"
+  },
+  {
+   "tipo": "fichas",
+   "titulo": "Los que van arriba",
+   "texto": "Al cierre de los tres Días 1",
+   "valor": 40000,
+   "pilas": [
+    {
+     "nombre": "Yifu He",
+     "cifra": "663.000",
+     "millones": 663000,
+     "yo": true
+    },
+    {
+     "nombre": "Graner",
+     "cifra": "634.000",
+     "millones": 634000
+    },
+    {
+     "nombre": "White",
+     "cifra": "593.000",
+     "millones": 593000
+    }
+   ],
+   "pie": "Cada ficha de la pila vale unas 40 mil",
+   "nota": "falta muchísimo 👀"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién llega a la mesa final?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ]
+}
