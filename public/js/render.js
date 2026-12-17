@@ -218,13 +218,12 @@
     return f ? '<svg class="bandera" viewBox="-90 -60 180 120" role="img" aria-label="' + esc(etiqueta) + '"><title>' + esc(etiqueta) + '</title>' + f() + '</svg>' : '';
   }
 
-  /* Frase del día para la cinta del inicio. Cambia a la medianoche de Uruguay (-03:00) */
+  /* Frase del día para la cinta del inicio. Cambia al mediodía de Uruguay (12:00, -03:00) */
   function cinta(D, ahora, lg) {
     var L = D.frases || [];
     if (!L.length) return '';
-    var f = L[Math.floor((ahora - 3 * 3600000) / 86400000) % L.length];
-    var titulo = { es: 'La frase de hoy', en: 'Today’s thought', fr: 'La phrase du jour', pt: 'A frase de hoje' };
-    return '<span class="cinta-titulo">♠ ' + (titulo[lg] || titulo.es) + ' ♠</span><span class="frase">' + esc(f[lg] || f.es) + '</span>';
+    var f = L[(Math.floor((ahora - 15 * 3600000) / 86400000) + 1) % L.length];
+    return '<span class="frase">' + esc(f[lg] || f.es) + '</span>';
   }
   return { cinta: cinta, esc: esc, temaEvento: temaEvento, slugTema: slugTema, banderita: banderita, partes: partes, ordenar: ordenar, hero: hero, secciones: secciones, eventos: eventos, notas: notas, ctx: ctx };
 });
