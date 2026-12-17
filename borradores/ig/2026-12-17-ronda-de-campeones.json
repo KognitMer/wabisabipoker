@@ -12,33 +12,33 @@
    "tipo": "dato",
    "titulo": "Gabriel Andrade, su primer brazalete",
    "grande": "US$515.000",
-   "tam": 80,
    "chico": "PLOSSUS de US$10.000 en el WSOP Paradise, 254 entradas",
-   "nota": "escalera en el river 🔥"
+   "nota": "escalera en el river 🔥",
+   "imagen": "instagram/fotos/ronda-andrade.jpg"
   },
   {
    "tipo": "dato",
    "titulo": "Ariel Mantel gana en Las Vegas",
    "grande": "US$35.494",
-   "tam": 84,
    "chico": "Mixed Triple Draw de US$1.100 del WPT, 137 entradas",
-   "nota": "¡vamos! 💪"
+   "nota": "¡vamos! 💪",
+   "imagen": "instagram/fotos/ronda-mantel.jpg"
   },
   {
    "tipo": "dato",
    "titulo": "En Rosario, José Picans",
    "grande": "US$11.370",
-   "tam": 84,
    "chico": "Big Stack del Circuito Argentino de Poker, 60 entradas",
-   "nota": "aplausos 👏"
+   "nota": "aplausos 👏",
+   "imagen": "instagram/fotos/ronda-picans.jpg"
   },
   {
    "tipo": "dato",
    "titulo": "Y el cumpleañero Zachary Fischer",
    "grande": "US$34.686",
-   "tam": 84,
-   "chico": "entre premio y recompensas en el Aria, volvió a ganar el día de su cumple",
-   "nota": "qué regalo 🎂"
+   "chico": "entre premio y recompensas, ganando en su cumple",
+   "nota": "qué regalo 🎂",
+   "imagen": "instagram/fotos/ronda-fischer.jpg"
   },
   {
    "tipo": "cierre",
@@ -50,7 +50,6 @@
  ],
  "banderas": {
   "Ariel Mantel": "argentina",
-  "José Picans": "argentina",
   "Zachary Fischer": "estados unidos"
  }
 }

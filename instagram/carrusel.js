@@ -64,8 +64,9 @@ footer .sigue{font-family:Ma;color:#ffd36a;font-size:46px}
 .l-portada.escena{text-shadow:0 3px 12px rgba(7,31,42,.8)}
 .version{background:#fdf6e6;color:#0a2f3c;border-radius:36px;padding:34px 44px;width:100%;display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 40px rgba(0,0,0,.3)}
 .version b{font-family:St;font-size:48px;color:#0f5a73}.version span{font-size:38px;line-height:1.35}
-.lupa.foto{width:570px;height:570px;margin-bottom:22px}.lupa.foto .vidrio{overflow:hidden;padding:0}.lupa.foto img{width:100%;height:100%;object-fit:cover}
+.lupa.foto{width:520px;height:520px;margin-bottom:12px}main:has(.lupa.foto){gap:28px}main:has(.lupa.foto) h2{font-size:64px}.lupa.foto .vidrio{overflow:hidden;padding:0}.lupa.foto img{width:100%;height:100%;object-fit:cover}
 .l-dato p.franja{border-radius:40px;line-height:1.3}.franja b{font-family:St;font-size:60px;color:#ffd36a}
+.credito{font-size:20px;opacity:.75;margin-top:-28px}
 .boton{background:#f2733f;color:#0a2f3c;font-weight:600;font-size:44px;border-radius:999px;padding:24px 52px}
 `;
 
@@ -79,7 +80,7 @@ const carta = (s, gana) => `<div class="c ${/[♥♦]/.test(s) ? 'r' : ''} ${gan
 const abanico = (cs, gana) => `<div class="cartas">${cs.map((s, i) => { const k = i - (cs.length - 1) / 2; return carta(s, gana).replace('<div ', `<div style="transform:translateY(${(k * k * 6).toFixed(0)}px) rotate(${(k * 5).toFixed(1)}deg)" `); }).join('')}</div>`;
 const lupa = (grande, chico, tam) => `<div class="lupa"><div class="mango"></div><div class="vidrio">${grande ? `<b style="--t:${tam || 104}px">${esc(grande)}</b>` : ''}<span>${t(chico)}</span></div></div>`;
 /* Lupa con una foto adentro (campo "imagen" de la lámina dato, ruta desde la raíz del repo; "foco" es el object-position) */
-const lupaFoto = (s) => `<div class="lupa foto"><div class="mango"></div><div class="vidrio"><img style="object-position:${s.foco || '50% 50%'}" src="${uri(path.join(root, s.imagen), 'image/jpeg')}"></div></div><p class="franja">${s.grande ? `<b>${esc(s.grande)}</b> ` : ''}${t(s.chico)}</p>`;
+const lupaFoto = (s) => `<div class="lupa foto"><div class="mango"></div><div class="vidrio"><img style="object-position:${s.foco || '50% 50%'}" src="${uri(path.join(root, s.imagen), 'image/jpeg')}"></div></div><p class="franja">${s.grande ? `<b>${esc(s.grande)}</b> ` : ''}${t(s.chico)}</p>${s.credito ? `<small class="credito">${esc(s.credito)}</small>` : ''}`;
 /* Pilas de fichas a escala, solo con cantidades publicadas. Sin dato se dibuja punteada, nunca se inventa */
 function fichas(pilas, valor) {
   const ancho = 900 / pilas.length, alto = 22, base = 520;
