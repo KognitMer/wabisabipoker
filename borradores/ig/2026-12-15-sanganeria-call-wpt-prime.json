@@ -1,5 +1,5 @@
 {
- "caption": "🏆 Rohan Sanganeria se quedó con el WPT Prime Championship en Las Vegas 🎰\n\nUS$1.130.580 después de un mano a mano de ida y vuelta, con un call enorme para cerrar 🔥\n\n¿Vos pagabas ese all-in? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #wptprime #lasvegas #pokerlatino\n\n📖 Field: total de inscriptos\nAll-in: poner todas las fichas\nCall: pagar la apuesta\nRiver: la última carta de la mesa",
+ "caption": "🏆 Rohan Sanganeria se quedó con el WPT Prime Championship en Las Vegas 🎰\n\nUS$1.130.580 después de un mano a mano de ida y vuelta, con un call enorme que dejó a su rival casi sin fichas 🔥\n\n¿Vos pagabas ese all-in? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #wptprime #lasvegas #pokerlatino\n\n📖 Field: total de inscriptos\nAll-in: poner todas las fichas\nCall: pagar la apuesta",
  "laminas": [
   {
    "tipo": "portada",
@@ -17,11 +17,77 @@
    "nota": "¡con semejante field! 🤯"
   },
   {
-   "tipo": "dato",
+   "tipo": "mano",
+   "titulo": "El call del torneo",
+   "filas": [
+    {
+     "quien": "Britton, all-in",
+     "cartas": [
+      "K♦",
+      "8♠"
+     ]
+    },
+    {
+     "quien": "Sanganeria, paga",
+     "cartas": [
+      "J♣",
+      "7♠"
+     ]
+    },
+    {
+     "quien": "la mesa",
+     "cartas": [
+      "9♣",
+      "7♦",
+      "6♣",
+      "9♥",
+      "4♠"
+     ]
+    }
+   ],
+   "gana": [
+    "7♠",
+    "7♦",
+    "9♣",
+    "9♥"
+   ],
+   "nota": "¡doble par y qué sangre fría! 🧊"
+  },
+  {
+   "tipo": "mano",
    "titulo": "La última mano",
-   "grande": "137 M",
-   "chico": "el all-in de Britton en el river, y Sanganeria lo pagó",
-   "nota": "¡qué sangre fría! 🧊"
+   "filas": [
+    {
+     "quien": "Sanganeria",
+     "cartas": [
+      "J♥",
+      "J♣"
+     ]
+    },
+    {
+     "quien": "Britton",
+     "cartas": [
+      "K♥",
+      "7♠"
+     ]
+    },
+    {
+     "quien": "la mesa",
+     "cartas": [
+      "8♣",
+      "7♣",
+      "4♦",
+      "J♦",
+      "2♥"
+     ]
+    }
+   ],
+   "gana": [
+    "J♥",
+    "J♣",
+    "J♦"
+   ],
+   "nota": "¡trío de jotas y título! 🏆"
   },
   {
    "tipo": "cierre",
