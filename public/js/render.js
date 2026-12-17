@@ -66,6 +66,7 @@
     'camboya': function () { return R(-90, -60, 180, 120, '#032ea1') + R(-90, -30, 180, 60, '#e00025') + '<path d="M-28 18H28V10H20V2L10 -4L4 -16H-4L-10 -4L-20 2V10H-28Z" fill="#ffffff"/>'; },
     'taiwan': function () { return R(-90, -60, 180, 120, '#fe0000') + R(-90, -60, 90, 60, '#000095') + '<circle cx="-45" cy="-30" r="15" fill="#ffffff"/><circle cx="-45" cy="-30" r="9" fill="#000095"/><circle cx="-45" cy="-30" r="7" fill="#ffffff"/>'; },
     'uruguay': function () { var o = ''; for (var i = 0; i < 9; i++) { o += R(-90, -60 + i * 40 / 3, 180, 40 / 3 + 0.4, i % 2 ? '#0038a8' : '#ffffff'); } return o + R(-90, -60, 200 / 3, 200 / 3 + 0.4, '#ffffff') + '<circle cx="-57" cy="-27" r="14" fill="#f6b40e"/>'; },
+    'ecuador': function () { return R(-90, -60, 180, 60, '#ffdd00') + R(-90, 0, 180, 30, '#034ea2') + R(-90, 30, 180, 30, '#ed1c24') + '<path d="M-27 -16Q0 -36 27 -16L17 -11L10 -19H-10L-17 -11Z" fill="#4a3728"/><ellipse cy="3" rx="14" ry="19" fill="#74c3e8" stroke="#c89b3c" stroke-width="4"/><path d="M-12 9Q0 -3 12 9Q7 20 0 21Q-7 20 -12 9Z" fill="#3f7f3a"/><circle cy="-6" r="4" fill="#ffdd00"/>'; },
     'argentina': function () { return R(-90, -60, 180, 40, '#74acdf') + R(-90, -20, 180, 40, '#ffffff') + R(-90, 20, 180, 40, '#74acdf') + '<circle r="9" fill="#f6b40e"/>'; },
     'estados unidos': function () {
       var o = '', i;
