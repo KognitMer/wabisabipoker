@@ -10,25 +10,38 @@
   },
   {
    "tipo": "dato",
+   "titulo": "Acá queda la sala",
+   "chico": "Resorts World, en Nueva York",
+   "nota": "abrió este jueves 🎉",
+   "imagen": "instagram/fotos/ny-resorts-world.jpg",
+   "foco": "74% 50%"
+  },
+  {
+   "tipo": "dato",
    "titulo": "Para arrancar",
    "grande": "40",
    "chico": "mesas en Resorts World New York City",
-   "nota": "y van a sumar más 👀"
+   "nota": "y van a sumar más 👀",
+   "imagen": "instagram/fotos/ny-sala-mesas.jpg",
+   "foco": "50% 70%"
   },
   {
    "tipo": "dato",
    "titulo": "La mesa más chica",
    "grande": "$2/$5",
    "chico": "No-Limit Hold'em, con entrada de US$300 a US$1.000",
-   "nota": "no es barato 😬"
+   "nota": "no es barato 😬",
+   "imagen": "instagram/fotos/ny-mesa-dealer.jpg",
+   "foco": "55% 40%"
   },
   {
    "tipo": "dato",
    "titulo": "¿Y los torneos?",
    "grande": "Febrero",
-   "tam": 96,
-   "chico": "por ahora solo se juega cash game",
-   "nota": "a esperar un poco ⏳"
+   "chico": "para los torneos, por ahora solo cash game",
+   "nota": "a esperar un poco ⏳",
+   "imagen": "instagram/fotos/ny-sala-columna.jpg",
+   "foco": "50% 40%"
   },
   {
    "tipo": "cierre",
