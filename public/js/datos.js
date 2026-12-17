@@ -13,8 +13,8 @@ window.WS_DATOS = {
        hay textos de ejemplo). Cuando ya tengas contenido real, ponelo en true.
      --------------------------------------------------------------- */
   config: {
-    sitio: "https://wabisabipoker.vercel.app",
-    indexar: false,
+    sitio: "https://wabisabipoker.com",
+    indexar: true,
     instagram: "wabisabimerr",
     autora: "María (MER)"
   },
