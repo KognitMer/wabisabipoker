@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Julian Manolio manda en el WPT World Championship y hoy llega la burbuja", fecha: "17/12/2026", minutos: 2, url: "/notas/wpt-world-championship-dia-2-manolio.html", foto: "/img/vigia-avatar.png" },
     { titulo: "El Super Main del WSOP Paradise ya tiene mesa final y Bologna se despidió en el camino", fecha: "17/12/2026", minutos: 3, url: "/notas/wsop-paradise-mesa-final-super-main.html", foto: "/img/vigia-avatar.png" },
     { titulo: "El WPT World Championship ya tiene 1.465 entradas y 782 clasificados al Día 2", fecha: "16/12/2026", minutos: 2, url: "/notas/wpt-world-championship-dia-1-782.html", foto: "/img/vigia-avatar.png" },
     { titulo: "El WPT World Championship cerró con 1.710 entradas y el campeón se lleva $2.420.000", fecha: "16/12/2026", minutos: 2, url: "/notas/wpt-world-championship-cierre-inscripcion.html", foto: "/img/vigia-avatar.png" },
