@@ -221,3 +221,24 @@ footer a{font-size:15px;min-height:44px;display:flex;align-items:center}
 .kognit-marca{display:flex;align-items:center}
 .kognit-marca img{display:block;height:40px;width:auto}
 .kognit-inline{height:1.3em;width:auto;vertical-align:-.3em}
+
+/* Lema bajo el logo, en el inicio */
+.marca-sitio{display:flex;flex-direction:column;align-items:center;gap:6px}
+.lema-sitio{margin:0;font-family:'Stardos Stencil',serif;font-weight:700;font-size:26px;letter-spacing:4px;text-transform:uppercase;color:var(--oro)}
+@media (max-width:600px){.marca-sitio{align-items:flex-start}.lema-sitio{font-size:17px;letter-spacing:3px}}
+
+/* Fichas que caen por los bordes (solo escritorio, y quietas si se pide menos movimiento) */
+.fichas-caen{display:none}
+@media (min-width:1024px) and (hover:hover) and (prefers-reduced-motion:no-preference){
+  .fichas-caen{display:block;position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+  .fichas-caen svg{position:absolute;top:-70px;opacity:.85;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35));animation:caer linear infinite}
+  .fichas-caen svg:nth-child(1){left:14px;width:44px;height:44px;animation-duration:13s;animation-delay:0s}
+  .fichas-caen svg:nth-child(2){right:18px;width:52px;height:52px;animation-duration:16s;animation-delay:-5s}
+  .fichas-caen svg:nth-child(3){left:40px;width:30px;height:30px;animation-duration:19s;animation-delay:-11s}
+  .fichas-caen svg:nth-child(4){right:52px;width:34px;height:34px;animation-duration:14s;animation-delay:-2s}
+  .fichas-caen svg:nth-child(5){left:8px;width:36px;height:36px;animation-duration:17s;animation-delay:-7s}
+  .fichas-caen svg:nth-child(6){right:8px;width:40px;height:40px;animation-duration:21s;animation-delay:-15s}
+  .fichas-caen svg:nth-child(7){left:52px;width:26px;height:26px;animation-duration:15s;animation-delay:-4s}
+  .fichas-caen svg:nth-child(8){right:34px;width:28px;height:28px;animation-duration:18s;animation-delay:-9s}
+}
+@keyframes caer{from{transform:translateY(0) rotate(0deg)}to{transform:translateY(calc(100vh + 140px)) rotate(360deg)}}
