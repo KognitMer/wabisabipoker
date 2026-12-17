@@ -44,6 +44,9 @@
   /* Banderas dentro de la lupa. Cada una se dibuja en una caja de 180x120 centrada en 0,0. */
   function R(x, y, w, h, c) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '"/>'; }
   var BANDERAS = {
+    'alemania': function () { return R(-90, -60, 180, 40, '#111111') + R(-90, -20, 180, 40, '#dd0000') + R(-90, 20, 180, 40, '#ffce00'); },
+    'chile': function () { return R(-90, -60, 180, 60, '#ffffff') + R(-90, 0, 180, 60, '#d52b1e') + R(-90, -60, 60, 60, '#0039a6') + '<path d="M-60 -48L-57.3 -39.7H-48.6L-55.6 -34.6L-52.9 -26.3L-60 -31.4L-67.1 -26.3L-64.4 -34.6L-71.4 -39.7H-62.7Z" fill="#ffffff"/>'; },
+    'venezuela': function () { var o = R(-90, -60, 180, 40, '#ffcc00') + R(-90, -20, 180, 40, '#00247d') + R(-90, 20, 180, 40, '#cf142b'); for (var i = 0; i < 8; i++) { var a = Math.PI * (1.12 + i * 0.76 / 7); o += '<circle cx="' + (34 * Math.cos(a)).toFixed(1) + '" cy="' + (22 + 34 * Math.sin(a)).toFixed(1) + '" r="3" fill="#ffffff"/>'; } return o; },
     'austria': function () { return R(-90, -60, 180, 40, '#ed2939') + R(-90, -20, 180, 40, '#ffffff') + R(-90, 20, 180, 40, '#ed2939'); },
     'bahamas': function () { return R(-90, -60, 180, 40, '#00abc9') + R(-90, -20, 180, 40, '#ffe900') + R(-90, 20, 180, 40, '#00abc9') + '<path d="M-90 -60L-14 0L-90 60Z" fill="#111111"/>'; },
     'brasil': function () { return R(-90, -60, 180, 120, '#009c3b') + '<path d="M-74 0L0 -46L74 0L0 46Z" fill="#ffdf00"/><circle r="25" fill="#002776"/><path d="M-24 -6Q2 -10 24 8" fill="none" stroke="#ffffff" stroke-width="5"/>'; },
