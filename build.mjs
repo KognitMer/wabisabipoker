@@ -98,7 +98,7 @@ ${ldTxt}
 <body data-pagina="${pag}">
 <a class="saltar" href="#contenido">${esc(u.skip)}</a>
 <header class="wrap top">
-  <div class="marca-sitio"><a class="logo" href="${x.pre}/index.html"><img src="/img/logo.svg" width="422" height="96" alt="${esc(u.logoAlt)}"></a></div>
+  <div class="marca-sitio"><a class="logo" href="${x.pre}/index.html"><img src="/img/logo-fichas.svg" width="500" height="96" alt="${esc(u.logoAlt)}"><span class="cascada" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#ffd36a" stroke="#0b3d4f"/><circle cx="10" cy="10" r="7" fill="none" stroke="#fdf6e6" stroke-width="3" stroke-dasharray="3.6 3.73"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#f37240" stroke="#0b3d4f"/><circle cx="10" cy="10" r="7" fill="none" stroke="#fdf6e6" stroke-width="3" stroke-dasharray="3.6 3.73"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#1b8a9e" stroke="#0b3d4f"/><circle cx="10" cy="10" r="7" fill="none" stroke="#fdf6e6" stroke-width="3" stroke-dasharray="3.6 3.73"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#f37240" stroke="#0b3d4f"/><circle cx="10" cy="10" r="7" fill="none" stroke="#fdf6e6" stroke-width="3" stroke-dasharray="3.6 3.73"/></svg></span></a></div>
   <nav aria-label="${esc(u.navLabel)}">${nav(lg, act, alts, fallback)}</nav>
 </header>
 ${FICHAS}
