@@ -4,7 +4,8 @@
 // "banderas" (objeto al tope del json) {"Nombre":"pais"} pone la banderita al lado de cada jugador, con el apellido o nombre tal como
 // aparece en las láminas. Solo nacionalidades confirmadas (las de la nota). Países en minúsculas y sin tildes, los de BANDERAS en render.js.
 // En la portada, "ciudad" ("vegas" o "nasau", ver paisajes.js) dibuja el paisaje de la sede y "fondo" (ruta a una foto propia o con permiso) la reemplaza.
-// En torneos online no va ciudad. Sin números de lámina (pedido de María).
+// En torneos online no va ciudad.
+// Las frases se escriben como habla la gente (María), sin traducciones raras del inglés. Por ejemplo "cuánta gente jugó" y no "campo gigante". Sin números de lámina (pedido de María).
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
