@@ -101,6 +101,7 @@ window.WS_DATOS = {
   ],
   noticias: [
     { titulo: "El Super Main del WSOP Paradise ya tiene mesa final y Bologna se despidió en el camino", fecha: "17/12/2026", minutos: 3, url: "/notas/wsop-paradise-mesa-final-super-main.html", foto: "/img/vigia-avatar.png" },
+    { titulo: "El WPT World Championship ya tiene 1.465 entradas y 782 clasificados al Día 2", fecha: "16/12/2026", minutos: 2, url: "/notas/wpt-world-championship-dia-1-782.html", foto: "/img/vigia-avatar.png" },
     { titulo: "El WPT World Championship cerró con 1.710 entradas y el campeón se lleva $2.420.000", fecha: "16/12/2026", minutos: 2, url: "/notas/wpt-world-championship-cierre-inscripcion.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Mark Lacoste ganó el Super High Roller del CAP en Rosario y ya se juega el Main Event", fecha: "16/12/2026", minutos: 3, url: "/notas/cap-gran-final-rosario-lacoste.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Sanganeria ganó el WPT Prime Championship, así se definió el heads-up", fecha: "15/12/2026", minutos: 3, url: "/notas/sanganeria-call-wpt-prime.html", foto: "/img/vigia-avatar.png" },
