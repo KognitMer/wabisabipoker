@@ -85,4 +85,22 @@ function nuevayork() {
   return o;
 }
 
-module.exports = { nasau, vegas, rosario, nuevayork };
+/* Portada genérica de festejo, para la ronda de campeones (no es de ninguna sede) */
+function campeones() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".55" stop-color="#0f5a73"/><stop offset=".82" stop-color="#f2733f"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  // reflectores
+  [[-40, 220, 420], [1120, 660, 860]].forEach(([x, a, b]) => { o += `<path d="M${x} -20 L${a} 1040 H${b}Z" fill="#fdf6e6" opacity=".09"/>`; });
+  // papelitos
+  const colores = ['#ffd36a', '#f2733f', '#9ad08f', '#74c3e8', '#fdf6e6'];
+  for (let i = 0; i < 110; i++) { const x = (i * 263) % 1080, y = (i * 157) % 860; o += `<rect x="${x}" y="${y}" width="${9 + (i % 3) * 4}" height="${20 + (i % 4) * 4}" rx="3" fill="${colores[i % 5]}" opacity=".85" transform="rotate(${(i * 47) % 180} ${x} ${y})"/>`; }
+  // mesa
+  o += `<ellipse cx="540" cy="1190" rx="760" ry="230" fill="#0a2f3c"/><ellipse cx="540" cy="1190" rx="700" ry="196" fill="#1f7a4d"/>`;
+  // trofeos
+  const trofeo = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-52 -190 H52 C52 -100 26 -78 10 -72 V-30 H34 V-14 H48 V10 H-48 V-14 H-34 V-30 H-10 V-72 C-26 -78 -52 -100 -52 -190Z" fill="#ffd36a"/><path d="M-52 -172 C-100 -172 -92 -104 -38 -104 M52 -172 C100 -172 92 -104 38 -104" fill="none" stroke="#ffd36a" stroke-width="13"/><rect x="-48" y="-6" width="96" height="16" fill="#c89b3c"/><text x="0" y="-122" text-anchor="middle" font-size="58" fill="#0a4659">♠</text></g>`;
+  o += trofeo(150, 1040, 1.25) + trofeo(940, 1050, 1);
+  // pilas de fichas
+  [[290, 1085, 7, '#f2733f'], [380, 1110, 4, '#74c3e8'], [715, 1110, 5, '#9ad08f'], [805, 1085, 8, '#f2733f']].forEach(([x, y, n, c]) => { for (let j = 0; j < n; j++) o += `<ellipse cx="${x}" cy="${y - j * 16}" rx="50" ry="13" fill="${c}" stroke="#0a2f3c" stroke-width="3" stroke-dasharray="${j % 2 ? '14 8' : '8 14'}"/>`; });
+  return o;
+}
+
+module.exports = { nasau, vegas, rosario, nuevayork, campeones };
