@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Mark Lacoste ganó el Super High Roller del CAP en Rosario y ya se juega el Main Event", fecha: "16/12/2026", minutos: 3, url: "/notas/cap-gran-final-rosario-lacoste.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Sanganeria ganó el WPT Prime Championship, así se definió el heads-up", fecha: "15/12/2026", minutos: 3, url: "/notas/sanganeria-call-wpt-prime.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Juan Bologna va tercero entre los últimos 24 del Super Main del WSOP Paradise", fecha: "16/12/2026", minutos: 3, url: "/notas/bologna-super-main-wsop-paradise.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Snoop Dogg le ganó un pozo a Phil Ivey con siete-dos y ahora es embajador del WPT", fecha: "15/12/2026", minutos: 3, url: "/notas/snoop-dogg-siete-dos-ivey.html", foto: "/img/vigia-avatar.png" },
