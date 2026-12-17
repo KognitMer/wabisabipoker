@@ -1,0 +1,69 @@
+{
+ "banderas": {
+  "Bologna": "argentina",
+  "Lamb": "estados unidos",
+  "Mustafov": "bulgaria",
+  "Volkmann": "brasil",
+  "Correa": "brasil",
+  "Dzivielevski": "brasil"
+ },
+ "caption": "🇦🇷 Juan Bologna terminó el Día 3 tercero entre los últimos 24 del Super Main del WSOP Paradise 🌴\n\nY hay tres brasileños más en carrera 🇧🇷 El campeón se lleva US$8.000.000 💰\n\n¿Llega a la mesa final? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsopparadise #juanbologna #pokerargentina #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "nasau",
+   "grito": "¡vamos los latinos!",
+   "titulo": "Bologna, tercero de 24",
+   "texto": "Super Main del WSOP Paradise, después del Día 3"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Lo que está en juego",
+   "grande": "US$8 M",
+   "tam": 120,
+   "chico": "para el campeón del Super Main, con 2.033 inscripciones",
+   "nota": "una locura 🤯"
+  },
+  {
+   "tipo": "fichas",
+   "titulo": "Los que van arriba",
+   "texto": "Después del Día 3, según PokerNews",
+   "valor": 8000000,
+   "pilas": [
+    {
+     "nombre": "Lamb",
+     "cifra": "138,4 M",
+     "millones": 138400000
+    },
+    {
+     "nombre": "Mustafov",
+     "cifra": "90,9 M",
+     "millones": 90900000
+    },
+    {
+     "nombre": "Bologna",
+     "cifra": "69,1 M",
+     "millones": 69100000,
+     "yo": true
+    }
+   ],
+   "pie": "Cada ficha de la pila vale unos 8 millones",
+   "nota": "86 ciegas grandes 💪"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "También siguen",
+   "grande": "🇧🇷 3",
+   "tam": 130,
+   "chico": "Volkmann, Correa y Dzivielevski pasaron al Día 4",
+   "nota": "cuatro latinos entre 24 🔥"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Llega a la mesa final?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ]
+}

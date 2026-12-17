@@ -1,0 +1,41 @@
+// Paisajes dibujados para la portada (originales, sin problemas de derechos). Coordenadas 1080x1350.
+const r = (x, y, w, h, c, rx) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx || 0}" fill="${c}"/>`;
+const palma = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})" fill="${c}"><path d="M-9 0 C-2 -90 -8 -170 14 -250 L30 -246 C12 -170 18 -90 12 0Z"/>${[-160, -115, -60, -10, 35].map((a) => `<path transform="translate(22 -250) rotate(${a})" d="M0 0 C40 -34 100 -30 140 14 C96 0 46 4 0 0Z"/>`).join('')}</g>`;
+
+function nasau() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4659"/><stop offset=".42" stop-color="#0f5a73"/><stop offset=".62" stop-color="#f2733f"/><stop offset=".72" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  o += `<circle cx="820" cy="880" r="110" fill="#fdf6e6"/>`;
+  o += r(0, 900, 1080, 450, '#00899e') + r(0, 960, 1080, 390, '#00abc9');
+  [930, 985, 1045].forEach((y, i) => { for (let x = 40 + i * 70; x < 1080; x += 230) o += r(x, y, 90, 6, '#fdf6e6', 3); });
+  // crucero
+  o += `<path d="M640 880 H1030 L995 935 H675Z" fill="#fdf6e6"/>` + r(700, 838, 270, 42, '#fdf6e6', 8) + r(730, 806, 190, 34, '#fdf6e6', 8) + r(850, 774, 36, 34, '#f2733f', 4);
+  for (let x = 715; x < 960; x += 30) o += `<circle cx="${x}" cy="860" r="6" fill="#0f5a73"/>`;
+  // casas coloniales
+  [[20, 150, 170, '#f4a6a0'], [185, 130, 230, '#ffd36a'], [325, 160, 180, '#9ad08f'], [495, 120, 140, '#fdf6e6']].forEach(([x, w, h, c]) => {
+    const y = 1010 - h;
+    o += r(x, y, w, h, c) + `<path d="M${x - 10} ${y} L${x + w / 2} ${y - 56} L${x + w + 10} ${y}Z" fill="#0a4659"/>`;
+    for (let j = y + 24; j < 960; j += 62) for (let i = x + 22; i < x + w - 30; i += 48) o += r(i, j, 26, 38, '#0f5a73', 12);
+  });
+  o += r(0, 1008, 650, 26, '#fdf6e6') + palma(70, 1100, 1.25, '#0a2f3c') + palma(1010, 1110, 1.05, '#0a2f3c') + palma(590, 1040, .7, '#0a2f3c');
+  return o;
+}
+
+function vegas() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".5" stop-color="#0f5a73"/><stop offset=".82" stop-color="#f2733f"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  for (let i = 0; i < 70; i++) o += `<circle cx="${(i * 197) % 1080}" cy="${(i * 89) % 620}" r="${1.5 + (i % 3)}" fill="#fdf6e6" opacity=".7"/>`;
+  // torre alta
+  o += `<path d="M118 1010 L140 640 H158 L182 1010Z" fill="#0a2f3c"/><path d="M110 640 H188 L174 600 H124Z" fill="#0a2f3c"/>` + r(112, 618, 74, 9, '#ffd36a') + r(145, 540, 8, 62, '#0a2f3c') + `<circle cx="149" cy="536" r="9" fill="#f2733f"/>`;
+  // rueda gigante
+  o += `<g fill="none" stroke="#ffd36a" stroke-width="7"><circle cx="880" cy="790" r="150"/>${Array.from({ length: 12 }, (_, i) => `<path d="M880 790 l ${(150 * Math.cos(i * Math.PI / 6)).toFixed(1)} ${(150 * Math.sin(i * Math.PI / 6)).toFixed(1)}" stroke-width="3"/>`).join('')}<path d="M880 790 L830 1010 M880 790 L930 1010" stroke-width="9"/></g>`;
+  for (let i = 0; i < 16; i++) o += `<circle cx="${(880 + 150 * Math.cos(i * Math.PI / 8)).toFixed(1)}" cy="${(790 + 150 * Math.sin(i * Math.PI / 8)).toFixed(1)}" r="10" fill="#f2733f"/>`;
+  // pirámide con haz de luz y esfera
+  o += `<path d="M352 800 L320 200 H390Z" fill="#fdf6e6" opacity=".13"/><path d="M240 1010 L355 800 L470 1010Z" fill="#0a2f3c"/><path d="M355 800 L400 1010" stroke="#9ad08f" stroke-width="5"/><circle cx="650" cy="945" r="85" fill="#0f5a73" stroke="#9ad08f" stroke-width="7" stroke-dasharray="4 14"/>`;
+  [[0, 110, 180], [195, 80, 250], [440, 110, 290], [545, 70, 220], [720, 90, 200], [985, 95, 260]].forEach(([x, w, h], k) => {
+    o += r(x, 1010 - h, w, h, k % 2 ? '#0a2f3c' : '#0a4659');
+    for (let j = 1030 - h; j < 990; j += 30) for (let i = x + 12; i < x + w - 14; i += 24) if ((i * 7 + j * 3) % 5 > 1) o += r(i, j, 9, 14, (i + j) % 3 ? '#ffd36a' : '#fdf6e6');
+  });
+  o += r(0, 1010, 1080, 340, '#0a2f3c') + r(0, 1040, 1080, 6, '#f2733f') + r(0, 1062, 1080, 6, '#ffd36a');
+  o += palma(60, 1100, 1, '#071f2a') + palma(1020, 1100, 1.15, '#071f2a');
+  return o;
+}
+module.exports = { nasau, vegas };

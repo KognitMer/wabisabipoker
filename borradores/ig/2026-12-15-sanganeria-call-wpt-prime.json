@@ -5,7 +5,8 @@
    "tipo": "portada",
    "grito": "¡qué call!",
    "titulo": "Sanganeria ganó el WPT Prime",
-   "texto": "Wynn Las Vegas, entrada de US$1.100"
+   "texto": "Wynn Las Vegas, entrada de US$1.100",
+   "ciudad": "vegas"
   },
   {
    "tipo": "dato",
@@ -29,5 +30,8 @@
    "boton": "📲 Mandáselo a un amigo",
    "nota": "y seguime para no perderte ninguna"
   }
- ]
+ ],
+ "banderas": {
+  "Sanganeria": "estados unidos"
+ }
 }

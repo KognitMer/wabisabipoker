@@ -1,0 +1,47 @@
+{
+ "banderas": {
+  "Snoop": "estados unidos",
+  "Ivey": "estados unidos"
+ },
+ "caption": "🎤 Snoop Dogg le ganó un pozo a Phil Ivey con siete-dos 😳\n\nY de paso es nuevo embajador del WPT en Las Vegas 🎰\n\n¿Vos hacías three-bet con 7-2? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #snoopdogg #philivey #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "vegas",
+   "grito": "¡con siete-dos!",
+   "titulo": "Snoop le ganó a Ivey",
+   "texto": "En un cash game en Las Vegas"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El pozo",
+   "grande": "US$3.825",
+   "tam": 100,
+   "chico": "se llevó Snoop en un cash game de US$25/25 con Ivey, Owen y Polk",
+   "nota": "no fue un torneo 😉"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "La mano",
+   "grande": "7-2",
+   "tam": 150,
+   "chico": "doble par en un flop J-7-2, contra el par de jotas de Ivey",
+   "nota": "la peor mano, dicen 🤭"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Y ahora",
+   "grande": "WPT",
+   "tam": 130,
+   "chico": "Snoop fue presentado en Wynn como nuevo embajador del World Poker Tour",
+   "nota": "el poker suma gente 🙌"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Vos la jugabas así?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ]
+}

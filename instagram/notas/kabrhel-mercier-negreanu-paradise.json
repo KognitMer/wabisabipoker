@@ -1,0 +1,69 @@
+{
+ "banderas": {
+  "Kabrhel": "republica checa",
+  "Natasha": "libano",
+  "Negreanu": "canada"
+ },
+ "caption": "🔥 La pelea que se comió el WSOP Paradise 🌴\n\nUn coaching, dos versiones que no coinciden y un cruce que llegó a la mesa. Te cuento qué dice cada uno y qué sigue sin confirmarse 👀\n\n¿Los acuerdos en el poker tendrían que quedar por escrito? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsopparadise #negreanu #kabrhel #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "nasau",
+   "grito": "¡se picó en Bahamas!",
+   "titulo": "La pelea del WSOP Paradise",
+   "texto": "Versiones cruzadas y nada resuelto"
+  },
+  {
+   "tipo": "versiones",
+   "titulo": "El origen",
+   "lados": [
+    {
+     "quien": "Kabrhel",
+     "dice": "Que le dio coaching a Natasha y que la tarifa era de US$75.000."
+    },
+    {
+     "quien": "Natasha",
+     "dice": "Que fue un favor y que en ese momento no se habló de plata."
+    }
+   ],
+   "nota": "dos recuerdos distintos 🤷"
+  },
+  {
+   "tipo": "versiones",
+   "titulo": "Los US$15.000",
+   "lados": [
+    {
+     "quien": "Kabrhel",
+     "dice": "Que fueron la primera cuota. Según su equipo, ya no espera más pagos."
+    },
+    {
+     "quien": "Natasha",
+     "dice": "Que se arrepiente de haberlos dado, no pide que se los devuelva y quiere cerrar el tema."
+    }
+   ],
+   "nota": "ese pago lo confirman los dos 👀"
+  },
+  {
+   "tipo": "versiones",
+   "titulo": "Los pases de prensa",
+   "lados": [
+    {
+     "quien": "Kabrhel",
+     "dice": "Que le revocaron los pases de su equipo y culpa a Negreanu."
+    },
+    {
+     "quien": "Negreanu",
+     "dice": "Que no fue él."
+    }
+   ],
+   "nota": "sin comunicado del WSOP"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Hace falta dejarlo por escrito?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ]
+}

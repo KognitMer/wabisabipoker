@@ -44,6 +44,7 @@
   /* Banderas dentro de la lupa. Cada una se dibuja en una caja de 180x120 centrada en 0,0. */
   function R(x, y, w, h, c) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '"/>'; }
   var BANDERAS = {
+    'austria': function () { return R(-90, -60, 180, 40, '#ed2939') + R(-90, -20, 180, 40, '#ffffff') + R(-90, 20, 180, 40, '#ed2939'); },
     'bahamas': function () { return R(-90, -60, 180, 40, '#00abc9') + R(-90, -20, 180, 40, '#ffe900') + R(-90, 20, 180, 40, '#00abc9') + '<path d="M-90 -60L-14 0L-90 60Z" fill="#111111"/>'; },
     'brasil': function () { return R(-90, -60, 180, 120, '#009c3b') + '<path d="M-74 0L0 -46L74 0L0 46Z" fill="#ffdf00"/><circle r="25" fill="#002776"/><path d="M-24 -6Q2 -10 24 8" fill="none" stroke="#ffffff" stroke-width="5"/>'; },
     'canada': function () { return R(-90, -60, 180, 120, '#ffffff') + R(-90, -60, 45, 120, '#d52b1e') + R(45, -60, 45, 120, '#d52b1e') + '<path d="M0 -42L9 -23L19 -28L15 -2L28 -15L32 -6L42 -8L37 8L43 12L18 31L21 40L3 37V50H-3V37L-21 40L-18 31L-43 12L-37 8L-42 -8L-32 -6L-28 -15L-15 -2L-19 -28L-9 -23Z" fill="#d52b1e"/>'; },
