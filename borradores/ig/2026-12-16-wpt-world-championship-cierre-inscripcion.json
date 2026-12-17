@@ -1,0 +1,43 @@
+{
+ "caption": "🎰 Cerró la inscripción del WPT World Championship en Las Vegas\n\n1.710 entradas y US$2.420.000 para quien gane 💰\n\n¿Quién pinta para campeón? Te leo 👇\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #wptworldchampionship #lasvegas #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "vegas",
+   "grito": "¡no entra nadie más!",
+   "titulo": "1.710 entradas",
+   "texto": "WPT World Championship, entrada de US$10.400"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El pozo",
+   "grande": "US$16,8 M",
+   "tam": 90,
+   "chico": "exactamente US$16.758.000, y cobran los primeros 214",
+   "nota": "¡semejante pozo!"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Para el campeón",
+   "grande": "US$2,42 M",
+   "tam": 90,
+   "chico": "el premio más chico es de US$19.600",
+   "nota": "a soñar 🤩"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Y además",
+   "grande": "US$1 M",
+   "tam": 110,
+   "chico": "en premios sorpresa por eliminar rivales, cuando queden 100",
+   "nota": "mystery bounties 🎁"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién gana este?",
+   "texto": "Dejame tu candidato en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ]
+}
