@@ -223,9 +223,8 @@
     var L = D.frases || [];
     if (!L.length) return '';
     var f = L[Math.floor((ahora - 3 * 3600000) / 86400000) % L.length];
-    var item = '<span class="frase">♠ ' + esc(f[lg] || f.es) + '</span>';
-    var mitad = '<span class="mitad">' + item + item + item + item + '</span>';
-    return mitad + mitad.replace('class="mitad"', 'class="mitad" aria-hidden="true"');
+    var titulo = { es: 'La frase de hoy', en: 'Today’s thought', fr: 'La phrase du jour', pt: 'A frase de hoje' };
+    return '<span class="cinta-titulo">♠ ' + (titulo[lg] || titulo.es) + ' ♠</span><span class="frase">' + esc(f[lg] || f.es) + '</span>';
   }
   return { cinta: cinta, esc: esc, temaEvento: temaEvento, slugTema: slugTema, banderita: banderita, partes: partes, ordenar: ordenar, hero: hero, secciones: secciones, eventos: eventos, notas: notas, ctx: ctx };
 });

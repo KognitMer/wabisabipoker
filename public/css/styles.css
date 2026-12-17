@@ -243,9 +243,14 @@ footer a{font-size:15px;min-height:44px;display:flex;align-items:center}
 }
 @keyframes caer{from{transform:translateY(0) rotate(0deg)}to{transform:translateY(calc(100vh + 140px)) rotate(360deg)}}
 
-/* Cinta con la frase del día, entre la cabecera y la portada */
-.cinta-dia{margin:0;text-transform:uppercase;font-size:14px}
-.cinta-dia .frase{display:inline-block;padding-right:64px}
-.cinta-dia .mitad{display:inline-block}
-@media (min-width:1900px){.cinta-dia .frase{padding-right:200px}}
-@media (prefers-reduced-motion:reduce){.cinta-dia{text-align:center}.cinta-dia .frase~.frase,.cinta-dia .mitad~.mitad{display:none}.cinta-dia .frase{padding:0}}
+/* Frase del día, un listón centrado entre la cabecera y la portada */
+.cinta-dia{display:flex;justify-content:center;padding:0 34px;border-top:2px solid var(--hondo);height:0;position:relative;z-index:4;margin-bottom:84px}
+.liston{position:absolute;top:-1px;margin:0;transform:translateY(-6px) rotate(-1deg);display:flex;flex-direction:column;align-items:center;gap:4px;max-width:min(760px,calc(100% - 68px));padding:12px 46px 14px;background:var(--crema);color:var(--tinta);text-align:center;border-radius:4px;box-shadow:0 10px 22px rgba(0,0,0,.28);animation:liston 5s ease-in-out infinite}
+.liston::before,.liston::after{content:"";position:absolute;top:14px;bottom:-12px;width:42px;background:var(--naranja);z-index:-1}
+.liston::before{left:-26px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,38% 50%)}
+.liston::after{right:-26px;clip-path:polygon(0 0,100% 0,62% 50%,100% 100%,0 100%)}
+.cinta-titulo{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#a8441c}
+.liston .frase{font-family:'Stardos Stencil',serif;font-weight:700;font-size:26px;line-height:1.2;text-wrap:balance}
+@keyframes liston{0%,100%{transform:translateY(-6px) rotate(-1deg)}50%{transform:translateY(-2px) rotate(.6deg)}}
+@media (max-width:600px){.cinta-dia{margin-bottom:96px}.liston{padding:10px 24px 12px;transform:none}.liston .frase{font-size:20px}}
+@media (prefers-reduced-motion:reduce){.liston{animation:none}}
