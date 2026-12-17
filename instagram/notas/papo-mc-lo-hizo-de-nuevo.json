@@ -1,0 +1,10 @@
+{
+  "caption": "🔥 Papo MC lo hizo de nuevo 🇦🇷\n\nMain Event Medium del WCOOP, 2.310 entradas y US$343.242 para casa 💰 Y la última mano terminó con trío de cuatros ♠️♥️♦️\n\n¿Nivel o una gran semana? Te leo 👇\n\n📲 Mandáselo a ese amigo que no se pierde una de Papo\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wcoop #papomc #pokerlatino #pokerargentina",
+  "laminas": [
+    { "tipo": "portada", "grito": "¡otra vez él!", "titulo": "Papo MC lo hizo de nuevo", "pais": "argentina", "texto": "Ganó el Main Event Medium del WCOOP 2026" },
+    { "tipo": "dato", "titulo": "Lo que se llevó", "grande": "US$343.242", "tam": 96, "chico": "para el campeón, entre 2.310 entradas a un torneo de US$1.050", "nota": "una locura de campo 🤯" },
+    { "tipo": "fichas", "titulo": "La mesa final", "texto": "Nueve jugadores y Papo arrancó con 30.475.178 fichas", "total": 9, "puesto": 3, "nota": "tercero en la lista 👀", "pie": "El mano a mano fue contra el irlandés Goodarla" },
+    { "tipo": "mano", "titulo": "La última mano", "filas": [ { "quien": "Papo", "cartas": ["Q♦", "4♠"] }, { "quien": "Goodarla", "cartas": ["10♥", "7♥"] }, { "quien": "la mesa", "cartas": ["4♥", "6♦", "J♣", "5♠", "4♦"] } ], "gana": ["4♠", "4♥", "4♦"], "nota": "¡trío de cuatros y título!" },
+    { "tipo": "cierre", "titulo": "¿Nivel o una gran semana?", "texto": "Dejame tu opinión en los comentarios 👇", "boton": "📲 Mandáselo a un amigo", "nota": "y seguime para no perderte ninguna" }
+  ]
+}
