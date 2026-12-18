@@ -1,19 +1,52 @@
 {
- "caption": "🏆 Quedan tres en el Super Main del WSOP Paradise\n\nAlex Foxen juega por US$8 millones y ya se aseguró el premio al Jugador del Año 👀 ¿Viste la copa que tiene al lado?\n\n¿Quién se lo lleva? Te leo 👇\n\n📲 Mandáselo a ese amigo que está mirando la transmisión\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #mesafinal #pokerlatino\n\n📖 Flop: las tres primeras cartas de la mesa\nHeads-up: mano a mano",
+ "caption": "🏆 Heads-up en el Super Main del WSOP Paradise\n\nAlex Foxen contra Ben Lamb por US$8 millones 👀\n\n¿Quién se lo lleva? Te leo 👇\n\n📲 Mandáselo a ese amigo que está mirando la transmisión\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #mesafinal #pokerlatino\n\n📖 Heads-up: mano a mano",
  "laminas": [
   {
    "tipo": "portada",
-   "ciudad": "nasau",
-   "grito": "¡quedan tres!",
+   "grito": "¡heads-up!",
    "titulo": "US$8 millones en juego",
-   "texto": "Mesa final del Super Main del WSOP Paradise"
+   "texto": "Foxen contra Lamb en el Super Main",
+   "fondo": "instagram/fotos/portada-bahamas.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "mano",
+   "titulo": "Chau, Eychenne",
+   "filas": [
+    {
+     "quien": "Foxen",
+     "cartas": [
+      "A♥",
+      "J♠"
+     ]
+    },
+    {
+     "quien": "Eychenne",
+     "cartas": [
+      "A♠",
+      "9♥"
+     ]
+    },
+    {
+     "quien": "la mesa",
+     "cartas": [
+      "8♣",
+      "4♣",
+      "2♥",
+      "7♠",
+      "4♥"
+     ]
+    }
+   ],
+   "nota": "decidió el kicker 😮"
   },
   {
    "tipo": "dato",
-   "titulo": "Se viene el heads-up",
-   "grande": "476M",
-   "chico": "fichas de Ben Lamb. Foxen tiene 342M y Eychenne 163M",
-   "nota": "tres para un brazalete 👀"
+   "titulo": "Alex Foxen",
+   "imagen": "instagram/fotos/sm-foxen.jpg",
+   "grande": "572M",
+   "chico": "en fichas. Ben Lamb tiene 443M",
+   "nota": "así arrancó el heads-up 👀"
   },
   {
    "tipo": "dato",
@@ -22,43 +55,6 @@
    "grande": "",
    "chico": "Parece la Binion Cup, para el Jugador del Año",
    "nota": "ese premio ya es de Foxen 🤩"
-  },
-  {
-   "tipo": "mano",
-   "titulo": "Cuando eran cuatro",
-   "filas": [
-    {
-     "quien": "Foxen",
-     "cartas": [
-      "K♥",
-      "Q♠"
-     ]
-    },
-    {
-     "quien": "Eychenne",
-     "cartas": [
-      "6♠",
-      "4♠"
-     ]
-    },
-    {
-     "quien": "el flop",
-     "cartas": [
-      "Q♦",
-      "10♠",
-      "7♠"
-     ]
-    }
-   ],
-   "nota": "top pair contra proyecto de color 😮"
-  },
-  {
-   "tipo": "dato",
-   "titulo": "Alex Foxen",
-   "imagen": "instagram/fotos/sm-foxen.jpg",
-   "grande": "64%",
-   "chico": "le daba la pantalla en esa mano",
-   "nota": "con ciegas de 3 y 6 millones"
   },
   {
    "tipo": "cierre",
@@ -71,6 +67,6 @@
  "banderas": {
   "Foxen": "estados unidos",
   "Eychenne": "francia",
-  "Ben Lamb": "estados unidos"
+  "Lamb": "estados unidos"
  }
 }
