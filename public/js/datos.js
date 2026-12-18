@@ -124,6 +124,7 @@ window.WS_DATOS = {
     { titulo: "Personas detrás de las cartas.", fecha: "11/09/2026", minutos: 2, url: "/notas/personas-detras-de-las-cartas.html", foto: "/img/entrevistas/personas-detras-de-las-cartas.jpg", primera: true }
   ],
   river: [
+    { titulo: "Abrió el casino Locanda de Cipriani en La Barra, con 15 mesas y póker entre sus juegos", fecha: "18/12/2026", minutos: 2, url: "/notas/casino-locanda-cipriani-la-barra.html", foto: "/img/maria.jpg" },
     { titulo: "Hola, soy María", fecha: "15/12/2026", minutos: 2, url: "/notas/hola-soy-maria.html", foto: "/img/maria.jpg", primera: true }
   ]
 };
