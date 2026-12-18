@@ -1,12 +1,19 @@
 {
- "caption": "🏆 Quedan cuatro en el Super Main del WSOP Paradise\n\nAlex Foxen juega por US$8 millones y ya se aseguró el premio al Jugador del Año 👀 ¿Viste la copa que tiene al lado?\n\n¿Quién se lo lleva? Te leo 👇\n\n📲 Mandáselo a ese amigo que está mirando la transmisión\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #mesafinal #pokerlatino\n\n📖 Flop: las tres primeras cartas de la mesa",
+ "caption": "🏆 Quedan tres en el Super Main del WSOP Paradise\n\nAlex Foxen juega por US$8 millones y ya se aseguró el premio al Jugador del Año 👀 ¿Viste la copa que tiene al lado?\n\n¿Quién se lo lleva? Te leo 👇\n\n📲 Mandáselo a ese amigo que está mirando la transmisión\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #mesafinal #pokerlatino\n\n📖 Flop: las tres primeras cartas de la mesa\nHeads-up: mano a mano",
  "laminas": [
   {
    "tipo": "portada",
    "ciudad": "nasau",
-   "grito": "¡quedan cuatro!",
+   "grito": "¡quedan tres!",
    "titulo": "US$8 millones en juego",
    "texto": "Mesa final del Super Main del WSOP Paradise"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Se viene el heads-up",
+   "grande": "476M",
+   "chico": "fichas de Ben Lamb. Foxen tiene 342M y Eychenne 163M",
+   "nota": "tres para un brazalete 👀"
   },
   {
    "tipo": "dato",
@@ -18,7 +25,7 @@
   },
   {
    "tipo": "mano",
-   "titulo": "La mano en pantalla",
+   "titulo": "Cuando eran cuatro",
    "filas": [
     {
      "quien": "Foxen",
@@ -63,6 +70,7 @@
  ],
  "banderas": {
   "Foxen": "estados unidos",
-  "Eychenne": "francia"
+  "Eychenne": "francia",
+  "Ben Lamb": "estados unidos"
  }
 }
