@@ -1,21 +1,13 @@
 {
- "caption": "🏆 Ronda de campeones\n\nFoxen se llevó el Super Main en Bahamas 🌴 y en Rosario hubo festejos argentinos 🎉 Además, el WPT World Championship ya paga a sus últimos 100 🎰\n\n¿A cuál querés felicitar? Te leo 👇\n\n📲 Mandáselo a ese amigo que no se pierde ni un torneo\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsopparadise #wpt #pokerargentino #pokerlatino\n\n📖 Heads-up: mano a mano",
+ "caption": "🏆 Ronda de campeones\n\nSitbon se llevó el Closer en Bahamas 🌴 y en Rosario hubo festejos argentinos 🎉 Además, el WPT World Championship ya paga a sus últimos 100 🎰\n\n¿A cuál querés felicitar? Te leo 👇\n\n📲 Mandáselo a ese amigo que no se pierde ni un torneo\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsopparadise #wpt #pokerargentino #pokerlatino\n\n📖 Heads-up significa mano a mano",
  "laminas": [
   {
    "tipo": "portada",
    "grito": "¡campeones!",
-   "titulo": "Foxen y Rosario",
-   "texto": "Festejos en dos sedes",
+   "titulo": "Bahamas y Rosario",
+   "texto": "Festejos en tres sedes",
    "fondo": "instagram/fotos/portada-campeones.jpg",
    "arriba": true
-  },
-  {
-   "tipo": "dato",
-   "titulo": "Alex Foxen, campeón",
-   "imagen": "instagram/fotos/sm-foxen.jpg",
-   "grande": "US$8.000.000",
-   "chico": "Super Main del WSOP Paradise, 2.033 entradas",
-   "nota": "campeón 🏆"
   },
   {
    "tipo": "dato",
@@ -47,8 +39,6 @@
   }
  ],
  "banderas": {
-  "Foxen": "estados unidos",
-  "Alex Foxen": "estados unidos",
   "Julien Sitbon": "francia",
   "Joaquín Piergentile": "argentina",
   "Piergentile": "argentina",
