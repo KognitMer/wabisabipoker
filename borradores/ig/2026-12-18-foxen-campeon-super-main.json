@@ -1,0 +1,72 @@
+{
+ "caption": "🏆 Alex Foxen es el campeón del Super Main del WSOP Paradise\n\nUS$8 millones, quinto brazalete y el trofeo de Jugador del Año 🤩 Ases contra sietes en la mano final 👀\n\n¿Lo veías campeón? Te leo 👇\n\n📲 Mandáselo a ese amigo que seguía el torneo\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #foxen #pokerlatino\n\n📖 All-in: poner todas las fichas\nRiver: la última carta de la mesa\nHeads-up: mano a mano",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡campeón!",
+   "titulo": "Foxen ganó el Super Main",
+   "texto": "US$8 millones en Bahamas",
+   "fondo": "instagram/fotos/portada-bahamas.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "mano",
+   "titulo": "La mano final",
+   "filas": [
+    {
+     "quien": "Foxen",
+     "cartas": [
+      "A♠",
+      "A♣"
+     ]
+    },
+    {
+     "quien": "Lamb",
+     "cartas": [
+      "Q♠",
+      "7♠"
+     ]
+    },
+    {
+     "quien": "la mesa",
+     "cartas": [
+      "J♥",
+      "7♥",
+      "4♠",
+      "8♣",
+      "6♠"
+     ]
+    }
+   ],
+   "nota": "all-in de 126M en el river 🔥"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Alex Foxen",
+   "imagen": "instagram/fotos/sm-foxen.jpg",
+   "grande": "US$8.000.000",
+   "chico": "para el campeón, entre 2.033 entradas",
+   "nota": "su quinto brazalete 🏆"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Ben Lamb, segundo",
+   "grande": "US$5M",
+   "chico": "para Lamb, el heads-up duró menos de un nivel",
+   "nota": "qué final 😮"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Lo veías campeón?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte nada"
+  }
+ ],
+ "banderas": {
+  "Foxen": "estados unidos",
+  "Lamb": "estados unidos",
+  "Ben Lamb": "estados unidos",
+  "Alex Foxen": "estados unidos"
+ }
+}
