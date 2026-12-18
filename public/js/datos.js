@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Heads-up en Bahamas, Foxen contra Lamb por US$8 millones", fecha: "17/12/2026", minutos: 2, url: "/notas/super-main-foxen-copa.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Ronda de campeones, un ecuatoriano con brazalete y un argentino que gana en Las Vegas", fecha: "17/12/2026", minutos: 3, url: "/notas/ronda-de-campeones.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Nueva York ya tiene su primera sala de poker legal y abrió llena", fecha: "17/12/2026", minutos: 2, url: "/notas/primera-sala-poker-nueva-york.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Julian Manolio manda en el WPT World Championship y hoy llega la burbuja", fecha: "17/12/2026", minutos: 2, url: "/notas/wpt-world-championship-dia-2-manolio.html", foto: "/img/vigia-avatar.png" },
