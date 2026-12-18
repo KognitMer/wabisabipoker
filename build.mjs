@@ -18,6 +18,8 @@ const SECC = ['noticias', 'entrevistas', 'eventos', 'river'];
 const C = D.config;
 const SITIO = C.sitio.replace(/\/$/, '');
 const ahora = Date.now();
+// Google Analytics 4 (ID de medición de la propiedad Wabi Sabi Poker).
+const GA_ID = 'G-PY7VW10DMM';
 const esc = R.esc;
 const real = (t) => t && !String(t).trim().startsWith('[');
 
@@ -71,6 +73,9 @@ function pagina({ lg = 'es', ruta, titulo, desc, pag, act, cuerpo, ld = [], tipo
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');</script>
 <title>${esc(titulo)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="robots" content="${robots}">
