@@ -1,0 +1,63 @@
+{
+ "caption": "🎰 Mesa final del WPT World Championship\n\nSeis jugadores, Chenxiang Miao al frente con 66 millones y US$2.420.400 para el campeón 🔥\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #wptworldchampionship #lasvegas #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "ciudad": "vegas",
+   "grito": "¡mesa final!",
+   "titulo": "Miao al frente",
+   "texto": "WPT World Championship, quedan seis"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Entradas",
+   "grande": "1.710",
+   "chico": "de US$10.400 cada una",
+   "nota": "y quedan seis 😮"
+  },
+  {
+   "tipo": "fichas",
+   "titulo": "Los que van arriba",
+   "texto": "Al arrancar la final",
+   "valor": 10000000,
+   "pilas": [
+    {
+     "nombre": "Miao",
+     "cifra": "66.000.000",
+     "millones": 66000000,
+     "yo": true
+    },
+    {
+     "nombre": "Zufia",
+     "cifra": "38.200.000",
+     "millones": 38200000
+    },
+    {
+     "nombre": "Harvell",
+     "cifra": "28.100.000",
+     "millones": 28100000
+    }
+   ],
+   "pie": "Cada ficha de la pila vale unos 10 millones",
+   "nota": "y Wilklow, el más corto 👀"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Para el campeón",
+   "grande": "US$2,42 M",
+   "tam": 90,
+   "chico": "contando la entrada para la próxima temporada",
+   "nota": "a soñar 🤩"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién se queda con el título?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "Zufia": "espana"
+ }
+}
