@@ -1,11 +1,11 @@
 {
- "caption": "🏆 Ronda de campeones\n\nCirigliano ganó el Main Event en Rosario 🇦🇷, Cairó es el campeón argentino 2026 y en Las Vegas festejaron Jung y Klein 🎰\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #cap #rosario #pokerargentino #pokerlatino",
+ "caption": "🏆 Ronda de campeones\n\nRosario, São Paulo, Chile, las mesas online, Las Vegas, Europa y Asia. ¿Quién ganó qué? 🎉\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #cap #bsop #pokerargentino #pokerlatino",
  "laminas": [
   {
    "tipo": "portada",
    "grito": "¡campeones!",
-   "titulo": "Rosario tiene campeones",
-   "texto": "Gran Final del CAP, y más desde Las Vegas",
+   "titulo": "Campeones por todos lados",
+   "texto": "Rosario, São Paulo, Chile y más",
    "fondo": "instagram/fotos/portada-campeones.jpg",
    "arriba": true
   },
@@ -26,18 +26,18 @@
   },
   {
    "tipo": "dato",
-   "titulo": "High Roller de Rosario",
-   "grande": "Soria",
-   "chico": "ganó entre 268 entradas",
-   "nota": "y Opaso el Mini Main, entre 534 👏"
+   "titulo": "En São Paulo",
+   "grande": "R$875.000",
+   "tam": 90,
+   "chico": "Gabriel Medeiros ganó el Main del BSOP ONE",
+   "nota": "tras un acuerdo en el mano a mano 🤝"
   },
   {
    "tipo": "dato",
-   "titulo": "En Las Vegas",
-   "grande": "US$300.025",
-   "tam": 84,
-   "chico": "Chahn Jung ganó el High Roller del WPT",
-   "nota": "y Klein el Seniors 🎰"
+   "titulo": "En Chile",
+   "grande": "Moreau",
+   "chico": "ganó la Gran Final del OSOP Ovalle",
+   "nota": "y en la nota hay muchos más 👀"
   },
   {
    "tipo": "cierre",
@@ -48,6 +48,7 @@
   }
  ],
  "banderas": {
-  "Cirigliano": "argentina"
+  "Cirigliano": "argentina",
+  "Moreau": "chile"
  }
 }
