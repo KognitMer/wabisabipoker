@@ -1,34 +1,53 @@
 {
- "caption": "🏆 Bill Klein, campeón del Seniors\n\nGanó el Seniors Championship del WPT World Championship en Las Vegas 🎰 y cobró US$136.828 sobre 783 entradas 🎉\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #wptworldchampionship #lasvegas #pokerlatino",
+ "caption": "🏆 Ronda de campeones\n\nCirigliano ganó el Main Event en Rosario 🇦🇷, Cairó es el campeón argentino 2026 y en Las Vegas festejaron Jung y Klein 🎰\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #cap #rosario #pokerargentino #pokerlatino",
  "laminas": [
   {
    "tipo": "portada",
-   "grito": "¡campeón!",
-   "titulo": "Klein ganó el Seniors",
-   "texto": "WPT World Championship, Las Vegas",
-   "ciudad": "vegas"
+   "grito": "¡campeones!",
+   "titulo": "Rosario tiene campeones",
+   "texto": "Gran Final del CAP, y más desde Las Vegas",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
   },
   {
    "tipo": "dato",
-   "titulo": "Bill Klein cobró",
-   "grande": "US$136.828",
-   "chico": "Seniors Championship de US$1.100",
-   "nota": "campeón en Las Vegas 🎉"
+   "titulo": "Matías Cirigliano",
+   "grande": "US$58.435",
+   "tam": 90,
+   "chico": "Main Event de la Gran Final, 827 entradas",
+   "nota": "campeón en Rosario 🎉"
   },
   {
    "tipo": "dato",
-   "titulo": "Entradas",
-   "grande": "783",
-   "chico": "jugadores en el Seniors",
-   "nota": "y Klein se llevó el primer premio 😮"
+   "titulo": "Campeón argentino 2026",
+   "grande": "Cairó",
+   "chico": "cuatro torneos ganados en la temporada",
+   "nota": "qué año 🤩"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "High Roller de Rosario",
+   "grande": "Soria",
+   "chico": "ganó entre 268 entradas",
+   "nota": "y Opaso el Mini Main, entre 534 👏"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "En Las Vegas",
+   "grande": "US$300.025",
+   "tam": 84,
+   "chico": "Chahn Jung ganó el High Roller del WPT",
+   "nota": "y Klein el Seniors 🎰"
   },
   {
    "tipo": "cierre",
-   "titulo": "¿Lo conocías a Klein?",
+   "titulo": "¿A quién conocés?",
    "texto": "Dejame tu opinión en los comentarios 👇",
    "boton": "📲 Mandáselo a un amigo",
    "nota": "y seguime para no perderte ninguna"
   }
  ],
- "banderas": {}
+ "banderas": {
+  "Cirigliano": "argentina"
+ }
 }

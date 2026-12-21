@@ -1,0 +1,78 @@
+{
+ "caption": "🏆 Miao, campeón del WPT World Championship\n\nUS$2.018.000 y un título definido con un all-in a ciegas 😮 ¿Está bien o le quita gracia?\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #wptworldchampionship #lasvegas #pokerlatino\n\n📖 Field: total de inscriptos\nAll-in: poner todas las fichas",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡campeón!",
+   "titulo": "Miao se lleva el WPT",
+   "texto": "Título definido con un all-in a ciegas",
+   "fondo": "instagram/fotos/miao-mesa-final.png",
+   "arriba": true,
+   "bajarLupa": 330
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Para el campeón",
+   "grande": "US$2,02 M",
+   "tam": 90,
+   "chico": "en un field de 1.710 entradas",
+   "nota": "su primer título WPT 🎉"
+  },
+  {
+   "tipo": "versiones",
+   "titulo": "El acuerdo",
+   "lados": [
+    {
+     "quien": "Poker.org",
+     "dice": "Miao se aseguraba US$1.978.000 y McVicker US$1.952.400. Quedaban US$40.000 y los premios extra."
+    }
+   ],
+   "nota": "y el título, a una sola mano 👀"
+  },
+  {
+   "tipo": "mano",
+   "titulo": "La mano final",
+   "filas": [
+    {
+     "quien": "Miao",
+     "cartas": [
+      "8♦",
+      "6♦"
+     ]
+    },
+    {
+     "quien": "McVicker",
+     "cartas": [
+      "6♥",
+      "3♣"
+     ]
+    },
+    {
+     "quien": "La mesa",
+     "cartas": [
+      "10♣",
+      "4♦",
+      "2♠",
+      "K♣",
+      "8♥"
+     ]
+    }
+   ],
+   "gana": [
+    "8♦",
+    "8♥"
+   ],
+   "nota": "par de ochos y a festejar"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Vos hacías ese acuerdo?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "McVicker": "estados unidos"
+ }
+}
