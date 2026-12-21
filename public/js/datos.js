@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "El WPT World Championship llegó a la mesa final de seis, con Chenxiang Miao al frente", fecha: "20/12/2026", minutos: 3, url: "/notas/wpt-mesa-final-seis.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Alex Foxen ganó el Super Main del WSOP Paradise y se llevó US$8 millones", fecha: "18/12/2026", minutos: 3, url: "/notas/foxen-campeon-super-main.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Heads-up en Bahamas, Foxen contra Lamb por US$8 millones", fecha: "17/12/2026", minutos: 2, url: "/notas/super-main-foxen-copa.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Ronda de campeones, un ecuatoriano con brazalete y un argentino que gana en Las Vegas", fecha: "17/12/2026", minutos: 3, url: "/notas/ronda-de-campeones.html", foto: "/img/vigia-avatar.png" },
