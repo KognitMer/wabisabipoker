@@ -1,0 +1,51 @@
+{
+ "caption": "🏆 Los 20 campeones del WSOP Paradise\n\nBahamas repartió 20 brazaletes 🌴 con 10.049 entradas y US$153 millones en premios 🤑 Además, Kristen Foxen, la mujer con más brazaletes de la historia, anduvo cerca otra vez 👏\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 Los 20 ganadores completos están en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #bahamas #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡campeones!",
+   "titulo": "Los 20 brazaletes",
+   "texto": "WSOP Paradise, Bahamas",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "WSOP Paradise",
+   "grande": "10.049",
+   "chico": "entradas en 20 torneos",
+   "nota": "US$153 millones en premios 😮"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Alex Foxen",
+   "grande": "US$8.000.000",
+   "chico": "Super Main Event, 2.033 entradas",
+   "nota": "el premio más grande 🔥",
+   "tam": 72
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Christoph Vogelsang",
+   "grande": "US$4.500.000",
+   "tam": 72,
+   "chico": "Pro-Am de US$250.000, 63 entradas",
+   "nota": "ganó el Pro-Am 💰"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Kristen Foxen",
+   "grande": "6",
+   "chico": "brazaletes, la mujer con más en la historia",
+   "nota": "décima en The Closer 👏"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Cuál fue tu campeón?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}
