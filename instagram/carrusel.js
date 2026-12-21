@@ -1,6 +1,7 @@
 // Arma el carrusel de Instagram de @elvigiaredactor (1080x1350) a partir de un JSON.
 // Uso  node instagram/carrusel.js instagram/notas/<nombre>.json <carpeta de salida>
-// Láminas  portada, dato, versiones, fichas, mano, cierre.
+// Láminas  portada, dato, lista, versiones, fichas, mano, cierre.
+// "lista" repasa ganadores, hasta 6 filas {"quien", "premio", "que"} por lámina.
 // "banderas" (objeto al tope del json) {"Nombre":"pais"} pone la banderita al lado de cada jugador, con el apellido o nombre tal como
 // aparece en las láminas. Solo nacionalidades confirmadas (las de la nota). Países en minúsculas y sin tildes, los de BANDERAS en render.js.
 // En la portada, "ciudad" ("vegas", "nasau" o "rosario", ver paisajes.js) dibuja el paisaje de la sede y "fondo" (ruta a una foto propia o con permiso) la reemplaza.
@@ -71,6 +72,7 @@ footer .sigue{font-family:Ma;color:#ffd36a;font-size:46px}
 .l-dato p.franja{border-radius:40px;line-height:1.3}.franja b{font-family:St;font-size:60px;color:#ffd36a}
 .credito{font-size:20px;opacity:.75;margin-top:-28px}
 main.arriba{justify-content:flex-start;gap:28px;top:54px}main.arriba .avatar.chico{width:210px;height:210px}
+.l-lista{gap:16px}.l-lista h2{font-size:68px;margin-bottom:14px}.fila{background:#fdf6e6;color:#0a2f3c;border-radius:28px;padding:16px 34px;width:100%;display:flex;flex-direction:column;gap:4px;text-align:left}.fila div{display:flex;justify-content:space-between;align-items:baseline;gap:20px}.fila b{font-family:St;font-size:42px;color:#0f5a73}.fila strong{font-size:36px;white-space:nowrap}.fila span{font-size:28px}
 .boton{background:#f2733f;color:#0a2f3c;font-weight:600;font-size:44px;border-radius:999px;padding:24px 52px}
 `;
 
@@ -107,6 +109,7 @@ function fondo(s) {
 const LAMINA = {
   portada: (s) => s.ciudad || s.fondo ? `<div class="mano">${t(s.grito)}</div><h1>${t(s.titulo)}${bandera(s.pais)}</h1><img class="${s.foto ? 'retrato chico' : 'avatar chico'}"${s.bajarLupa ? ` style="margin-top:${s.bajarLupa}px"` : ''} src="${s.foto ? uri(path.join(root, 'public', s.foto), 'image/jpeg') : vigia}"><p class="franja"${s.aire ? ` style="margin-top:${s.aire}px"` : ''}>${t(s.texto)}</p>` : `<div class="mano">${esc(s.grito)}</div><h1>${t(s.titulo)}${bandera(s.pais)}</h1>${s.foto ? `<img class="retrato" src="${uri(path.join(root, 'public', s.foto), 'image/jpeg')}">` : `<img class="avatar" src="${vigia}">`}<p>${t(s.texto)}</p>`,
   dato: (s) => `<h2>${t(s.titulo)}</h2>${s.imagen ? lupaFoto(s) : lupa(s.grande, s.chico, s.tam)}<div class="mano">${t(s.nota)}</div>`,
+  lista: (s) => `<h2>${t(s.titulo)}</h2>${s.filas.map((f) => `<div class="fila"><div><b>${t(f.quien)}</b><strong>${esc(f.premio)}</strong></div><span>${t(f.que)}</span></div>`).join('')}`,
   versiones: (s) => `<h2>${t(s.titulo)}</h2>${s.lados.map((l) => `<div class="version"><b>${t(l.quien)} dice</b><span>${t(l.dice)}</span></div>`).join('')}<div class="mano">${t(s.nota)}</div>`,
   fichas: (s) => `<h2>${t(s.titulo)}</h2><p>${t(s.texto)}</p>${fichas(s.pilas, s.valor)}<p>${t(s.pie)}</p><div class="mano">${t(s.nota)}</div>`,
   mano: (s) => `<h2>${t(s.titulo)}</h2>${s.filas.map((f) => `<div class="quien">${t(f.quien)}</div>${abanico(f.cartas, s.gana || [])}`).join('')}<div class="mano">${t(s.nota)}</div>`,

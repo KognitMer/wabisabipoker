@@ -1,5 +1,5 @@
 {
- "caption": "🏆 Los 20 campeones del WSOP Paradise\n\nBahamas repartió 20 brazaletes 🌴 con 10.049 entradas y US$153 millones en premios 🤑 Además, Kristen Foxen, la mujer con más brazaletes de la historia, anduvo cerca otra vez 👏\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 Los 20 ganadores completos están en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #bahamas #pokerlatino",
+ "caption": "🏆 Los 20 campeones del WSOP Paradise\n\nBahamas repartió 20 brazaletes 🌴 con 10.049 entradas y US$153 millones en premios 🤑 Además, Kristen Foxen, la mujer con más brazaletes de la historia, anduvo cerca otra vez 👏\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 Pasá las láminas y están los 20 campeones, la nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopparadise #bahamas #pokerlatino",
  "laminas": [
   {
    "tipo": "portada",
@@ -17,20 +17,128 @@
    "nota": "US$153 millones en premios 😮"
   },
   {
-   "tipo": "dato",
-   "titulo": "Alex Foxen",
-   "grande": "US$8.000.000",
-   "chico": "por ganar el Super Main",
-   "nota": "Ben Lamb quedó segundo 🔥",
-   "tam": 72
+   "tipo": "lista",
+   "titulo": "Los más grandes",
+   "filas": [
+    {
+     "quien": "Alex Foxen",
+     "premio": "US$8.000.000",
+     "que": "Super Main Event · Estados Unidos"
+    },
+    {
+     "quien": "Christoph Vogelsang",
+     "premio": "US$4.500.000",
+     "que": "Pro-Am · Alemania"
+    },
+    {
+     "quien": "Alexandros Theologis",
+     "premio": "US$3.200.000",
+     "que": "Super High Roller Open · Grecia"
+    },
+    {
+     "quien": "Ignacio Moron",
+     "premio": "US$2.700.000",
+     "que": "GGMillion$ · España"
+    },
+    {
+     "quien": "Bryce Yockey",
+     "premio": "US$2.123.020",
+     "que": "Super High Roller PLO · Estados Unidos"
+    }
+   ]
   },
   {
-   "tipo": "dato",
-   "titulo": "Christoph Vogelsang",
-   "grande": "US$4.500.000",
-   "tam": 72,
-   "chico": "Pro-Am de US$250.000, 63 entradas",
-   "nota": "ganó el Pro-Am 💰"
+   "tipo": "lista",
+   "titulo": "Los high rollers",
+   "filas": [
+    {
+     "quien": "Clemen Deng",
+     "premio": "US$1.751.050",
+     "que": "High Roller US$50.000 · Estados Unidos"
+    },
+    {
+     "quien": "Biao Ding",
+     "premio": "US$1.160.640",
+     "que": "High Roller PLO US$50.000 · China"
+    },
+    {
+     "quien": "Chris Hunichen",
+     "premio": "US$1.022.524",
+     "que": "High Roller Turbo · Estados Unidos"
+    },
+    {
+     "quien": "Josh Arieh",
+     "premio": "US$725.696",
+     "que": "High Roller Turbo PLO · Estados Unidos"
+    },
+    {
+     "quien": "Mike Watson",
+     "premio": "US$679.350",
+     "que": "High Roller mixto · Canadá"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Mixtos y sello latino",
+   "filas": [
+    {
+     "quien": "Gus Hansen",
+     "premio": "US$580.000",
+     "que": "9-Game Mixed · Dinamarca"
+    },
+    {
+     "quien": "Gabriel Andrade",
+     "premio": "US$515.000",
+     "que": "PLOSSUS · Ecuador"
+    },
+    {
+     "quien": "Yuri Dzivielevski",
+     "premio": "US$258.700",
+     "que": "8-Game Mixed · Brasil"
+    },
+    {
+     "quien": "Marcin Puczylowski",
+     "premio": "US$225.000",
+     "que": "Big Bet Mix · Polonia"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Accesibles y cierre",
+   "filas": [
+    {
+     "quien": "Daisuke Ogita",
+     "premio": "US$690.500",
+     "que": "Last Chance · Japón"
+    },
+    {
+     "quien": "Wai Kiat Lee",
+     "premio": "US$646.440",
+     "que": "Colossus · Malasia"
+    },
+    {
+     "quien": "Giorgiy Skhulukhiya",
+     "premio": "US$530.000",
+     "que": "Monster Stack · Georgia"
+    },
+    {
+     "quien": "Cosmin-Ionut Nica",
+     "premio": "US$400.000",
+     "que": "Mystery Bounty · Rumania"
+    },
+    {
+     "quien": "Julien Sitbon",
+     "premio": "US$261.345",
+     "que": "The Closer · Francia"
+    },
+    {
+     "quien": "Bjorn Verbakel",
+     "premio": "US$203.875",
+     "que": "Bomb Pot PLO · Países Bajos"
+    }
+   ]
   },
   {
    "tipo": "dato",
