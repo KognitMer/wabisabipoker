@@ -7,7 +7,8 @@
    "titulo": "Miao al frente",
    "texto": "WPT World Championship, quedan seis",
    "fondo": "instagram/fotos/miao-mesa-final.png",
-   "arriba": true
+   "arriba": true,
+   "bajarLupa": 330
   },
   {
    "tipo": "dato",
