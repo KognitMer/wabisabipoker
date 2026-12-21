@@ -3,10 +3,11 @@
  "laminas": [
   {
    "tipo": "portada",
-   "ciudad": "vegas",
    "grito": "¡mesa final!",
    "titulo": "Miao al frente",
-   "texto": "WPT World Championship, quedan seis"
+   "texto": "WPT World Championship, quedan seis",
+   "fondo": "instagram/fotos/miao-mesa-final.png",
+   "arriba": true
   },
   {
    "tipo": "dato",
