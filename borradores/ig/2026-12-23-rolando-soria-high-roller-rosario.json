@@ -1,0 +1,38 @@
+{
+ "caption": "🏆 El Rolo se quedó con el High Roller\n\nRolando Soria ganó en Rosario, en la Gran Final del CAP, y se llevó US$51.110 🎉\n\n📲 Mandáselo a ese amigo que sigue el circuito\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #cap #rosario #pokerargentino #pokerlatino\n\n📖 Field: total de inscriptos",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡campeón!",
+   "titulo": "El Rolo ganó en Rosario",
+   "texto": "High Roller de la Gran Final del CAP",
+   "ciudad": "rosario"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Rolando Soria",
+   "grande": "US$51.110",
+   "tam": 90,
+   "chico": "el premio por ganar el High Roller, con entrada de US$1.000",
+   "nota": "qué cierre de año 🤩"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El field",
+   "grande": "268",
+   "chico": "entradas, y en el mano a mano le ganó a Ricardo Saldías",
+   "nota": "nada fácil 👀"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Lo conocías?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "Rolando Soria": "argentina",
+  "Ricardo Saldías": "argentina"
+ }
+}

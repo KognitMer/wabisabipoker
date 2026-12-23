@@ -1,0 +1,39 @@
+{
+ "caption": "🎄 ¡Uruguay arriba!\n\nAgustín Borges, TITOELMALDITO en las mesas, ganó el Winter Voyage de GGPoker y se llevó US$172.224 con una entrada de US$50 🤯\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #ggpoker #pokeruruguay #pokerlatino\n\n📖 Field: total de inscriptos",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡uruguayo!",
+   "titulo": "TITOELMALDITO la rompió",
+   "texto": "Agustín Borges ganó en GGPoker",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Agustín Borges",
+   "grande": "US$172.224",
+   "tam": 84,
+   "chico": "entre el premio y los bounties, lo que se cobra por eliminar rivales",
+   "nota": "con US$50 de entrada 🤯"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El field",
+   "grande": "104.169",
+   "tam": 96,
+   "chico": "inscripciones en el Winter Voyage",
+   "nota": "una multitud 👀"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Lo conocías?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "Agustín Borges": "uruguay"
+ }
+}
