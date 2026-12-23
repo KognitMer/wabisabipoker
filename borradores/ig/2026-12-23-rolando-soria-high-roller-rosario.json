@@ -6,7 +6,9 @@
    "grito": "¡campeón!",
    "titulo": "El Rolo ganó en Rosario",
    "texto": "High Roller de la Gran Final del CAP",
-   "ciudad": "rosario"
+   "fondo": "instagram/fotos/soria-mesa.jpg",
+   "arriba": true,
+   "bajarLupa": 370
   },
   {
    "tipo": "dato",

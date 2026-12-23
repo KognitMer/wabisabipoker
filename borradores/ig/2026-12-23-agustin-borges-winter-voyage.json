@@ -6,8 +6,9 @@
    "grito": "¡uruguayo!",
    "titulo": "TITOELMALDITO la rompió",
    "texto": "Agustín Borges ganó en GGPoker",
-   "fondo": "instagram/fotos/portada-campeones.jpg",
-   "arriba": true
+   "fondo": "instagram/fotos/borges-mesa.jpg",
+   "arriba": true,
+   "bajarLupa": 370
   },
   {
    "tipo": "dato",
