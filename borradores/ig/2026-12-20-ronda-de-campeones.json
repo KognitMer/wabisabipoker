@@ -1,5 +1,5 @@
 {
- "caption": "🏆 Ronda de campeones\n\nRosario, São Paulo, Chile, las mesas online, Las Vegas, Europa y Asia. ¿Quién ganó qué? 🎉\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #cap #bsop #pokerargentino #pokerlatino",
+ "caption": "🏆 Ronda de campeones\n\nRosario, São Paulo, Chile, México, las mesas online, Las Vegas, Europa y Asia. ¿Quién ganó qué? 🎉\n\n📲 Mandáselo a ese amigo que sigue todo el circuito\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #cap #bsop #pokerargentino #pokerlatino",
  "laminas": [
   {
    "tipo": "portada",
@@ -34,9 +34,10 @@
   },
   {
    "tipo": "dato",
-   "titulo": "En Chile",
-   "grande": "Moreau",
-   "chico": "ganó la Gran Final del OSOP Ovalle",
+   "titulo": "En Las Vegas",
+   "grande": "US$217.242",
+   "tam": 84,
+   "chico": "Alan Ferraro, cuarto en un torneo del festival del WPT",
    "nota": "y en la nota hay muchos más 👀"
   },
   {
@@ -49,6 +50,6 @@
  ],
  "banderas": {
   "Cirigliano": "argentina",
-  "Moreau": "chile"
+  "Ferraro": "argentina"
  }
 }

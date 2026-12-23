@@ -1,0 +1,51 @@
+{
+ "caption": "🇦🇷 Argentina tiene ley de ludopatía y el poker online entra en la norma.\n\nPublicidad, depósitos y controles nuevos desde el 22 de diciembre. Te lo cuento fácil 👀\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokerargentino #pokeronline #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡atención!",
+   "titulo": "Cambian las reglas del online",
+   "texto": "Argentina, ley 27.834",
+   "ciudad": "buenosaires",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Desde cuándo rige",
+   "grande": "22/12",
+   "chico": "y el poker entra como juego de destreza",
+   "nota": "no es solo apuestas deportivas 👀"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Publicidad online",
+   "grande": "Prohibida",
+   "tam": 90,
+   "chico": "avisos, patrocinios, influencers y bonos de bienvenida",
+   "nota": "cambio grande 😮"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Para entrar a jugar",
+   "grande": "Tu cara",
+   "tam": 96,
+   "chico": "reconocimiento facial y sin depósitos con tarjeta de crédito",
+   "nota": "al registrarte y en cada sesión 📱"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Falta la letra chica",
+   "grande": "120 días",
+   "tam": 90,
+   "chico": "tiene el Poder Ejecutivo para reglamentar",
+   "nota": "atentos a freerolls y rakeback 🤔"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Vos qué pensás?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ]
+}

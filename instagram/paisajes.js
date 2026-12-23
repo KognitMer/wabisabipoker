@@ -112,4 +112,16 @@ function campeones() {
   return o;
 }
 
-module.exports = { nasau, vegas, rosario, nuevayork, campeones };
+/* Buenos Aires al atardecer, con el Obelisco */
+function buenosaires() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".45" stop-color="#0f5a73"/><stop offset=".66" stop-color="#f2733f"/><stop offset=".76" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  [[0, 100, 190], [105, 80, 260], [195, 110, 170], [315, 90, 230], [680, 90, 210], [780, 110, 160], [900, 80, 270], [985, 95, 200]].forEach(([x, w, h], k) => {
+    o += r(x, 1010 - h, w, h, k % 2 ? '#0a2f3c' : '#0a4659');
+    for (let j = 1030 - h; j < 990; j += 30) for (let i = x + 10; i < x + w - 12; i += 22) if ((i * 7 + j * 3) % 5 > 1) o += r(i, j, 9, 14, (i + j) % 3 ? '#ffd36a' : '#fdf6e6');
+  });
+  o += `<path d="M505 1010 L522 600 L540 565 L558 600 L575 1010Z" fill="#fdf6e6"/><path d="M540 565 L558 600 L575 1010 H540Z" fill="#d9d2c0"/>` + r(535, 630, 10, 16, '#0a2f3c');
+  o += r(0, 1008, 1080, 342, '#0a2f3c') + r(0, 1040, 1080, 6, '#f2733f') + r(0, 1062, 1080, 6, '#ffd36a');
+  return o;
+}
+
+module.exports = { buenosaires, nasau, vegas, rosario, nuevayork, campeones };
