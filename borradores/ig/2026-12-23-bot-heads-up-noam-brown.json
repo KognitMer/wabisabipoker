@@ -1,11 +1,11 @@
 {
- "caption": "🤖 ¿Un bot de poker armado en 48 horas?\n\nNoam Brown dice que es el de heads-up más fuerte que conoce. Ojo, los números son suyos y falta que alguien los revise.\n\n📲 Mandáselo a tu amigo del online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #inteligenciaartificial #headsup\n\n📖 Heads-up: mano a mano\nCiega grande: la apuesta obligatoria que marca el precio de cada mano",
+ "caption": "🤖 ¿Una IA armó un bot de poker en 48 horas?\n\nSegún Noam Brown, un investigador famoso por sus bots, es el de heads-up (mano a mano) más fuerte que conoce. Ojo, los números son suyos y falta que alguien los revise.\n\n📲 Mandáselo a tu amigo del online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #inteligenciaartificial #headsup\n\n📖 Bot, programa que juega solo\nCiega grande, la apuesta obligatoria que marca el precio de cada mano",
  "laminas": [
   {
    "tipo": "portada",
-   "grito": "¿y ahora?",
-   "titulo": "Un bot en 48 horas",
-   "texto": "Lo que contó Noam Brown",
+   "grito": "¿una IA jugando?",
+   "titulo": "Una IA armó un bot de poker",
+   "texto": "En solo 48 horas, según Noam Brown",
    "fondo": "instagram/fotos/ny-sala-mesas.jpg",
    "arriba": true
   },
@@ -13,22 +13,22 @@
    "tipo": "dato",
    "titulo": "Cuánto tardó",
    "grande": "48 h",
-   "chico": "un modelo de OpenAI armó el bot, según Brown",
+   "chico": "lo que le llevó a una IA de OpenAI armar el bot, según Brown",
    "nota": "en un fin de semana 😮"
   },
   {
    "tipo": "dato",
    "titulo": "Contra GTO Wizard",
    "grande": "+1,3",
-   "chico": "ciegas grandes cada 100 manos, con la versión liviana",
-   "nota": "solo en heads-up 👀"
+   "chico": "ciegas grandes de ganancia cada 100 manos, contra el bot de GTO Wizard",
+   "nota": "solo se probó mano a mano 👀"
   },
   {
    "tipo": "dato",
    "titulo": "Con pinzas",
    "grande": "Sin revisar",
    "tam": 72,
-   "chico": "los números son del propio Brown",
+   "chico": "los números son del propio Brown y nadie más los chequeó",
    "nota": "falta que otros los chequeen 🔎"
   },
   {
