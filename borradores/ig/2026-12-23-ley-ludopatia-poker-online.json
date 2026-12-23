@@ -12,9 +12,10 @@
   {
    "tipo": "dato",
    "titulo": "Qué es lo que rige",
-   "imagen": "instagram/fotos/jugador-online.jpg",
-   "chico": "la ley 27.834 de ludopatía y juego en línea",
-   "nota": "y el poker online queda adentro 💻"
+   "grande": "Ley 27.834",
+   "tam": 84,
+   "chico": "de ludopatía y juego en línea, y el poker online queda adentro",
+   "nota": "no es solo apuestas deportivas 💻"
   },
   {
    "tipo": "dato",
