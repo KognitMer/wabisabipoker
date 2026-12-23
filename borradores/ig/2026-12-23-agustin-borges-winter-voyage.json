@@ -8,7 +8,7 @@
    "texto": "Agustín Borges ganó en GGPoker",
    "fondo": "instagram/fotos/borges-mesa.jpg",
    "arriba": true,
-   "bajarLupa": 370
+   "bajarLupa": "0;display:none;margin-bottom:0"
   },
   {
    "tipo": "dato",
