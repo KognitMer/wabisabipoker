@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Argentina ya tiene ley de ludopatía y el poker online queda adentro", fecha: "23/12/2026", minutos: 3, url: "/notas/ley-ludopatia-poker-online.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Noam Brown dice que una IA armó en 48 horas el bot de heads-up más fuerte que conoce", fecha: "23/12/2026", minutos: 3, url: "/notas/bot-heads-up-noam-brown.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Miao es campeón del WPT World Championship y el título se definió con un all-in a ciegas", fecha: "21/12/2026", minutos: 3, url: "/notas/wpt-world-championship-miao-campeon.html", foto: "/img/noticias/wpt-world-championship-miao-campeon.jpg" },
     { titulo: "Los 20 campeones del WSOP Paradise y la mujer que se hizo notar, Kristen Foxen", fecha: "21/12/2026", minutos: 4, url: "/notas/ganadores-wsop-paradise.html", foto: "/img/noticias/ganadores-wsop-paradise.jpg" },
