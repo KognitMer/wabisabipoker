@@ -54,7 +54,7 @@ window.WS_I18N = {
       kognit: { texto: 'Mind and performance for players: the app I am working on.', link: 'Discover Kognit →' },
       salas: { h2: 'Poker rooms I recommend', cinta: 'ADULTS ONLY (18+) · PLAY RESPONSIBLY · REFERRAL LINKS · ' }
     },
-    paises: { 'estados unidos': 'United States', 'taiwan': 'Taiwan', 'camboya': 'Cambodia', 'francia': 'France', 'monaco': 'Monaco', 'belgica': 'Belgium', 'espana': 'Spain', 'republica checa': 'Czech Republic' },
+    paises: { 'estados unidos': 'United States', 'taiwan': 'Taiwan', 'camboya': 'Cambodia', 'francia': 'France', 'monaco': 'Monaco', 'belgica': 'Belgium', 'espana': 'Spain', 'republica checa': 'Czech Republic', 'china': 'China', 'corea del sur': 'South Korea', 'suecia': 'Sweden', 'hungria': 'Hungary', 'vietnam': 'Vietnam', 'noruega': 'Norway', 'filipinas': 'Philippines' },
     ciudades: { 'Nasáu': 'Nassau', 'Taipéi': 'Taipei', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte Carlo', 'San Julián': 'St. Julian’s', 'Praga': 'Prague' },
     eventos: {
       'WSOP Paradise': { descripcion: 'US$26,000 Super Main Event from 10 December; the closing date is that of the series, which ends on the 18th.' },
@@ -97,7 +97,7 @@ window.WS_I18N = {
       kognit: { texto: 'Mental et performance pour les joueurs : l’application sur laquelle je travaille.', link: 'Découvrir Kognit →' },
       salas: { h2: 'Salles de poker que je recommande', cinta: 'RÉSERVÉ AUX MAJEURS (18+) · JOUEZ AVEC MODÉRATION · LIENS DE PARRAINAGE · ' }
     },
-    paises: { 'estados unidos': 'États-Unis', 'argentina': 'Argentine', 'taiwan': 'Taïwan', 'camboya': 'Cambodge', 'francia': 'France', 'monaco': 'Monaco', 'belgica': 'Belgique', 'espana': 'Espagne', 'malta': 'Malte', 'republica checa': 'République tchèque' },
+    paises: { 'estados unidos': 'États-Unis', 'argentina': 'Argentine', 'taiwan': 'Taïwan', 'camboya': 'Cambodge', 'francia': 'France', 'monaco': 'Monaco', 'belgica': 'Belgique', 'espana': 'Espagne', 'malta': 'Malte', 'republica checa': 'République tchèque', 'china': 'Chine', 'corea del sur': 'Corée du Sud', 'suecia': 'Suède', 'hungria': 'Hongrie', 'vietnam': 'Vietnam', 'noruega': 'Norvège', 'filipinas': 'Philippines' },
     ciudades: { 'Nasáu': 'Nassau', 'Taipéi': 'Taipei', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte-Carlo', 'San Julián': 'Saint-Julien', 'Praga': 'Prague' },
     eventos: {
       'WSOP Paradise': { descripcion: 'Super Main Event à 26 000 $ à partir du 10 décembre ; la date de fin est celle de la série, qui se termine le 18.' },
@@ -140,7 +140,7 @@ window.WS_I18N = {
       kognit: { texto: 'Mente e desempenho para jogadores: o app em que estou trabalhando.', link: 'Conhecer o Kognit →' },
       salas: { h2: 'Salas de poker que eu recomendo', cinta: 'SOMENTE MAIORES DE 18 · JOGUE COM RESPONSABILIDADE · LINKS DE INDICAÇÃO · ' }
     },
-    paises: { 'camboya': 'Camboja', 'francia': 'França', 'uruguay': 'Uruguai', 'monaco': 'Mônaco', 'belgica': 'Bélgica', 'espana': 'Espanha', 'republica checa': 'República Tcheca' },
+    paises: { 'camboya': 'Camboja', 'francia': 'França', 'uruguay': 'Uruguai', 'monaco': 'Mônaco', 'belgica': 'Bélgica', 'espana': 'Espanha', 'republica checa': 'República Tcheca', 'china': 'China', 'corea del sur': 'Coreia do Sul', 'suecia': 'Suécia', 'hungria': 'Hungria', 'vietnam': 'Vietnã', 'noruega': 'Noruega', 'filipinas': 'Filipinas' },
     ciudades: { 'Nasáu': 'Nassau', 'Taipéi': 'Taipé', 'París': 'Paris', 'Commerce (Los Ángeles)': 'Commerce (Los Angeles)', 'Montecarlo': 'Monte Carlo', 'San Julián': 'São Julião', 'Praga': 'Praga' },
     eventos: {
       'WSOP Paradise': { descripcion: 'Super Main Event de US$ 26.000 a partir de 10 de dezembro; a data de encerramento é a da série, que termina no dia 18.' },
