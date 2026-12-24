@@ -124,4 +124,17 @@ function buenosaires() {
   return o;
 }
 
-module.exports = { buenosaires, nasau, vegas, rosario, nuevayork, campeones };
+/* Punta Cana al atardecer, con playa y palmeras */
+function puntacana() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4659"/><stop offset=".44" stop-color="#14708f"/><stop offset=".62" stop-color="#f2733f"/><stop offset=".7" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  o += `<circle cx="280" cy="900" r="120" fill="#fdf6e6"/>`;
+  o += r(0, 920, 1080, 430, '#00899e') + r(0, 975, 1080, 375, '#00abc9');
+  [945, 995, 1045].forEach((y, i) => { for (let x = 30 + i * 80; x < 1080; x += 240) o += r(x, y, 90, 6, '#fdf6e6', 3); });
+  o += `<path d="M0 1120 Q270 1055 560 1100 T1080 1080 V1350 H0Z" fill="#b98a4e"/>`;
+  // sombrilla de paja
+  o += r(760, 1000, 10, 130, '#0a2f3c') + `<path d="M670 1020 Q765 925 860 1020Z" fill="#8a5a2b"/>`;
+  o += palma(90, 1170, 1.4, '#0a2f3c') + palma(175, 1140, 1, '#0a2f3c') + palma(985, 1150, 1.3, '#0a2f3c');
+  return o;
+}
+
+module.exports = { puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };

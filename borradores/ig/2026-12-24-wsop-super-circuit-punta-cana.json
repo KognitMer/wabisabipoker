@@ -1,0 +1,52 @@
+{
+ "caption": "🌴 La WSOP estrena su Super Circuit latino en Punta Cana\n\n18 anillos en juego y un Main con US$2 millones garantizados 🤩\n\n📲 Mandáselo a ese amigo que ya quiere hacer la valija\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #puntacana #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡anotalo!",
+   "titulo": "La WSOP llega a Punta Cana",
+   "texto": "Super Circuit latino, enero 2027",
+   "ciudad": "puntacana",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Cuándo",
+   "grande": "24/1 al 2/2",
+   "tam": 84,
+   "chico": "en el Hard Rock de Punta Cana",
+   "nota": "primera vez en Latinoamérica 🌴"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "En juego",
+   "grande": "18 anillos",
+   "tam": 90,
+   "chico": "entradas de US$400 a US$25.000",
+   "nota": "hay Hold'em y Omaha 🃏"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Main Event",
+   "grande": "US$2.000.000",
+   "tam": 80,
+   "chico": "garantizados, con entrada de US$3.500",
+   "nota": "arranca el 28/1"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Ya clasificados",
+   "grande": "71",
+   "tam": 140,
+   "chico": "de la región por GGPoker, al 19/12",
+   "nota": "cinco son peruanos 👏"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Irías?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "caption": "💸 Retiros demorados en ACR Poker\n\nMe puse a ordenar qué cuentan los jugadores, qué se respondió y qué no está confirmado 👀\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #pokerlatino #acrpoker",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡ojo!",
+   "titulo": "Retiros demorados",
+   "texto": "qué pasa en ACR Poker",
+   "fondo": "instagram/fotos/jugador-online.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Michael Addamo",
+   "grande": "20 días",
+   "tam": 90,
+   "chico": "esperó un retiro de US$25.000, según contó",
+   "nota": "y lo cobró el mismo día que lo publicó ⏳"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Juan Pardo",
+   "grande": "US$250.000",
+   "tam": 84,
+   "chico": "dice que tiene en la sala, además de un retiro de casi un mes",
+   "nota": "lo escribió el 22/12"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Chris Moneymaker",
+   "grande": "Sin parche",
+   "tam": 84,
+   "chico": "sacó el logo, sigue en la empresa y dice que busca que todos cobren",
+   "nota": "embajador de ACR 🗣️"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Lo no confirmado",
+   "grande": "¿Liquidez?",
+   "tam": 84,
+   "chico": "no hay evidencia pública de que falte plata",
+   "nota": "falta una explicación oficial"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Qué pensás?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "Juan Pardo": "espana"
+ }
+}
