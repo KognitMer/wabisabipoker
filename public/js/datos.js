@@ -101,6 +101,7 @@ window.WS_DATOS = {
   ],
   noticias: [
     { titulo: "Retiros demorados en ACR Poker, qué cuentan los jugadores y qué se respondió", fecha: "24/12/2026", minutos: 3, url: "/notas/acr-retiros-demorados.html", foto: "/img/vigia-avatar.png" },
+    { titulo: "Punta Cana estrena el Super Circuit latino de la WSOP en enero", fecha: "24/12/2026", minutos: 2, url: "/notas/wsop-super-circuit-punta-cana.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Agustín Borges ganó en GGPoker y se llevó US$172.224 con una entrada de US$50", fecha: "23/12/2026", minutos: 2, url: "/notas/agustin-borges-winter-voyage.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Argentina ya tiene ley de ludopatía y el poker online queda adentro", fecha: "23/12/2026", minutos: 3, url: "/notas/ley-ludopatia-poker-online.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Rolando Soria ganó el High Roller de la Gran Final del CAP en Rosario", fecha: "23/12/2026", minutos: 2, url: "/notas/rolando-soria-high-roller-rosario.html", foto: "/img/vigia-avatar.png" },
