@@ -1,0 +1,46 @@
+{
+ "caption": "🤠 Se fue Clint Eastwood, y el poker tiene una historia preciosa con su nombre\n\nEn 2008, Ivey y Brunson apostaron US$10.000 sobre cuántos años le iba a calcular Negreanu 🎯 Ganó el que mejor lo leyó, aunque el otro sabía más 👀\n\n¿Vos cuánto le hubieras puesto? Te leo 👇\n\n📲 Mandáselo a ese amigo que apuesta por cualquier cosa\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #clinteastwood #philivey #doylebrunson #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡qué historia!",
+   "titulo": "Eastwood y la apuesta",
+   "texto": "US$10.000 por adivinar una edad",
+   "ciudad": "vegas"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El juego, Lodden Thinks",
+   "grande": "US$10.000",
+   "chico": "a qué edad de Eastwood iba a contestar Negreanu",
+   "nota": "la real no importaba 🤯"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Ivey plantó en 74",
+   "grande": "73",
+   "chico": "pensó Negreanu, así que ganó Ivey",
+   "nota": "por uno solo 😅"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Y Brunson sabía más",
+   "grande": "77",
+   "chico": "tenía Eastwood, según aclaró Brunson",
+   "nota": "no le sirvió de nada 🤠"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Cuánto le ponías?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte nada"
+  }
+ ],
+ "banderas": {
+  "Eastwood": "estados unidos",
+  "Ivey": "estados unidos",
+  "Brunson": "estados unidos",
+  "Negreanu": "canada"
+ }
+}
