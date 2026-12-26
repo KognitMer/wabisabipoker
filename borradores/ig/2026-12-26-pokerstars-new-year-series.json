@@ -1,0 +1,49 @@
+{
+ "caption": "🎆 PokerStars arranca 2027 con su New Year Series\n\n256 torneos del 1 al 18 de enero, desde US$2,20 ♠️\n\n¿Vas a jugar alguno? Te leo 👇\n\n📲 Mandáselo a ese amigo que no se pierde ni un torneo\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokerstars #pokeronline #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡se viene enero!",
+   "titulo": "New Year Series",
+   "texto": "PokerStars, del 1 al 18 de enero",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Para todos los bolsillos",
+   "grande": "256",
+   "chico": "torneos online, con entradas desde US$2,20 hasta US$1.050",
+   "nota": "repartidos en 120 eventos ♠️"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Arranca el viernes 1",
+   "grande": "13.30",
+   "chico": "hora de Uruguay y Argentina",
+   "nota": "sin pasarse en el brindis 🥂"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El gran cierre, domingo 17",
+   "grande": "US$500.000",
+   "chico": "garantizados en el Main Event de US$109, a las 15.05",
+   "nota": "hay otros de US$11 y US$1.050 🔥"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Y GGPoker ya está en marcha",
+   "grande": "US$5M",
+   "chico": "garantizados en cada uno de dos torneos del Winter Giveaway",
+   "nota": "hasta el 25 de enero ❄️"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Cuál vas a jugar?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte nada"
+  }
+ ],
+ "banderas": {}
+}
