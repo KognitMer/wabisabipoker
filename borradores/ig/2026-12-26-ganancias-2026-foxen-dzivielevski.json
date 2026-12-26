@@ -1,0 +1,71 @@
+{
+ "caption": "💰 ¿Quién cobró más en torneos en vivo en 2026?\n\nFoxen está arriba de todos, y el latino mejor ubicado es el brasileño Dzivielevski 🇧🇷 Los números son de The Hendon Mob al 25 de diciembre y son premios brutos, no ganancia limpia 👀\n\n¿A quién pensabas que ibas a ver ahí? Te leo 👇\n\n📲 Mandáselo a ese amigo que se sabe todos los rankings\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #thehendonmob #pokerbrasil #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡balance del año!",
+   "titulo": "Los que más cobraron",
+   "texto": "Torneos en vivo de 2026",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Alex Foxen, primero",
+   "grande": "US$17,99 M",
+   "chico": "con el Super Main de Bahamas incluido",
+   "nota": "tremendo año 🔥",
+   "tam": 92
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Adrian Mateos, segundo",
+   "grande": "US$16,85 M",
+   "chico": "dos torneos solos le dieron más de 10 millones",
+   "nota": "le pisa los talones 👀",
+   "tam": 92
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Yuri Dzivielevski",
+   "grande": "US$5,8 M",
+   "chico": "puesto 38 del mundo y el primer latino",
+   "nota": "y brazalete número 7 👏"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Latinos en el top 100",
+   "filas": [
+    {
+     "quien": "Yuri Dzivielevski",
+     "premio": "US$5.836.833",
+     "que": "puesto 38 del mundo"
+    },
+    {
+     "quien": "Alisson Piekazewicz",
+     "premio": "US$3.352.536",
+     "que": "puesto 76 del mundo"
+    },
+    {
+     "quien": "Kelvin Kerber",
+     "premio": "US$3.304.057",
+     "que": "puesto 79 del mundo"
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién falta en 2027?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte nada"
+  }
+ ],
+ "banderas": {
+  "Alex Foxen": "estados unidos",
+  "Adrian Mateos": "espana",
+  "Yuri Dzivielevski": "brasil",
+  "Alisson Piekazewicz": "brasil",
+  "Kelvin Kerber": "brasil"
+ }
+}
