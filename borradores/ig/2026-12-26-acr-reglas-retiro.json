@@ -1,0 +1,52 @@
+{
+ "caption": "💸 ACR Poker cambió las reglas para retirar\n\nMiré qué dicen ahora las páginas de la sala y qué sigue sin estar claro 👀\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #pokerlatino #acrpoker",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡ojo!",
+   "titulo": "Reglas nuevas",
+   "texto": "para retirar en ACR Poker",
+   "fondo": "instagram/fotos/jugador-online.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Rake para retirar",
+   "grande": "15%",
+   "chico": "de lo depositado, según los términos. Antes era 10%",
+   "nota": "el rake es la comisión de la sala 🧾"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Retiros cripto",
+   "grande": "1 por semana",
+   "tam": 80,
+   "chico": "antes era uno cada 24 horas, hasta cinco por semana",
+   "nota": "lo dicen sus preguntas frecuentes"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Plazo de pago",
+   "grande": "Sin garantía",
+   "tam": 80,
+   "chico": "aunque la página de soporte todavía habla de hasta 15 días hábiles",
+   "nota": "las páginas no coinciden 🤔"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Sin confirmar",
+   "grande": "¿Liquidez?",
+   "tam": 84,
+   "chico": "Phil Nagy, CEO de la sala, la negó en septiembre",
+   "nota": "no encontré anuncio de los cambios"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Qué pensás?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}
