@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Foxen manda en las ganancias de 2026 y Dzivielevski es el latino que más cobró", fecha: "26/12/2026", minutos: 2, url: "/notas/ganancias-2026-foxen-dzivielevski.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Retiros demorados en ACR Poker, qué cuentan los jugadores y qué se respondió", fecha: "24/12/2026", minutos: 3, url: "/notas/acr-retiros-demorados.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Punta Cana estrena el Super Circuit latino de la WSOP en enero", fecha: "24/12/2026", minutos: 2, url: "/notas/wsop-super-circuit-punta-cana.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Agustín Borges ganó en GGPoker y se llevó US$172.224 con una entrada de US$50", fecha: "23/12/2026", minutos: 2, url: "/notas/agustin-borges-winter-voyage.html", foto: "/img/vigia-avatar.png" },
