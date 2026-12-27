@@ -1,0 +1,52 @@
+{
+ "caption": "🤖 CoinPoker expulsó jugadores por usar inteligencia artificial\n\nTe cuento qué dice la sala, qué castigo aplica y qué todavía no sabemos 👀\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #coinpoker #pokerlatino\n\n📖 Cash game: mesa por plata, no es torneo",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡ojo!",
+   "titulo": "IA en las mesas",
+   "texto": "CoinPoker expulsó jugadores",
+   "fondo": "instagram/fotos/jugador-online.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El anuncio del 24",
+   "grande": "Ayuda en vivo",
+   "tam": 80,
+   "chico": "herramientas con modelos de lenguaje que aconsejaban mientras se jugaba",
+   "nota": "la sala no dijo cuántas cuentas 🤔"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El castigo",
+   "grande": "Afuera",
+   "chico": "expulsión permanente y fondos confiscados, que podrían repartirse entre otros jugadores",
+   "nota": "sin aviso si es a propósito 🚫"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El día de Navidad",
+   "grande": "1 jugador",
+   "tam": 90,
+   "chico": "expulsado durante el Cash Game World Championship de la sala",
+   "nota": "según Gambling911 🎄"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Lo que falta saber",
+   "grande": "¿Cuántos?",
+   "tam": 90,
+   "chico": "la versión viene de la sala y no vi una revisión independiente",
+   "nota": "en el blog hay un enlace de referido a CoinPoker"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Qué pensás?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}
