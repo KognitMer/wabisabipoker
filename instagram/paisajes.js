@@ -137,4 +137,28 @@ function puntacana() {
   return o;
 }
 
-module.exports = { puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
+/* Viena al atardecer, con la catedral de San Esteban, la noria del Prater y el Danubio */
+function viena() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".45" stop-color="#0f5a73"/><stop offset=".66" stop-color="#f2733f"/><stop offset=".76" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  // noria
+  o += `<g fill="none" stroke="#fdf6e6" stroke-width="6"><circle cx="900" cy="820" r="130"/>${Array.from({ length: 10 }, (_, i) => `<path d="M900 820 l ${(130 * Math.cos(i * Math.PI / 5)).toFixed(1)} ${(130 * Math.sin(i * Math.PI / 5)).toFixed(1)}" stroke-width="2.5"/>`).join('')}<path d="M900 820 L855 1010 M900 820 L945 1010" stroke-width="8"/></g>`;
+  for (let i = 0; i < 10; i++) o += r((882 + 130 * Math.cos(i * Math.PI / 5)).toFixed(1), (808 + 130 * Math.sin(i * Math.PI / 5)).toFixed(1), 36, 24, '#f2733f', 5);
+  // casas con techos a dos aguas
+  [[0, 100, 150, '#fdf6e6'], [105, 90, 200, '#ffd36a'], [200, 65, 130, '#f4a6a0'], [500, 100, 160, '#9ad08f'], [605, 90, 210, '#fdf6e6'], [700, 100, 140, '#ffd36a'], [990, 90, 150, '#f4a6a0']].forEach(([x, w, h, c]) => {
+    const y = 1010 - h;
+    o += r(x, y, w, h, c) + `<path d="M${x - 6} ${y} L${x + w / 2} ${y - 46} L${x + w + 6} ${y}Z" fill="#7a1f3d"/>`;
+    for (let j = y + 20; j < 970; j += 46) for (let i = x + 12; i < x + w - 18; i += 32) o += r(i, j, 14, 26, '#0f5a73', 7);
+  });
+  // catedral de San Esteban, torre y techo de tejas en zigzag
+  o += r(320, 870, 170, 140, '#d9d2c0') + `<path d="M308 872 L405 735 L502 872Z" fill="#0a4659"/>`;
+  [[790, 38], [818, 57], [846, 76]].forEach(([y, m], k) => { let d = `M${405 - m} ${y}`; for (let i = 0; i < 6; i++) d += ` l ${(m / 6).toFixed(1)} -10 l ${(m / 6).toFixed(1)} 10`; o += `<path d="${d}" fill="none" stroke="${k % 2 ? '#9ad08f' : '#ffd36a'}" stroke-width="7"/>`; });
+  o += r(268, 760, 56, 250, '#fdf6e6') + `<path d="M268 762 L296 520 L324 762Z" fill="#fdf6e6"/><path d="M296 520 L324 762 H296Z" fill="#d9d2c0"/>` + r(293, 482, 6, 42, '#ffd36a');
+  [[790, 40], [850, 40], [920, 50]].forEach(([y, h]) => { o += r(288, y, 16, h, '#0f5a73', 8); });
+  for (let x = 350; x < 470; x += 38) o += r(x, 910, 20, 68, '#0f5a73', 10);
+  // Danubio
+  o += r(0, 1008, 1080, 342, '#00899e') + r(0, 1062, 1080, 288, '#00abc9');
+  [1028, 1048, 1086].forEach((y, i) => { for (let x = 40 + i * 70; x < 1080; x += 230) o += r(x, y, 90, 6, '#fdf6e6', 3); });
+  return o;
+}
+
+module.exports = { viena, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };

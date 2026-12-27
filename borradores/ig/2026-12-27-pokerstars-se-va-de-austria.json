@@ -6,15 +6,14 @@
    "grito": "¡se va!",
    "titulo": "PokerStars en Austria",
    "texto": "Cierra el 29 de diciembre",
-   "fondo": "instagram/fotos/jugador-online.jpg",
-   "arriba": true
+   "ciudad": "viena"
   },
   {
    "tipo": "dato",
-   "titulo": "La fecha",
+   "titulo": "Se apagan las mesas",
    "grande": "29/12",
    "chico": "dejan de estar disponibles todos los productos de PokerStars",
-   "nota": "avisado el 8 de diciembre 📅"
+   "nota": "avisado el 8 de diciembre 📢"
   },
   {
    "tipo": "dato",
