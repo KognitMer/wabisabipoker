@@ -1,0 +1,51 @@
+{
+ "caption": "🤖 ¿Quién está del otro lado de tu mesa?\n\nLa inteligencia artificial está complicando el póker online, y con Freddy pensamos que la cámara y la verificación deberían ser obligatorias. ¿Vos jugarías con la cámara prendida? Te leo 👇\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #inteligenciaartificial #pokerlatino\n\n📖 Heads-up: mano a mano",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¿quién está ahí?",
+   "titulo": "La IA en la mesa",
+   "texto": "Mi idea para el póker online",
+   "fondo": "instagram/fotos/jugador-online.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El aviso",
+   "grande": "48 horas",
+   "tam": 90,
+   "chico": "tardó una IA en armar un bot de heads-up muy fuerte, según Noam Brown",
+   "nota": "los números son suyos 🤖"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El problema",
+   "grande": "RTA",
+   "chico": "ayuda en tiempo real, un programa que sopla la jugada mientras un humano hace clic",
+   "nota": "cuesta más detectarlo 👀"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Nuestra idea",
+   "grande": "Cámara",
+   "chico": "verificación de identidad obligatoria y cámara prendida cada cierto tiempo",
+   "nota": "pensada con Freddy 💡"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Lo que no resuelve",
+   "grande": "No todo",
+   "tam": 90,
+   "chico": "hay cámaras virtuales, celulares fuera de cuadro y datos de la cara para cuidar",
+   "nota": "pero complica al tramposo 🔒"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Jugarías con cámara?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}
