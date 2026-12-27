@@ -1,5 +1,5 @@
 {
- "caption": "🤖 CoinPoker expulsó jugadores por usar inteligencia artificial\n\nTe cuento qué dice la sala, qué castigo aplica y qué todavía no sabemos 👀\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #coinpoker #pokerlatino\n\n📖 Cash game: mesa por plata, no es torneo",
+ "caption": "🤖 CoinPoker expulsó jugadores por usar inteligencia artificial\n\nTe cuento qué dice la sala, el caso del día de Navidad y lo que todavía no sé 👀\n\n📲 Mandáselo a ese amigo que no se pierde una\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #coinpoker #pokerlatino",
  "laminas": [
   {
    "tipo": "portada",
@@ -27,10 +27,10 @@
   {
    "tipo": "dato",
    "titulo": "El día de Navidad",
-   "grande": "1 jugador",
+   "grande": "250.000",
    "tam": 90,
-   "chico": "expulsado durante el Cash Game World Championship de la sala",
-   "nota": "según Gambling911 🎄"
+   "chico": "devueltos según Patrick Leonard, embajador de la sala, tras descalificar a un jugador",
+   "nota": "la moneda no está clara 🎄"
   },
   {
    "tipo": "dato",
@@ -48,5 +48,7 @@
    "nota": "y seguime para no perderte ninguna"
   }
  ],
- "banderas": {}
+ "banderas": {
+  "Patrick Leonard": "reino unido"
+ }
 }

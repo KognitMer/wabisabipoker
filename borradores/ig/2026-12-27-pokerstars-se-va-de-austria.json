@@ -1,0 +1,44 @@
+{
+ "caption": "🇦🇹 PokerStars se va de Austria este martes 29\n\nTe cuento por qué y qué pasa con las cuentas 👀\n\n📲 Mandáselo a ese amigo que no se pierde una\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #pokerstars #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡se va!",
+   "titulo": "PokerStars en Austria",
+   "texto": "Cierra el 29 de diciembre",
+   "fondo": "instagram/fotos/jugador-online.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "La fecha",
+   "grande": "29/12",
+   "chico": "dejan de estar disponibles todos los productos de PokerStars",
+   "nota": "avisado el 8 de diciembre 📅"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "La ley nueva",
+   "grande": "18 meses",
+   "tam": 90,
+   "chico": "como mínimo sin poder pedir licencia para quien siga sin permiso después del 31",
+   "nota": "mejor salir antes 🚪"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El hueco",
+   "grande": "Oct 2027",
+   "tam": 90,
+   "chico": "recién ahí empiezan a regir las primeras licencias nuevas",
+   "nota": "meses de espera ⏳"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Qué te parece?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}

@@ -1,0 +1,83 @@
+{
+ "caption": "🃏 La mano J-4 volvió, ahora con un documental de más de cuatro horas\n\nLes cuento qué plantea Adelstein, qué responde Lew y qué encontró la investigación. Yo todavía no veo cerrada la discusión 👀\n\n📲 Mandáselo a ese amigo que no se pierde una\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokerlatino #hustlercasinolive #cashgame\n\n📖 All-in: poner todas las fichas",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡volvió!",
+   "titulo": "La mano J-4",
+   "texto": "Un documental reabre la polémica de 2022",
+   "foto": "img/maria.jpg"
+  },
+  {
+   "tipo": "mano",
+   "titulo": "All-in en el turn",
+   "filas": [
+    {
+     "quien": "Mesa",
+     "cartas": [
+      "10♥",
+      "10♣",
+      "9♣",
+      "3♥"
+     ]
+    },
+    {
+     "quien": "Adelstein",
+     "cartas": [
+      "8♣",
+      "7♣"
+     ]
+    },
+    {
+     "quien": "Lew",
+     "cartas": [
+      "J♣",
+      "4♥"
+     ]
+    }
+   ],
+   "nota": "Lew pagó US$109.000 😳"
+  },
+  {
+   "tipo": "versiones",
+   "titulo": "Dos versiones",
+   "lados": [
+    {
+     "quien": "Adelstein",
+     "dice": "que hubo señales a Lew desde un grupo, aunque admite que no puede probar todo"
+    },
+    {
+     "quien": "Lew",
+     "dice": "que no hizo trampa y que leyó que él estaba bluffeando"
+    }
+   ],
+   "nota": "los cinco señalados lo niegan"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "La investigación de 2022",
+   "grande": "Sin prueba",
+   "tam": 84,
+   "chico": "concluyente de trampa, aunque había debilidades en la sala de producción",
+   "nota": "eso quedó sobre la mesa 🔍"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El documental",
+   "grande": "4 h 35",
+   "chico": "repasa 16 manos y salió en YouTube el 18 de diciembre",
+   "nota": "para una tarde larga 🍿"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Vos qué pensás?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {
+  "Adelstein": "estados unidos",
+  "Lew": "estados unidos"
+ }
+}
