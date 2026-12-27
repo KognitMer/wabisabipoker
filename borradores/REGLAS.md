@@ -6,3 +6,5 @@
 - No usar "me quedo con" ni otras frases hechas para cerrar (tampoco "felicitaciones a todos"). El final es un dato o una idea concreta, sin fórmula.
 
 - Poner siempre las banderitas (pedido de María, 24/12). Si la fuente de la noticia no dice el país de un jugador, buscarlo en su ficha (PokerNews, The Hendon Mob u otra) antes de dejarlo sin bandera. Revisar también las notas ya publicadas, donde muchos países ya están confirmados. Nunca deducirlo del nombre.
+
+- Al publicar una nota, siempre sumar su entrada al principio de la lista que corresponda en public/js/datos.js (noticias, entrevistas o river). La portada se arma de esas listas y se republica sola con el push; `node build.mjs` avisa con una advertencia si una nota queda afuera.

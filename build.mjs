@@ -317,4 +317,10 @@ if (C.indexar) {
 } else {
   fs.writeFileSync('dist/robots.txt', 'User-agent: *\nDisallow: /\n');
 }
+/* Control: toda nota publicada en notas/ tiene que estar en las listas de datos.js, que es lo que arma la portada. */
+{
+  const enListas = new Set([...D.noticias, ...D.entrevistas, ...D.river].map((n) => n.url));
+  const sueltas = fs.readdirSync('notas').filter((f) => f.endsWith('.html') && !enListas.has('/notas/' + f));
+  if (sueltas.length) console.warn(`\n⚠ ATENCIÓN: estas notas no están en datos.js y NO aparecen en la portada ni en las listas:\n  ${sueltas.join('\n  ')}\n`);
+}
 console.log(`Sitio armado en dist/ (${urls.length} páginas, indexar: ${C.indexar})`);
