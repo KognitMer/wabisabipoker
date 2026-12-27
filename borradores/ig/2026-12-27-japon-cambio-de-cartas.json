@@ -1,0 +1,43 @@
+{
+ "caption": "🃏 Cambió sus cartas en plena mesa y quedó filmado\n\nLes cuento qué pasó en un club de Japón, qué respondió la casa y qué todavía no se sabe 👀\n\n📲 Mandáselo a ese amigo que no se pierde una\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokerenvivo #pokerlatino #jopt",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡a la cámara!",
+   "titulo": "Cambió sus cartas",
+   "texto": "Pasó en un club de Japón",
+   "foto": "img/maria.jpg"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Qué se ve",
+   "grande": "2",
+   "chico": "cartas salen de la mesa y aparecen otras dos, sin que la mesa parezca notarlo",
+   "nota": "todo quedó filmado 🎥"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Qué hizo el club",
+   "grande": "Rake",
+   "chico": "devuelve la comisión de ese período y refuerza los controles",
+   "nota": "el jugador lo admitió",
+   "tam": 96
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Lo que no se sabe",
+   "grande": "¿Cuánto?",
+   "chico": "no hay nombre, ni monto, ni si ya lo había hecho",
+   "nota": "falta información 🤔",
+   "tam": 90
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Qué te parece?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}

@@ -1,0 +1,43 @@
+{
+ "caption": "🇨🇿 La WSOP Europe vuelve a Praga en 2027\n\nTe dejo las fechas, la entrada del Main y lo que todavía falta saber 👀\n\n📲 Mandáselo a ese amigo que no se pierde una\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wsop #wsopeurope #praga #pokerlatino\n\n📖 Field: total de inscriptos",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡anotalo!",
+   "titulo": "WSOP Europe",
+   "texto": "Praga, del 22/3 al 5/4 de 2027",
+   "ciudad": "praga",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El Main Event",
+   "grande": "€5.000",
+   "chico": "de entrada, del 26 de marzo al 1 de abril",
+   "nota": "hay brazalete en juego 🏆",
+   "tam": 100
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Lo que dejó 2026",
+   "grande": "2.617",
+   "chico": "entradas en el Main y una bolsa de 13.085.000 euros",
+   "nota": "semejante field 😳"
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Jugador del Año",
+   "grande": "2027",
+   "chico": "la carrera arranca en Praga, sigue en Las Vegas y cierra en Bahamas",
+   "nota": "un año largo 🌎"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Irías a Praga?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}

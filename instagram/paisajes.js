@@ -161,4 +161,27 @@ function viena() {
   return o;
 }
 
-module.exports = { viena, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
+/* Praga al atardecer, con el Castillo, la catedral de San Vito y el Puente de Carlos sobre el Moldava */
+function praga() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".45" stop-color="#0f5a73"/><stop offset=".66" stop-color="#f2733f"/><stop offset=".76" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  // colina y castillo
+  o += `<path d="M0 960 Q300 780 760 880 T1080 900 V1010 H0Z" fill="#0a4659"/>`;
+  o += r(150, 800, 520, 90, '#fdf6e6') + r(150, 786, 520, 16, '#7a1f3d');
+  for (let x = 170; x < 650; x += 34) o += r(x, 820, 12, 26, '#0f5a73', 6) + r(x, 858, 12, 20, '#0f5a73', 6);
+  // catedral de San Vito
+  o += r(330, 700, 170, 90, '#d9d2c0') + `<path d="M330 702 L415 640 L500 702Z" fill="#0a2f3c"/>`;
+  [[300, 610, 34], [492, 640, 30], [532, 640, 30]].forEach(([x, y, w]) => { o += r(x, y, w, 800 - y, '#d9d2c0') + `<path d="M${x - 4} ${y} L${x + w / 2} ${y - 110} L${x + w + 4} ${y}Z" fill="#0a2f3c"/>` + r(x + w / 2 - 2, y - 132, 4, 26, '#ffd36a') + r(x + w / 2 - 5, y + 20, 10, 28, '#0f5a73', 5); });
+  // casas de techos rojos
+  [[0, 90, 80], [95, 80, 100], [700, 100, 90], [805, 90, 120], [900, 85, 75], [990, 90, 105]].forEach(([x, w, h], k) => { const y = 990 - h; o += r(x, y, w, h, k % 2 ? '#fdf6e6' : '#ffd36a') + `<path d="M${x - 6} ${y} L${x + w / 2} ${y - 44} L${x + w + 6} ${y}Z" fill="#7a1f3d"/>`; for (let i = x + 12; i < x + w - 16; i += 26) o += r(i, y + 22, 12, 22, '#0f5a73', 6); });
+  // río Moldava
+  o += r(0, 1008, 1080, 342, '#00899e') + r(0, 1100, 1080, 250, '#00abc9');
+  [1110, 1145].forEach((y, i) => { for (let x = 40 + i * 70; x < 1080; x += 230) o += r(x, y, 90, 6, '#fdf6e6', 3); });
+  // Puente de Carlos con arcos, torre y estatuas
+  o += r(0, 970, 1080, 110, '#0a2f3c');
+  for (let x = 40; x < 1080; x += 180) o += `<path d="M${x} 1082 V1055 A65 55 0 0 1 ${x + 130} 1055 V1082Z" fill="#00899e"/>`;
+  o += r(0, 966, 1080, 10, '#d9d2c0');
+  for (let x = 90; x < 760; x += 130) o += r(x, 938, 8, 30, '#0a2f3c') + `<circle cx="${x + 4}" cy="932" r="8" fill="#0a2f3c"/>`;
+  o += r(850, 820, 80, 150, '#0a2f3c') + `<path d="M842 822 L890 720 L938 822Z" fill="#0a2f3c"/>` + r(874, 920, 32, 50, '#f2733f', 16) + r(866, 850, 14, 24, '#ffd36a', 7) + r(900, 850, 14, 24, '#ffd36a', 7);
+  return o;
+}
+module.exports = { viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
