@@ -181,6 +181,13 @@
     return n && n.foto ? '<img class="disco" src="' + esc(n.foto) + '" alt="" width="84" height="84">' : '<div class="disco"></div>';
   }
 
+  /* Las notas siempre salen de la más nueva a la más vieja (fecha dd/mm/aaaa); a igual fecha se respeta el orden cargado */
+  function porFecha(lista) {
+    function t(n) { var m = String(n.fecha || '').match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})/); return m ? Date.UTC(+m[3], +m[2] - 1, +m[1]) : 0; }
+    return (lista || []).map(function (n, i) { return { n: n, i: i, t: t(n) }; })
+      .sort(function (a, b) { return b.t - a.t || a.i - b.i; }).map(function (x) { return x.n; });
+  }
+
   var CLAVES = ['noticias', 'entrevistas', 'eventos', 'river'];
   function secciones(D, ahora, X) {
     X = X || ctx(null, 'es');
@@ -189,7 +196,7 @@
     return CLAVES.map(function (k) {
       var S = X.ui.secs[k], tag = X.ui.tag[k], items;
       if (listas[k]) {
-        items = listas[k].slice(0, 3).map(function (n0) {
+        items = porFecha(listas[k]).slice(0, 3).map(function (n0) {
           var n = X.nota(n0), t = esc(n.titulo);
           if (n.url) t = '<a href="' + esc(n.url) + '" style="color:inherit">' + t + '</a>';
           return { t: t, m: esc(n0.fecha) + ' · ' + esc(n0.minutos) + ' ' + X.ui.min + (n.es ? ' · ' + esc(X.ui.soloEs) : ''), foto: n0.foto };
@@ -222,7 +229,7 @@
   function notas(lista, tag, X) {
     X = X || ctx(null, 'es');
     if (!lista || !lista.length) return vacio(X.ui.vacioNotas);
-    return lista.map(function (n0) {
+    return porFecha(lista).map(function (n0) {
       var n = X.nota(n0);
       return '<article class="fila">' + (n0.foto ? '<img class="circ" src="' + esc(n0.foto) + '" alt="" width="84" height="84">' : '<div class="circ"></div>') + '<div class="cuerpo"><span class="etiqueta">' + esc(n0.primera ? X.ui.primera : tag) + '</span><h2>' + esc(n.titulo) + '</h2><span class="meta">' + esc(n0.fecha) + ' · ' + esc(n0.minutos) + ' ' + esc(X.ui.min) + (n.es ? ' · ' + esc(X.ui.soloEs) : '') + '</span></div>' +
         (n.url ? '<a class="leer" href="' + esc(n.url) + '">' + esc(X.ui.leer) + '</a>' : '') + '</article>';
