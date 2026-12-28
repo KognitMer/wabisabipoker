@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Rosario no para, el City Poker Tour abre 2027 del 7 al 10 de enero", fecha: "28/12/2026", minutos: 2, url: "/notas/city-poker-tour-rosario.html", foto: "/img/vigia-avatar.png" },
     { titulo: "PokerStars se va de Austria este martes", fecha: "27/12/2026", minutos: 2, url: "/notas/pokerstars-se-va-de-austria.html", foto: "/img/vigia-avatar.png" },
     { titulo: "ACR Poker cambió las reglas para retirar en medio de las demoras", fecha: "26/12/2026", minutos: 2, url: "/notas/acr-reglas-retiro.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Foxen manda en las ganancias de 2026 y Dzivielevski es el latino que más cobró", fecha: "26/12/2026", minutos: 2, url: "/notas/ganancias-2026-foxen-dzivielevski.html", foto: "/img/vigia-avatar.png" },
