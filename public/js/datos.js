@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "CoinPoker echó jugadores por usar inteligencia artificial en las mesas", fecha: "27/12/2026", minutos: 2, url: "/notas/coinpoker-expulsa-inteligencia-artificial.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Adelstein volvió a la mano J-4 con un documental de más de cuatro horas", fecha: "27/12/2026", minutos: 3, url: "/notas/adelstein-documental-jota-cuatro.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Rosario no para, el City Poker Tour abre 2027 del 7 al 10 de enero", fecha: "28/12/2026", minutos: 2, url: "/notas/city-poker-tour-rosario.html", foto: "/img/vigia-avatar.png" },
     { titulo: "PokerStars se va de Austria este martes", fecha: "27/12/2026", minutos: 2, url: "/notas/pokerstars-se-va-de-austria.html", foto: "/img/vigia-avatar.png" },
