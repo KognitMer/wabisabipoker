@@ -1,11 +1,11 @@
 {
- "caption": "🤖 ¿Quién está del otro lado de tu mesa?\n\nLa inteligencia artificial está complicando el póker online, y con Freddy pensamos que la cámara y la verificación deberían ser obligatorias. ¿Vos jugarías con la cámara prendida? Te leo 👇\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #inteligenciaartificial #pokerlatino\n\n📖 RTA: real time assistance, ayuda en tiempo real, un programa que te dice qué hacer mientras jugás",
+ "caption": "🤖 ¿Quién está del otro lado de tu mesa?\n\nLa inteligencia artificial está complicando el póker online. ¿A vos qué te parece que fuera obligatorio verificar la identidad y prender la cámara cada cierto tiempo? Te leo 👇\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #inteligenciaartificial #pokerlatino\n\n📖 RTA: real time assistance, ayuda en tiempo real, un programa que te dice qué hacer mientras jugás",
  "laminas": [
   {
    "tipo": "portada",
    "grito": "¿quién está ahí?",
    "titulo": "La IA en la mesa",
-   "texto": "Una idea para el póker online",
+   "texto": "Una posibilidad para el póker online",
    "arriba": true,
    "fondo": "instagram/fotos/portada-robot.jpg",
    "bajarLupa": 430
@@ -22,13 +22,13 @@
   },
   {
    "tipo": "dato",
-   "nota": "pensada con Freddy 💡",
-   "frase": "Nuestra idea es que sea obligatorio verificar la identidad y prender la **cámara** cada cierto tiempo"
+   "nota": "te leo 👇",
+   "frase": "¿A vos qué te parece que sea obligatorio verificar la identidad y prender la **cámara** cada cierto tiempo?"
   },
   {
    "tipo": "dato",
-   "nota": "pero complica al tramposo 🔒",
-   "frase": "Esto **no resuelve todo**, porque hay cámaras virtuales, celulares fuera de cuadro y datos de la cara para cuidar"
+   "nota": "pero podría complicar al tramposo 🔒",
+   "frase": "Eso **no resolvería todo**, porque hay cámaras virtuales, celulares fuera de cuadro y datos de la cara para cuidar"
   },
   {
    "tipo": "cierre",
