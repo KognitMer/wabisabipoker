@@ -1,6 +1,7 @@
 // Arma el carrusel de Instagram de @elvigiaredactor (1080x1350) a partir de un JSON.
 // Uso  node instagram/carrusel.js instagram/notas/<nombre>.json <carpeta de salida>
 // Láminas  portada, dato, lista, versiones, fichas, mano, cierre.
+// En "dato", con "tituloDentro": true el título va adentro de la lupa (pedido de María).
 // "lista" repasa ganadores, hasta 6 filas {"quien", "premio", "que"} por lámina.
 // "banderas" (objeto al tope del json) {"Nombre":"pais"} pone la banderita al lado de cada jugador, con el apellido o nombre tal como
 // aparece en las láminas. Solo nacionalidades confirmadas (las de la nota). Países en minúsculas y sin tildes, los de BANDERAS en render.js.
@@ -52,6 +53,7 @@ p{font-size:42px;line-height:1.4;max-width:860px}
 .lupa .mango{position:absolute;width:250px;height:66px;border-radius:40px;background:#f2733f;border:8px solid #0a4659;right:-90px;bottom:0;transform:rotate(45deg)}
 .lupa b{font-family:St;font-size:var(--t,104px);line-height:1;color:#0f5a73;white-space:nowrap}
 .lupa span{font-size:38px;max-width:500px;line-height:1.35}
+.lupa em{font-family:St;font-style:normal;font-size:46px;line-height:1.1;color:#b8481c;max-width:430px;text-wrap:balance;padding-bottom:12px;border-bottom:6px solid #ffd36a;margin-bottom:10px}
 .bandera{width:1.05em;height:.7em;border-radius:8px;vertical-align:-.02em;box-shadow:0 0 0 3px #fdf6e6}
 .cartas{display:flex;justify-content:center;padding:14px 0}
 .c{width:158px;height:222px;background:#fdf6e6;color:#141312;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:600;font-size:72px;line-height:1.05;margin:0 -4px;box-shadow:0 14px 26px rgba(0,0,0,.4);position:relative}
@@ -84,7 +86,7 @@ function riel(i) {
 }
 const carta = (s, gana) => `<div class="c ${/[♥♦]/.test(s) ? 'r' : ''} ${gana.includes(s) ? 'gana' : ''}"><span>${esc(s.slice(0, -1))}</span><span>${s.slice(-1)}\uFE0E</span></div>`;
 const abanico = (cs, gana) => `<div class="cartas">${cs.map((s, i) => { const k = i - (cs.length - 1) / 2; return carta(s, gana).replace('<div ', `<div style="transform:translateY(${(k * k * 6).toFixed(0)}px) rotate(${(k * 5).toFixed(1)}deg)" `); }).join('')}</div>`;
-const lupa = (grande, chico, tam) => `<div class="lupa"><div class="mango"></div><div class="vidrio">${grande ? `<b style="--t:${tam || 104}px">${esc(grande)}</b>` : ''}<span>${t(chico)}</span></div></div>`;
+const lupa = (grande, chico, tam, titulo) => `<div class="lupa"><div class="mango"></div><div class="vidrio">${titulo ? `<em>${t(titulo)}</em>` : ''}${grande ? `<b style="--t:${tam || 104}px">${esc(grande)}</b>` : ''}<span>${t(chico)}</span></div></div>`;
 /* Lupa con una foto adentro (campo "imagen" de la lámina dato, ruta desde la raíz del repo; "foco" es el object-position) */
 const lupaFoto = (s) => `<div class="lupa foto"><div class="mango"></div><div class="vidrio"><img style="object-position:${s.foco || '50% 50%'}" src="${uri(path.join(root, s.imagen), 'image/jpeg')}"></div></div><p class="franja">${s.grande ? `<b>${esc(s.grande)}</b> ` : ''}${t(s.chico)}</p>${s.credito ? `<small class="credito">${esc(s.credito)}</small>` : ''}`;
 /* Pilas de fichas a escala, solo con cantidades publicadas. Sin dato se dibuja punteada, nunca se inventa */
@@ -108,7 +110,7 @@ function fondo(s) {
 }
 const LAMINA = {
   portada: (s) => s.ciudad || s.fondo ? `<div class="mano">${t(s.grito)}</div><h1>${t(s.titulo)}${bandera(s.pais)}</h1><img class="${s.foto ? 'retrato chico' : 'avatar chico'}"${s.bajarLupa ? ` style="margin-top:${s.bajarLupa}px"` : ''} src="${s.foto ? uri(path.join(root, 'public', s.foto), 'image/jpeg') : vigia}"><p class="franja"${s.aire ? ` style="margin-top:${s.aire}px"` : ''}>${t(s.texto)}</p>` : `<div class="mano">${esc(s.grito)}</div><h1>${t(s.titulo)}${bandera(s.pais)}</h1>${s.foto ? `<img class="retrato" src="${uri(path.join(root, 'public', s.foto), 'image/jpeg')}">` : `<img class="avatar" src="${vigia}">`}<p>${t(s.texto)}</p>`,
-  dato: (s) => `<h2>${t(s.titulo)}</h2>${s.imagen ? lupaFoto(s) : lupa(s.grande, s.chico, s.tam)}<div class="mano">${t(s.nota)}</div>`,
+  dato: (s) => `${s.tituloDentro && !s.imagen ? '' : `<h2>${t(s.titulo)}</h2>`}${s.imagen ? lupaFoto(s) : lupa(s.grande, s.chico, s.tam, s.tituloDentro ? s.titulo : '')}<div class="mano">${t(s.nota)}</div>`,
   lista: (s) => `<h2>${t(s.titulo)}</h2>${s.filas.map((f) => `<div class="fila"><div><b>${t(f.quien)}</b><strong>${esc(f.premio)}</strong></div><span>${t(f.que)}</span></div>`).join('')}`,
   versiones: (s) => `<h2>${t(s.titulo)}</h2>${s.lados.map((l) => `<div class="version"><b>${t(l.quien)} dice</b><span>${t(l.dice)}</span></div>`).join('')}<div class="mano">${t(s.nota)}</div>`,
   fichas: (s) => `<h2>${t(s.titulo)}</h2><p>${t(s.texto)}</p>${fichas(s.pilas, s.valor)}<p>${t(s.pie)}</p><div class="mano">${t(s.nota)}</div>`,

@@ -16,21 +16,24 @@
    "grande": "48 horas",
    "tam": 90,
    "chico": "tardó una IA en armar un bot de heads-up muy fuerte, según Noam Brown",
-   "nota": "los números son suyos 🤖"
+   "nota": "los números son suyos 🤖",
+   "tituloDentro": true
   },
   {
    "tipo": "dato",
    "titulo": "El problema",
    "grande": "RTA",
    "chico": "ayuda en tiempo real, un programa que sopla la jugada mientras un humano hace clic",
-   "nota": "cuesta más detectarlo 👀"
+   "nota": "cuesta más detectarlo 👀",
+   "tituloDentro": true
   },
   {
    "tipo": "dato",
    "titulo": "Nuestra idea",
    "grande": "Cámara",
    "chico": "verificación de identidad obligatoria y cámara prendida cada cierto tiempo",
-   "nota": "pensada con Freddy 💡"
+   "nota": "pensada con Freddy 💡",
+   "tituloDentro": true
   },
   {
    "tipo": "dato",
@@ -38,7 +41,8 @@
    "grande": "No todo",
    "tam": 90,
    "chico": "hay cámaras virtuales, celulares fuera de cuadro y datos de la cara para cuidar",
-   "nota": "pero complica al tramposo 🔒"
+   "nota": "pero complica al tramposo 🔒",
+   "tituloDentro": true
   },
   {
    "tipo": "cierre",
