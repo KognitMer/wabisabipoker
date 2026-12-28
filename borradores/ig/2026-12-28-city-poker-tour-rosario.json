@@ -1,0 +1,45 @@
+{
+ "caption": "🇦🇷 Rosario no para y ya tiene torneo en enero\n\nEl City Poker Tour abre su 2027 en City Center, del 7 al 10. Te dejo entradas y días 👀\n\n📲 Mandáselo a ese amigo que quiere arrancar el año jugando\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #rosario #citypokertour #pokerargentina #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡anotalo!",
+   "titulo": "Poker en Rosario",
+   "texto": "City Poker Tour, del 7 al 10 de enero",
+   "ciudad": "rosario",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "titulo": "Main Rosario Póker",
+   "grande": "$400.000",
+   "chico": "pesos argentinos de entrada, días de inicio el 8 y el 9, final el 10",
+   "nota": "40.000 fichas de arranque",
+   "tam": 90
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El High Roller",
+   "grande": "$650.000",
+   "chico": "la entrada más cara, arranca el jueves 7 a las 18",
+   "nota": "60.000 fichas iniciales",
+   "tam": 90
+  },
+  {
+   "tipo": "dato",
+   "titulo": "El arranque",
+   "grande": "$200.000",
+   "chico": "el Opening, con dos turnos el jueves 7 y campeón el viernes",
+   "nota": "hay opciones de un día",
+   "tam": 90
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Vas a Rosario?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}
