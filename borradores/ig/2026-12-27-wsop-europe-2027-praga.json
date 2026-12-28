@@ -11,25 +11,18 @@
   },
   {
    "tipo": "dato",
-   "titulo": "El Main Event",
-   "grande": "€5.000",
-   "chico": "de entrada, del 26 de marzo al 1 de abril",
    "nota": "hay brazalete en juego 🏆",
-   "tam": 100
+   "frase": "El Main Event se juega del 26 de marzo al 1 de abril, con una entrada de **€5.000**"
   },
   {
    "tipo": "dato",
-   "titulo": "Lo que dejó 2026",
-   "grande": "2.617",
-   "chico": "entradas en el Main y una bolsa de 13.085.000 euros",
-   "nota": "semejante field 😳"
+   "nota": "semejante field 😳",
+   "frase": "En 2026 el Main tuvo **2.617 entradas** y una bolsa de 13.085.000 euros"
   },
   {
    "tipo": "dato",
-   "titulo": "Jugador del Año",
-   "grande": "2027",
-   "chico": "la carrera arranca en Praga, sigue en Las Vegas y cierra en Bahamas",
-   "nota": "un año largo 🌎"
+   "nota": "un año largo 🌎",
+   "frase": "La carrera por el **Jugador del Año 2027** arranca en Praga, sigue en Las Vegas y cierra en Bahamas"
   },
   {
    "tipo": "cierre",

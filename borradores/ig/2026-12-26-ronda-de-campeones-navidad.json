@@ -11,31 +11,23 @@
   },
   {
    "tipo": "dato",
-   "titulo": "Felipe Boianovsky, segundo",
-   "grande": "US$251.985",
-   "chico": "GGMillion$ de US$10.000 en GGPoker, 163 inscripciones",
-   "nota": "ganó Tobias Eichenseher 👏"
+   "nota": "ganó Tobias Eichenseher 👏",
+   "frase": "Felipe Boianovsky quedó segundo en el GGMillion$ de US$10.000 en GGPoker, con 163 inscripciones, y cobró **US$251.985**"
   },
   {
    "tipo": "dato",
-   "titulo": "Diego Moreno gana en Puebla",
-   "grande": "MXN$74.000",
-   "chico": "Posada Navideña de Casino Palace, 268 entradas",
-   "nota": "en pesos mexicanos 🎄"
+   "nota": "en pesos mexicanos 🎄",
+   "frase": "Diego Moreno ganó la Posada Navideña de Casino Palace en Puebla, con 268 entradas, y se llevó **MXN$74.000**"
   },
   {
    "tipo": "dato",
-   "titulo": "Ayush Gandhi gana en Londres",
-   "grande": "£28.350",
-   "chico": "Main Event del PartyPoker Tour, 421 entradas",
-   "nota": "acuerdo a tres 🤝"
+   "nota": "acuerdo a tres 🤝",
+   "frase": "Ayush Gandhi ganó en Londres el Main Event del PartyPoker Tour, con 421 entradas, y cobró **£28.350**"
   },
   {
    "tipo": "dato",
-   "titulo": "En 888, con entrada de US$55",
-   "grande": "US$4.116",
-   "chico": "ganó TheBlackTail entre 1.007 entradas, con recompensas",
-   "nota": "segundo, Brasil 🔥"
+   "nota": "segundo, Brasil 🔥",
+   "frase": "En 888, TheBlackTail ganó **US$4.116** con una entrada de US$55, entre 1.007 inscripciones y con recompensas"
   },
   {
    "tipo": "cierre",

@@ -1,6 +1,6 @@
 # Agrega al final del caption el significado de la jerga usada en las láminas. Uso  python3 instagram/glosario.py <carrusel.json> [...]
 import json, re, sys
-GLOSARIO = [('field', 'Field: total de inscriptos'), ('all-in', 'All-in: poner todas las fichas'), ('call', 'Call: pagar la apuesta'),
+GLOSARIO = [('rta', 'RTA: real time assistance, ayuda en tiempo real, un programa que te dice qué hacer mientras jugás'), ('field', 'Field: total de inscriptos'), ('all-in', 'All-in: poner todas las fichas'), ('call', 'Call: pagar la apuesta'),
     ('cash game', 'Cash game: mesa por plata, no es torneo'), ('three-bet', 'Three-bet: volver a subir'), ('flop', 'Flop: las tres primeras cartas de la mesa'),
     ('river', 'River: la última carta de la mesa'), ('heads-up', 'Heads-up: mano a mano'), ('ciegas grandes', 'Ciega grande: la apuesta obligatoria que marca el precio de cada mano')]
 for f in sys.argv[1:]:

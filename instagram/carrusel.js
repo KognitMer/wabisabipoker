@@ -53,7 +53,7 @@ p{font-size:42px;line-height:1.4;max-width:860px}
 .lupa .mango{position:absolute;width:250px;height:66px;border-radius:40px;background:#f2733f;border:8px solid #0a4659;right:-90px;bottom:0;transform:rotate(45deg)}
 .lupa b{font-family:St;font-size:var(--t,104px);line-height:1;color:#0f5a73;white-space:nowrap}
 .lupa span{font-size:38px;max-width:500px;line-height:1.35}
-.lupa p{font-size:48px;line-height:1.35;max-width:520px}.lupa p b{font-family:In;font-size:inherit;font-weight:600;color:#b8481c;white-space:normal}
+.lupa p{font-size:48px;line-height:1.35;max-width:520px}.lupa p span{font-size:inherit;max-width:none}.lupa p b{font-family:In;font-size:inherit;font-weight:600;color:#b8481c;white-space:normal}
 .bandera{width:1.05em;height:.7em;border-radius:8px;vertical-align:-.02em;box-shadow:0 0 0 3px #fdf6e6}
 .cartas{display:flex;justify-content:center;padding:14px 0}
 .c{width:158px;height:222px;background:#fdf6e6;color:#141312;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:600;font-size:72px;line-height:1.05;margin:0 -4px;box-shadow:0 14px 26px rgba(0,0,0,.4);position:relative}

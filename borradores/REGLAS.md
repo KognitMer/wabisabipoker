@@ -9,3 +9,4 @@
 
 - Al publicar una nota, siempre sumar su entrada al principio de la lista que corresponda en public/js/datos.js (noticias, entrevistas o river). La portada se arma de esas listas y se republica sola con el push; `node build.mjs` avisa con una advertencia si una nota queda afuera.
 - Carrusel (pedido de María, 28/12). Las láminas "dato" no llevan título suelto tipo "El aviso" o "El problema" con un dato gigante abajo. Usar el campo "frase", una sola oración dentro del círculo, como se habla, que explique la sigla ("El problema es un programa RTA, que ayuda en tiempo real...").
+- El título suelto queda raro (pedido de María, 28/12). Vale para todos los carruseles, la idea va dentro de la frase. En el caption se explica toda sigla o palabra de jerga (por ejemplo RTA), sumándola a instagram/glosario.py si falta.

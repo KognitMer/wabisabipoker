@@ -10,26 +10,18 @@
   },
   {
    "tipo": "dato",
-   "titulo": "Qué se ve",
-   "grande": "2",
-   "chico": "cartas salen de la mesa y aparecen otras dos, sin que la mesa parezca notarlo",
-   "nota": "todo quedó filmado 🎥"
+   "nota": "todo quedó filmado 🎥",
+   "frase": "En el video se ve que **dos cartas salen de la mesa** y aparecen otras dos, sin que la mesa parezca notarlo"
   },
   {
    "tipo": "dato",
-   "titulo": "Qué hizo el club",
-   "grande": "Rake",
-   "chico": "devuelve la comisión de ese período y refuerza los controles",
    "nota": "el jugador lo admitió",
-   "tam": 96
+   "frase": "El club devuelve el **rake**, la comisión de ese período, y refuerza los controles"
   },
   {
    "tipo": "dato",
-   "titulo": "Lo que no se sabe",
-   "grande": "¿Cuánto?",
-   "chico": "no hay nombre, ni monto, ni si ya lo había hecho",
    "nota": "falta información 🤔",
-   "tam": 90
+   "frase": "Lo que no se sabe es **cuánto** había en juego, quién fue ni si ya lo había hecho"
   },
   {
    "tipo": "cierre",
