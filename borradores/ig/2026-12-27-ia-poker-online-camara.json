@@ -6,8 +6,9 @@
    "grito": "¿quién está ahí?",
    "titulo": "La IA en la mesa",
    "texto": "Mi idea para el póker online",
-   "ciudad": "camaras",
-   "arriba": true
+   "arriba": true,
+   "fondo": "instagram/fotos/portada-robot.jpg",
+   "bajarLupa": 430
   },
   {
    "tipo": "dato",
