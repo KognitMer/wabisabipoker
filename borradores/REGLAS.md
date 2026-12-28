@@ -8,3 +8,4 @@
 - Poner siempre las banderitas (pedido de María, 24/12). Si la fuente de la noticia no dice el país de un jugador, buscarlo en su ficha (PokerNews, The Hendon Mob u otra) antes de dejarlo sin bandera. Revisar también las notas ya publicadas, donde muchos países ya están confirmados. Nunca deducirlo del nombre.
 
 - Al publicar una nota, siempre sumar su entrada al principio de la lista que corresponda en public/js/datos.js (noticias, entrevistas o river). La portada se arma de esas listas y se republica sola con el push; `node build.mjs` avisa con una advertencia si una nota queda afuera.
+- Carrusel (pedido de María, 28/12). Las láminas "dato" no llevan título suelto tipo "El aviso" o "El problema" con un dato gigante abajo. Usar el campo "frase", una sola oración dentro del círculo, como se habla, que explique la sigla ("El problema es un programa RTA, que ayuda en tiempo real...").

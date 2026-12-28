@@ -12,37 +12,23 @@
   },
   {
    "tipo": "dato",
-   "titulo": "El aviso",
-   "grande": "48 horas",
-   "tam": 90,
-   "chico": "tardó una IA en armar un bot de heads-up muy fuerte, según Noam Brown",
    "nota": "los números son suyos 🤖",
-   "tituloDentro": true
+   "frase": "El aviso es que una IA armó en **48 horas** un bot de heads‑up muy fuerte, según Noam Brown"
   },
   {
    "tipo": "dato",
-   "titulo": "El problema",
-   "grande": "RTA",
-   "chico": "ayuda en tiempo real, un programa que sopla la jugada mientras un humano hace clic",
    "nota": "cuesta más detectarlo 👀",
-   "tituloDentro": true
+   "frase": "El problema es un programa **RTA**, que ayuda en tiempo real y sopla la jugada mientras un humano hace clic"
   },
   {
    "tipo": "dato",
-   "titulo": "Nuestra idea",
-   "grande": "Cámara",
-   "chico": "verificación de identidad obligatoria y cámara prendida cada cierto tiempo",
    "nota": "pensada con Freddy 💡",
-   "tituloDentro": true
+   "frase": "Nuestra idea es que sea obligatorio verificar la identidad y prender la **cámara** cada cierto tiempo"
   },
   {
    "tipo": "dato",
-   "titulo": "Lo que no resuelve",
-   "grande": "No todo",
-   "tam": 90,
-   "chico": "hay cámaras virtuales, celulares fuera de cuadro y datos de la cara para cuidar",
    "nota": "pero complica al tramposo 🔒",
-   "tituloDentro": true
+   "frase": "Esto **no resuelve todo**, porque hay cámaras virtuales, celulares fuera de cuadro y datos de la cara para cuidar"
   },
   {
    "tipo": "cierre",
