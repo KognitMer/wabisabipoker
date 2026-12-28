@@ -184,4 +184,21 @@ function praga() {
   o += r(850, 820, 80, 150, '#0a2f3c') + `<path d="M842 822 L890 720 L938 822Z" fill="#0a2f3c"/>` + r(874, 920, 32, 50, '#f2733f', 16) + r(866, 850, 14, 24, '#ffd36a', 7) + r(900, 850, 14, 24, '#ffd36a', 7);
   return o;
 }
-module.exports = { viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
+/* Mesa online con cámaras, una grilla de jugadores en pantalla y un casillero con un signo de pregunta */
+function camaras() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".55" stop-color="#0f5a73"/><stop offset="1" stop-color="#0a2f3c"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  const cols = ['#f4a6a0', '#ffd36a', '#9ad08f', '#fdf6e6', '#f2733f', '#00abc9'];
+  const bx = [90, 400, 710], by = [720, 910];
+  let k = 0;
+  by.forEach((y) => bx.forEach((x) => {
+    const miste = k === 4;
+    o += r(x, y, 280, 170, miste ? '#0a2f3c' : '#0a4659', 22) + `<rect x="${x}" y="${y}" width="280" height="170" rx="22" fill="none" stroke="${miste ? '#ffd36a' : '#00899e'}" stroke-width="${miste ? 7 : 4}" ${miste ? 'stroke-dasharray="16 12"' : ''}/>`;
+    if (miste) o += `<text x="${x + 140}" y="${y + 125}" text-anchor="middle" font-size="120" font-weight="800" fill="#ffd36a" font-family="sans-serif">?</text>`;
+    else o += `<circle cx="${x + 140}" cy="${y + 78}" r="36" fill="${cols[k % 6]}"/><path d="M${x + 70} ${y + 170} Q${x + 140} ${y + 92} ${x + 210} ${y + 170}Z" fill="${cols[k % 6]}"/>`;
+    o += `<circle cx="${x + 252}" cy="${y + 26}" r="8" fill="#f2733f"/>`;
+    k++;
+  }));
+  o += r(0, 1110, 1080, 240, "#0a2f3c") + r(0, 1110, 1080, 6, '#f2733f');
+  return o;
+}
+module.exports = { camaras, viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
