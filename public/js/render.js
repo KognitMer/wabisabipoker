@@ -103,24 +103,21 @@
 
   function lupaGrande(x, y, pais, X, nombre) {
     var abajo = y < 120, txt = esc(String(nombre || 'PRÓXIMO EN VIVO').toUpperCase()), w = Math.round(txt.length * 8.8 + 28);
-    var rect = abajo ? '<rect x="' + (-w / 2) + '" y="110" width="' + w + '" height="26" rx="4" fill="#ffd36a"/><text x="0" y="128"' : '<rect x="' + (-w / 2) + '" y="-132" width="' + w + '" height="26" rx="4" fill="#ffd36a"/><text x="0" y="-114"';
+    var rect = abajo ? '<rect x="' + (-w / 2) + '" y="132" width="' + w + '" height="26" rx="4" fill="#f2cf80"/><text x="0" y="150"' : '<rect x="' + (-w / 2) + '" y="-158" width="' + w + '" height="26" rx="4" fill="#f2cf80"/><text x="0" y="-140"';
     return '<a class="lupa-enlace" href="' + X.pre + '/eventos.html" aria-label="' + esc(X.ui.calAria) + '"><g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') scale(.8)">' +
-      '<line x1="67" y1="67" x2="142" y2="142" stroke="#0a4659" stroke-opacity="0.55" stroke-width="31" stroke-linecap="round"/>' +
-      '<line x1="67" y1="67" x2="142" y2="142" stroke="#ffd36a" stroke-width="25" stroke-linecap="round"/>' +
       '<g clip-path="url(#lupaClip)">' + bandera(pais, 92, '#0a2f3c') + '</g>' +
-      '<circle r="92" fill="none" stroke="#ffd36a" stroke-width="14"/><circle r="101" fill="none" stroke="#0a4659" stroke-opacity="0.5" stroke-width="2"/>' +
-      '<path d="M-57 -28A64 64 0 0 1 -18 -61" fill="none" stroke="#fdf6e6" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>' +
+      '<image href="/img/lupa3d.webp" x="-123.4" y="-125.4" width="379" height="377.7"/>' +
       '<g class="lupa-etq">' + rect + ' text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="1" fill="#0a2f3c">' + txt + '</text></g></g></a>';
   }
   function lupaVivo(x, y, pais, X, nombre, tema) {
     var abajo = y < 90, txt = esc(String(nombre || 'EN VIVO AHORA').toUpperCase()), w = Math.round(txt.length * 8.8 + 28);
-    var rect = abajo ? '<rect x="' + (-w) + '" y="56" width="' + w + '" height="26" rx="4" fill="#f2733f"/><text x="' + (-w / 2) + '" y="74"' : '<rect x="' + (-w / 2) + '" y="-92" width="' + w + '" height="26" rx="4" fill="#f2733f"/><text x="0" y="-74"';
+    var rect = abajo ? '<rect x="' + (-w) + '" y="56" width="' + w + '" height="26" rx="4" fill="#e8825a"/><text x="' + (-w / 2) + '" y="74"' : '<rect x="' + (-w / 2) + '" y="-92" width="' + w + '" height="26" rx="4" fill="#e8825a"/><text x="0" y="-74"';
     return '<a class="lupa-enlace" href="' + X.pre + '/etiquetas/' + slugTema(tema) + '.html" aria-label="' + esc(X.ui.notiAria + ' ' + tema) + '"><g transform="translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ')">' +
-      '<circle class="ws-ping" r="50" fill="none" stroke="#f2733f" stroke-width="6"/>' +
+      '<circle class="ws-ping" r="50" fill="none" stroke="#e8825a" stroke-width="6"/>' +
       '<line x1="33" y1="33" x2="69" y2="69" stroke="#0a4659" stroke-opacity="0.55" stroke-width="18" stroke-linecap="round"/>' +
-      '<line x1="33" y1="33" x2="69" y2="69" stroke="#f2733f" stroke-width="12" stroke-linecap="round"/>' +
-      '<g clip-path="url(#lupaLive)">' + bandera(pais, 44, '#f2733f') + '</g>' +
-      '<circle r="44" fill="none" stroke="#f2733f" stroke-width="7"/><circle r="49" fill="none" stroke="#0a4659" stroke-opacity="0.5" stroke-width="2"/>' +
+      '<line x1="33" y1="33" x2="69" y2="69" stroke="#e8825a" stroke-width="12" stroke-linecap="round"/>' +
+      '<g clip-path="url(#lupaLive)">' + bandera(pais, 44, '#e8825a') + '</g>' +
+      '<circle r="44" fill="none" stroke="#e8825a" stroke-width="7"/><circle r="49" fill="none" stroke="#0a4659" stroke-opacity="0.5" stroke-width="2"/>' +
       '<path d="M-27 -13A31 31 0 0 1 -9 -29" fill="none" stroke="#fdf6e6" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round"/>' +
       '<g class="lupa-etq">' + rect + ' text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="1" fill="#0a2f3c">' + txt + '</text></g></g></a>';
   }
@@ -163,7 +160,7 @@
       r.desc = t.descripcion || '';
     }
     o.vivos.forEach(function (v) { var q = proyectar(v.e.lon, v.e.lat); q[1] = Math.max(52, q[1]); r.lupas += lupaVivo(q[0], q[1], v.e.pais, X, X.ui.lupaVivo + ' · ' + X.ciudad(v.e.ciudad), temaEvento(v.e)); });
-    if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(86, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, X, X.ui.lupaProx + ' · ' + X.ciudad(prox.e.ciudad)); }
+    if (prox) { var a = proyectar(prox.e.lon, prox.e.lat); a[1] = Math.max(104, a[1]); r.lupas += lupaGrande(a[0], a[1], prox.e.pais, X, X.ui.lupaProx + ' · ' + X.ciudad(prox.e.ciudad)); }
     var pe = ev ? proyectar(ev.e.lon, ev.e.lat) : null;
     r.der = !!pe && pe[0] < 600;
     return r;

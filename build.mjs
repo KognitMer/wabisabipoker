@@ -46,7 +46,7 @@ fs.appendFileSync('dist/js/idiomas.js', extraJs + '\n');
 
 /* Fichas que caen por los bordes, solo en pantallas de escritorio (ver .fichas-caen en styles.css) */
 const ficha = (c) => `<svg viewBox="-65 -65 130 130"><circle r="60" fill="${c}" stroke="#071f2a" stroke-width="5"/><circle r="50" fill="none" stroke="#fdf6e6" stroke-width="18" stroke-dasharray="20 19.3"/><circle r="30" fill="#fdf6e6"/><path fill="#0a2f3c" transform="translate(-18 -19) scale(1.5)" d="M12 2C9 7 4 9.5 4 13.5a4 4 0 0 0 7 2.6c-.2 2-1 3.4-2.5 4.9h7c-1.5-1.5-2.3-2.9-2.5-4.9a4 4 0 0 0 7-2.6C20 9.5 15 7 12 2z"/></svg>`;
-const FICHAS = `<div class="fichas-caen" aria-hidden="true">${['#f2733f', '#00abc9', '#9ad08f', '#ffd36a', '#f2733f', '#9ad08f', '#00abc9', '#ffd36a'].map(ficha).join('')}</div>`;
+const FICHAS = `<div class="fichas-caen" aria-hidden="true">${['#00abc9', '#9ad08f', '#ffd36a', '#9ad08f', '#00abc9', '#ffd36a'].map(ficha).join('')}</div>`;
 
 const nav = (lg, act, alts, fallback) => {
   const u = X[lg].ui, pre = X[lg].pre;
@@ -92,18 +92,18 @@ ${hreflangs}
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="WABI SABI POKER">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0f5a73">
+<meta name="theme-color" content="#0b3056">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@700&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@700&family=Inter:wght@400;600&family=Gochi+Hand&display=swap">
 <link rel="stylesheet" href="/css/styles.css">
 ${ldTxt}
 </head>
 <body data-pagina="${pag}">
 <a class="saltar" href="#contenido">${esc(u.skip)}</a>
 <header class="wrap top">
-  <div class="marca-sitio"><a class="logo" href="${x.pre}/index.html"><img src="/img/logo.svg" width="422" height="96" alt="${esc(u.logoAlt)}"></a></div>
+  <div class="marca-sitio"><a class="logo" href="${x.pre}/index.html"><img src="/img/logo.svg" width="422" height="96" alt="${esc(u.logoAlt)}"></a><img class="dealer" src="/img/dealer3d.webp" width="368" height="340" alt="" aria-hidden="true"></div>
   <nav aria-label="${esc(u.navLabel)}">${nav(lg, act, alts, fallback)}</nav>
 </header>
 ${FICHAS}
