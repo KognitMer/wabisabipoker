@@ -1,0 +1,34 @@
+{
+ "caption": "🌴 Costa Rica Poker Festival 2027\n\nDel 1 al 8 de febrero en San José, con US$200.000 garantizados en el torneo principal y satélites desde US$70 🇨🇷\n\n¿Te tentás? Contame 👇\n\n📲 Mandáselo a ese amigo con el que harías el viaje\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #costarica #pokerlatino #puravida",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡a armar la valija!",
+   "titulo": "Poker en Costa Rica",
+   "texto": "Del 1 al 8 de febrero en San José",
+   "ciudad": "sanjose"
+  },
+  {
+   "tipo": "dato",
+   "nota": "piso asegurado 💰",
+   "frase": "El torneo principal garantiza **US$200.000** en premios y la entrada cuesta US$600"
+  },
+  {
+   "tipo": "dato",
+   "nota": "la puerta barata 🎟️",
+   "frase": "Hay diez satélites de **US$70**, torneos chicos que reparten entradas, y siete aseguran cinco lugares cada uno"
+  },
+  {
+   "tipo": "dato",
+   "nota": "hora de Argentina y Uruguay ⏰",
+   "frase": "La mesa final es el domingo 7 de febrero, desde las **13 horas**"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Vas o mirás?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte nada"
+  }
+ ]
+}

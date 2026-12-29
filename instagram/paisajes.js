@@ -64,6 +64,24 @@ function rosario() {
   return o;
 }
 
+/* San José de Costa Rica al atardecer, con volcanes y palmeras */
+function sanjose() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4659"/><stop offset=".45" stop-color="#14708f"/><stop offset=".64" stop-color="#f2733f"/><stop offset=".74" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  o += `<circle cx="760" cy="870" r="95" fill="#fdf6e6"/>`;
+  o += `<path d="M-40 1010 L250 700 L300 712 L340 696 L620 1010Z" fill="#0f5a73"/><path d="M420 1010 L800 760 L850 772 L890 756 L1120 960 V1010Z" fill="#0a4659"/>`;
+  o += `<path d="M0 960 Q180 880 380 950 T760 940 T1080 920 V1350 H0Z" fill="#1f7a4d"/>`;
+  [[180, 70, 120], [258, 90, 170], [356, 60, 100], [650, 80, 150], [738, 70, 110], [816, 95, 180]].forEach(([x, w, h], k) => {
+    o += r(x, 1030 - h, w, h, k % 2 ? '#0a2f3c' : '#fdf6e6');
+    for (let j = 1048 - h; j < 1010; j += 28) for (let i = x + 10; i < x + w - 12; i += 22) o += r(i, j, 9, 13, k % 2 ? '#ffd36a' : '#0f5a73');
+  });
+  // teatro de cúpula
+  o += r(452, 940, 170, 90, '#d9d2c0') + `<path d="M466 940 Q537 852 608 940Z" fill="#9ad08f"/>` + r(534, 850, 6, 34, '#fdf6e6');
+  for (let x = 468; x < 610; x += 28) o += r(x, 962, 12, 68, '#0f5a73', 6);
+  o += r(0, 1028, 1080, 322, '#0a2f3c') + r(0, 1060, 1080, 6, '#f2733f');
+  o += palma(70, 1120, 1.25, '#071f2a') + palma(1005, 1125, 1.15, '#071f2a');
+  return o;
+}
+
 function nuevayork() {
   let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".45" stop-color="#0f5a73"/><stop offset=".66" stop-color="#f2733f"/><stop offset=".76" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
   for (let i = 0; i < 50; i++) o += `<circle cx="${(i * 197) % 1080}" cy="${(i * 89) % 520}" r="${1.5 + (i % 3)}" fill="#fdf6e6" opacity=".6"/>`;
@@ -201,4 +219,4 @@ function camaras() {
   o += r(0, 1110, 1080, 240, "#0a2f3c") + r(0, 1110, 1080, 6, '#f2733f');
   return o;
 }
-module.exports = { camaras, viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
+module.exports = { sanjose, camaras, viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
