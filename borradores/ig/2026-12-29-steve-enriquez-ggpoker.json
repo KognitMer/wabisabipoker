@@ -1,0 +1,36 @@
+{
+ "caption": "🎙️ Cambio de voz en el poker en español\n\nSteve Enríquez deja de ser embajador de GGPoker y te cuento qué cambia en 2027 👀\n\n📲 Mandáselo a ese amigo que no se pierde una transmisión\n🔍 Seguí a @elvigiaredactor para enterarte de todo lo que pasa en las mesas\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #ggpoker #pokerenespañol #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡cambio de voz!",
+   "titulo": "Enríquez deja GGPoker",
+   "texto": "Se termina una etapa de tres años y medio",
+   "fondo": "instagram/fotos/jugador-online.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "nota": "desde 2027 👋",
+   "frase": "Ya no va a usar el **parche** de la sala ni a hacer sus transmisiones oficiales en castellano"
+  },
+  {
+   "tipo": "dato",
+   "nota": "no era joda 😅",
+   "frase": "Algunos pensaron que era una broma de Inocentes, hasta que **GGPoker comentó** la publicación"
+  },
+  {
+   "tipo": "dato",
+   "nota": "antes de las cartas ⚽",
+   "frase": "Enríquez fue **futbolista** y jugó en la Tercera División de España"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién debería tomar el micrófono?",
+   "texto": "Dejame tu opinión en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguime para no perderte ninguna"
+  }
+ ],
+ "banderas": {}
+}
