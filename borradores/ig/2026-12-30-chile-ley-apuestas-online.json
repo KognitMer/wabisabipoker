@@ -1,0 +1,40 @@
+{
+ "caption": "🇨🇱 Chile le puso un candado a las apuestas online sin autorización.\n\nDesde el 24 de diciembre los bancos no pueden mover plata hacia esas plataformas. ¿Y el poker? Te cuento lo que se sabe 👀\n\n📲 Mandáselo a ese amigo que juega desde Chile\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokerchile #pokeronline #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡atención, Chile!",
+   "titulo": "Candado al online",
+   "texto": "Qué cambia y qué pasa con el poker",
+   "ciudad": "santiago",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "La **Ley 21.866** se publicó el 24 de diciembre y prohíbe las plataformas de apuestas online sin autorización chilena",
+   "nota": "rige desde ese día 📅"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Bancos, tarjetas y proveedores de pago **no pueden mover plata** hacia esos sitios",
+   "nota": "el golpe va a los pagos 💳"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Betano **suspendió** su operación el mismo 24 y otras marcas anunciaron que se van",
+   "nota": "primeras salidas 🚪"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Sobre el poker no vi **ninguna excepción** en la ley, ni el anuncio de que una sala haya cerrado",
+   "nota": "ojo, está en duda 🤔"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Jugás desde Chile?",
+   "texto": "Contame cómo lo estás viviendo 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ]
+}

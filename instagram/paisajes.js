@@ -219,4 +219,20 @@ function camaras() {
   o += r(0, 1110, 1080, 240, "#0a2f3c") + r(0, 1110, 1080, 6, '#f2733f');
   return o;
 }
-module.exports = { sanjose, camaras, viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
+/* Santiago de Chile al atardecer, con la cordillera nevada y la torre alta */
+function santiago() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".42" stop-color="#0f5a73"/><stop offset=".6" stop-color="#f2733f"/><stop offset=".72" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  // cordillera
+  o += `<path d="M0 860 L150 700 L260 790 L400 640 L540 780 L690 660 L820 760 L950 650 L1080 760 V1010 H0Z" fill="#7a1f3d"/>`;
+  [[150, 700], [400, 640], [690, 660], [950, 650]].forEach(([x, y]) => { o += `<path d="M${x - 62} ${y + 66} L${x} ${y} L${x + 62} ${y + 60} L${x + 30} ${y + 48} L${x + 8} ${y + 70} L${x - 24} ${y + 46}Z" fill="#fdf6e6"/>`; });
+  // edificios
+  [[30, 110, 190], [155, 90, 260], [260, 120, 170], [395, 80, 230], [640, 110, 210], [765, 90, 280], [870, 110, 180], [990, 80, 240]].forEach(([x, w, h]) => { o += r(x, 1020 - h, w, h, '#0a2f3c', 6); for (let j = 1040 - h; j < 990; j += 30) for (let i = x + 12; i < x + w - 14; i += 24) if ((i * 7 + j * 3) % 5 > 1) o += r(i, j, 9, 14, '#ffd36a'); });
+  // torre alta
+  o += `<path d="M505 1020 L520 640 L555 610 L590 640 L605 1020Z" fill="#0a4659"/>`;
+  for (let j = 660; j < 1000; j += 26) o += r(528, j, 54, 7, '#00abc9', 3);
+  // parque y río
+  o += r(0, 1012, 1080, 338, '#0a4659') + r(0, 1090, 1080, 260, '#00899e');
+  [1120, 1160].forEach((y, i) => { for (let x = 40 + i * 70; x < 1080; x += 230) o += r(x, y, 90, 6, '#fdf6e6', 3); });
+  return o;
+}
+module.exports = { santiago, sanjose, camaras, viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
