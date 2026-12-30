@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Costa Rica Poker Festival, US$200.000 garantizados en febrero", fecha: "29/12/2026", minutos: 2, url: "/notas/costa-rica-poker-festival-2027.html", foto: "/img/vigia-avatar.png" },
     { titulo: "WPT Global frenó unas 9.300 cuentas y admitió que repartía menos tréboles", fecha: "29/12/2026", minutos: 2, url: "/notas/wpt-global-bots-treboles.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Steve Enríquez deja GGPoker y sus transmisiones en castellano", fecha: "29/12/2026", minutos: 2, url: "/notas/steve-enriquez-ggpoker.html", foto: "/img/vigia-avatar.png" },
     { titulo: "La WSOP Europe vuelve a Praga del 22 de marzo al 5 de abril", fecha: "27/12/2026", minutos: 2, url: "/notas/wsop-europe-2027-praga.html", foto: "/img/vigia-avatar.png" },
