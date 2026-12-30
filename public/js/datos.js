@@ -100,7 +100,6 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
-    { titulo: "El jefe de ACR Poker pidió disculpas por los retiros, pero no dio fechas", fecha: "29/12/2026", minutos: 2, url: "/notas/acr-comunicado-phil-nagy.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Ronda de campeones, un chileno festeja y Brasil se lleva el GGMasters", fecha: "29/12/2026", minutos: 3, url: "/notas/ronda-de-campeones-navidad.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Costa Rica Poker Festival, US$200.000 garantizados en febrero", fecha: "29/12/2026", minutos: 2, url: "/notas/costa-rica-poker-festival-2027.html", foto: "/img/vigia-avatar.png" },
     { titulo: "WPT Global frenó unas 9.300 cuentas y admitió que repartía menos tréboles", fecha: "29/12/2026", minutos: 2, url: "/notas/wpt-global-bots-treboles.html", foto: "/img/vigia-avatar.png" },
