@@ -1,0 +1,47 @@
+{
+ "caption": "♠️ ACR Poker se queda sin buena parte de su equipo\n\nVarios profesionales salieron el mismo día de las disculpas y las versiones no coinciden del todo. A mí me parece que lo importante sigue siendo cuándo cobra la gente 👀\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #pokerlatino #acrpoker",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡más salidas!",
+   "titulo": "ACR pierde pros",
+   "texto": "el mismo día de las disculpas",
+   "fondo": "instagram/fotos/jugador-online.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "Rob Kuhn, Chance Kornuth y Jeff Boski **salieron del equipo** de profesionales de ACR Poker",
+   "nota": "martes 29 de diciembre"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Chris Hunichen dice que **echaron a todo el equipo** y después aclaró que algunos rechazaron seguir como afiliados",
+   "nota": "es su versión 🗣️"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Alex Foxen y Chris Moneymaker **no habían anunciado** que se iban, según PokerStrategy",
+   "nota": "por ahora ⏳"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Y lo que importa sigue pendiente, hubo pagos que llegaron con **entre 35 y 38 días** de espera",
+   "nota": "según SoMuchPoker"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Qué te parece?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ],
+ "banderas": {
+  "Rob Kuhn": "estados unidos",
+  "Chance Kornuth": "estados unidos",
+  "Chris Hunichen": "estados unidos",
+  "Alex Foxen": "estados unidos",
+  "Chris Moneymaker": "estados unidos"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "caption": "🏆 Ronda de campeones\n\nCierra el último GGMillion$ del año y un peruano termina cuarto en Hanoi 🇵🇪\n\n¿Cuál te sorprendió más? Te leo 👇\n\n📲 Mandáselo a ese amigo que no se pierde ni un torneo\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #ggpoker #pokerlatino #pokerperu",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡campeones!",
+   "titulo": "Se cierra el año",
+   "texto": "y un peruano llega alto",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "Arunas Sapitavicius ganó el último GGMillion$ del año, con 206 entradas, y cobró **US$404.362**",
+   "nota": "online y en grande 🔥"
+  },
+  {
+   "tipo": "dato",
+   "frase": "En la mano final fue con 6-4 contra el 8-5 de Simon Beckmann, **y le alcanzó**",
+   "nota": "así es este juego 🃏"
+  },
+  {
+   "tipo": "dato",
+   "frase": "En Hanoi, Jiajun Xie ganó el Main Event, con 1.240 entradas, y se llevó unos **US$233.000**",
+   "nota": "lejos de casa"
+  },
+  {
+   "tipo": "dato",
+   "frase": "El peruano Gerardo Rodriguez terminó **cuarto** ahí y cobró unos US$81.585",
+   "nota": "¡vamos, Perú! 👏"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Quién te sorprendió?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ],
+ "banderas": {
+  "Simon Beckmann": "alemania",
+  "Jiajun Xie": "china",
+  "Gerardo Rodriguez": "peru"
+ }
+}
