@@ -1,0 +1,41 @@
+{
+ "caption": "🤖 Cuentas congeladas y tréboles de menos\n\nWPT Global frenó unas 9.300 cuentas sospechosas de bot o ayuda por inteligencia artificial, y admitió un error en el mezclado de sus torneos. A mí me quedan preguntas 👀\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #pokerlatino #inteligenciaartificial\n\n📖 Cash game: mesa por plata, no es torneo",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¿y los tréboles?",
+   "titulo": "WPT Global",
+   "texto": "cuentas frenadas y un error al mezclar",
+   "fondo": "instagram/fotos/portada-robot-pensador.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "La sala congeló unas **9.300 cuentas** por sospecha de bots, programas que juegan solos, o de ayuda con IA",
+   "nota": "sospecha no es prueba ⚖️"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Anuncia que va a repartir cerca de **US$600.000** entre quienes compartieron mesa con esas cuentas",
+   "nota": "la lista todavía no salió"
+  },
+  {
+   "tipo": "dato",
+   "frase": "En los torneos, los **tréboles** salían un poco menos que los otros palos, y la sala dice que ya lo arregló",
+   "nota": "en las mesas de cash game no, dicen"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Falta saber **desde cuándo** pasaba, cuántas manos tocó y si alguien de afuera lo va a revisar",
+   "nota": "me quedan preguntas 👀"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Seguís confiando?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ],
+ "banderas": {}
+}

@@ -1,0 +1,41 @@
+{
+ "caption": "💸 Habló el jefe de ACR Poker\n\nPidió disculpas por las demoras en los retiros, dice que la sala no cierra y no dio fechas. Me parece que todavía faltan respuestas 👀\n\n📲 Mandáselo a ese amigo que juega online\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokeronline #pokerlatino #acrpoker",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡habló!",
+   "titulo": "ACR pide disculpas",
+   "texto": "los retiros siguen sin fecha",
+   "fondo": "instagram/fotos/jugador-online.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "Phil Nagy, el que manda en ACR Poker, reconoce que los retiros están **tardando mucho más** de lo que deberían",
+   "nota": "lo publicó en X el 29/12 🗣️"
+  },
+  {
+   "tipo": "dato",
+   "frase": "La sala dice que **no va a cerrar** y que sigue pagando retiros todos los días hasta vaciar la fila",
+   "nota": "es lo que asegura la empresa"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Lo que no dio son **fechas**, ni cuánta plata está pendiente, ni cuántos jugadores esperan",
+   "nota": "las preguntas siguen ⏳"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Te alcanza la disculpa?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ],
+ "banderas": {
+  "Phil Nagy": "estados unidos",
+  "Michael Addamo": "australia",
+  "Chris Moneymaker": "estados unidos",
+  "Rob Kuhn": "estados unidos"
+ }
+}
