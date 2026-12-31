@@ -1,0 +1,42 @@
+{
+ "caption": "🃏 Hay novedad en el caso de las partidas trucadas con nombres de la NBA. Según la fiscalía, Damon Jones quiso ser la cara que atraía a los jugadores.\n\nA mí me deja pensando cuánto nos relajamos cuando en la mesa hay un famoso 👀\n\n📲 Mandáselo a ese amigo que juega en partidas privadas\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #nba #trampas #pokerlatino",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡ojo en la mesa!",
+   "titulo": "La cara famosa",
+   "texto": "Novedad en las partidas trucadas",
+   "foto": "img/maria.jpg"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Según la fiscalía, en 2020 Damon Jones pidió ser **la cara**, el famoso que atrae jugadores a la mesa",
+   "nota": "escrito del 29/12 📄"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Se declaró **culpable** en abril y la fiscalía pide entre 26 y 36 meses por las partidas",
+   "nota": "sentencia el 6 de enero ⚖️"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Chauncey Billups se declaró **no culpable** y tiene juicio previsto para marzo",
+   "nota": "nada probado sobre él"
+  },
+  {
+   "tipo": "dato",
+   "frase": "La fiscalía habla de **mezcladoras modificadas**, lentes y una mesa con rayos X",
+   "nota": "según la acusación 🔍"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Jugás en privado?",
+   "texto": "Contame qué mirás antes de sentarte 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ],
+ "banderas": {
+  "Chauncey Billups": "estados unidos"
+ }
+}

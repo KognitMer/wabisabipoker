@@ -1,0 +1,66 @@
+{
+ "caption": "🏆 Ronda de campeones\n\nÚltimos festejos de 2026, con casi dos mil entradas en Nottingham y una mano final en color en Florida ♥️\n\n¿Vos con qué mano cerraste el año? Te leo 👇\n\n📲 Mandáselo a ese amigo que no se pierde ni un torneo\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #torneosdepoker #pokerlatino #campeones\n\n📖 All-in: poner todas las fichas",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡campeones!",
+   "titulo": "Últimos del año",
+   "texto": "Festejos en Florida y Nottingham",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "En Nottingham, la Christmas Cup de £180 juntó **1.901 entradas** y la ganó Almat Madaliyev",
+   "nota": "casi dos mil 🎄"
+  },
+  {
+   "tipo": "dato",
+   "frase": "En Florida, Eugene Katchalov ganó el Main Event de Fun in the Sun y cobró **US$52.805**",
+   "nota": "entre 231 entradas 🌴"
+  },
+  {
+   "tipo": "mano",
+   "titulo": "La última mano",
+   "filas": [
+    {
+     "quien": "Mesa",
+     "cartas": [
+      "A♥",
+      "9♥",
+      "8♥",
+      "4♠",
+      "7♠"
+     ]
+    },
+    {
+     "quien": "Katchalov",
+     "cartas": [
+      "Q♥",
+      "7♥"
+     ]
+    },
+    {
+     "quien": "Hislop",
+     "cartas": [
+      "9♠",
+      "8♠"
+     ]
+    }
+   ],
+   "nota": "all-in y color ♥️"
+  },
+  {
+   "tipo": "dato",
+   "frase": "En la misma serie, Maria Hernandez cobró **US$22.361** y Jason Rocha **US$11.244**",
+   "nota": "más festejos 👏"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Con qué mano cerraste el año?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ]
+}
