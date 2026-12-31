@@ -235,4 +235,20 @@ function santiago() {
   [1120, 1160].forEach((y, i) => { for (let x = 40 + i * 70; x < 1080; x += 230) o += r(x, y, 90, 6, '#fdf6e6', 3); });
   return o;
 }
-module.exports = { santiago, sanjose, camaras, viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
+/* Sídney al atardecer, con la bahía, el puente de arco y las velas del teatro */
+function sidney() {
+  let o = `<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f2a"/><stop offset=".44" stop-color="#0f5a73"/><stop offset=".63" stop-color="#f2733f"/><stop offset=".74" stop-color="#ffd36a"/></linearGradient></defs>` + r(0, 0, 1080, 1350, 'url(#c)');
+  o += `<circle cx="540" cy="930" r="105" fill="#fdf6e6"/>`;
+  // puente de arco
+  o += `<g fill="none" stroke="#0a2f3c"><path d="M470 985 Q770 590 1070 985" stroke-width="18"/><path d="M500 985 Q770 660 1040 985" stroke-width="7"/></g>`;
+  for (let x = 540; x <= 1000; x += 46) { const t = (x - 470) / 600; o += r(x, 985 - 790 * t * (1 - t), 5, 790 * t * (1 - t), '#0a2f3c'); }
+  o += r(440, 955, 640, 16, '#0a2f3c') + r(455, 900, 34, 110, '#0a4659') + r(1050, 900, 30, 110, '#0a4659');
+  // velas del teatro
+  [[60, 250, 190], [160, 290, 150], [262, 240, 110]].forEach(([x, h, w]) => { o += `<path d="M${x} 990 Q${x + 20} ${990 - h} ${x + w} ${990 - h - 20} Q${x + w - 20} ${990 - h * 0.45} ${x + w} 990Z" fill="#fdf6e6" stroke="#d9d2c0" stroke-width="6"/>`; });
+  o += r(40, 985, 420, 30, '#d9d2c0', 4);
+  // bahía
+  o += r(0, 1010, 1080, 340, '#00899e') + r(0, 1064, 1080, 286, '#00abc9');
+  [1030, 1048, 1090].forEach((y, i) => { for (let x = 40 + i * 70; x < 1080; x += 230) o += r(x, y, 90, 6, '#fdf6e6', 3); });
+  return o;
+}
+module.exports = { sidney, santiago, sanjose, camaras, viena, praga, puntacana, buenosaires, nasau, vegas, rosario, nuevayork, campeones };
