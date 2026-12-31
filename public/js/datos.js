@@ -101,6 +101,7 @@ window.WS_DATOS = {
   ],
   noticias: [
     { titulo: "ACR Poker se queda sin buena parte de su equipo de profesionales", fecha: "30/12/2026", minutos: 2, url: "/notas/acr-equipo-profesionales.html", foto: "/img/vigia-avatar.png" },
+    { titulo: "Ronda de campeones, el último GGMillion$ del año y un peruano arriba en Hanoi", fecha: "30/12/2026", minutos: 2, url: "/notas/ronda-de-campeones-fin-de-ano.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Ronda de campeones, un chileno festeja y Brasil se lleva el GGMasters", fecha: "29/12/2026", minutos: 3, url: "/notas/ronda-de-campeones-navidad.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Costa Rica Poker Festival, US$200.000 garantizados en febrero", fecha: "29/12/2026", minutos: 2, url: "/notas/costa-rica-poker-festival-2027.html", foto: "/img/vigia-avatar.png" },
     { titulo: "WPT Global frenó unas 9.300 cuentas y admitió que repartía menos tréboles", fecha: "29/12/2026", minutos: 2, url: "/notas/wpt-global-bots-treboles.html", foto: "/img/vigia-avatar.png" },
