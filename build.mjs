@@ -110,7 +110,7 @@ ${FICHAS}
 <div id="contenido">
 ${cuerpo}
 </div>
-<footer><div class="wrap"><img class="logo-pie" src="/img/logo.svg" width="211" height="48" alt="WABI SABI POKER"><a href="https://www.instagram.com/${C.instagram}" target="_blank" rel="noopener">@${C.instagram}</a></div></footer>
+<footer><div class="wrap"><img class="logo-pie" src="/img/logo.svg" width="211" height="48" alt="WABI SABI POKER"><div class="pie-links"><a href="https://www.instagram.com/${C.instagram}" target="_blank" rel="noopener">@${C.instagram}</a><a href="https://clubgg.app.link/xg5zPtuNl9b" target="_blank" rel="sponsored noopener">Club GG</a></div></div></footer>
 <script src="/js/datos.js"></script>
 <script src="/js/idiomas.js"></script>
 <script src="/js/render.js"></script>
