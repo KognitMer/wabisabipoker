@@ -1,0 +1,40 @@
+{
+ "caption": "🏆 Ronda de campeones\n\nFestejo mexicano y un cuarto puesto argentino de peso en el festival del WPT en Las Vegas 🇲🇽🇦🇷\n\n¿Conocías estos resultados? Te leo 👇\n\n📲 Mandáselo a ese amigo que banca a los latinos\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #wpt #lasvegas #pokerlatino #campeones\n\n📖 Field: total de inscriptos",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡campeones!",
+   "titulo": "Latinos en el Wynn",
+   "texto": "Los otros torneos del WPT en Las Vegas",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "El mexicano Edgar Moreno ganó el Turbo de US$600 y cobró **US$19.909**",
+   "nota": "festejo de México 🇲🇽"
+  },
+  {
+   "tipo": "dato",
+   "frase": "El argentino Alan Ferraro fue cuarto entre 1.239 entradas y se llevó **US$217.242**",
+   "nota": "el premio más grande de su carrera 🇦🇷"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Clemen Deng repitió en el Eight-Max de US$10.500, ahora por **US$250.000**",
+   "nota": "dos años seguidos 🔁"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Justin Smith ganó el Mystery Bounty de US$1.600 y cobró **US$234.280**",
+   "nota": "en un field de 1.476 entradas 🎁"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Qué resultado te gustó más?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ]
+}

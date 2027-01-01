@@ -1,0 +1,40 @@
+{
+ "caption": "🤯 Ganó US$10 millones y todavía no le alcanza\n\nJumalon, campeón del mundo, necesita tres cobros para jugar el cierre del PGT (PokerGO Tour, un circuito de entradas altas). Un freeroll es un torneo sin costo de entrada.\n\n¿Te parece justa la regla? 👇\n\n📲 Mandáselo a ese amigo que discute todas las reglas\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokergotour #lasvegas #wsop",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡insólito!",
+   "titulo": "Ni con US$10 millones",
+   "texto": "El campeón del mundo, sin lugar asegurado",
+   "ciudad": "vegas",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "El cierre del PGT es un torneo sin entrada con **US$500.000** en premios, el 11 y 12 de enero",
+   "nota": "en Las Vegas 🌵"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Para jugarlo hay que estar entre los mejores 40 y tener **cuatro cobros** en la temporada",
+   "nota": "los puntos solos no alcanzan 🧮"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Jumalon iba 14.º al 21 de diciembre, pero con **un solo cobro**, el del Main de la WSOP",
+   "nota": "le faltan tres ⏳"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Su chance son seis torneos del **4 al 9 de enero**, y tendría que cobrar en tres",
+   "nota": "última oportunidad 🔥"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Es justa la regla?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ]
+}
