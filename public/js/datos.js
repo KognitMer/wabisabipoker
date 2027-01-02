@@ -100,6 +100,7 @@ window.WS_DATOS = {
     { nombre: "KK Poker", logo: "/img/salas/kkpoker.png", fondo: "#ffffff", url: "https://kkpoker.club/AA88KK" }
   ],
   noticias: [
+    { titulo: "Dzivielevski manda en Latinoamérica en el ranking GPI, mirá quién lidera en tu país", fecha: "01/01/2027", minutos: 2, url: "/notas/gpi-2026-latinoamerica.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Jumalon ganó US$10 millones y todavía no le alcanza para jugar el cierre del PGT", fecha: "01/01/2027", minutos: 2, url: "/notas/pgt-championship-jumalon.html", foto: "/img/vigia-avatar.png" },
     { titulo: "ACR Poker se queda sin buena parte de su equipo de profesionales", fecha: "30/12/2026", minutos: 2, url: "/notas/acr-equipo-profesionales.html", foto: "/img/vigia-avatar.png" },
     { titulo: "Ronda de campeones, el último GGMillion$ del año y un peruano arriba en Hanoi", fecha: "30/12/2026", minutos: 2, url: "/notas/ronda-de-campeones-fin-de-ano.html", foto: "/img/vigia-avatar.png" },
