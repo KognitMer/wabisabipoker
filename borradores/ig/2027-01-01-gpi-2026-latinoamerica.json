@@ -1,0 +1,70 @@
+{
+ "caption": "🌎 ¿Quién manda en tu país?\n\nDzivielevski lidera a Latinoamérica en el GPI (Global Poker Index, un ranking por puntos de torneos), con datos al 23 de diciembre 🇧🇷\n\n¿Qué jugador de tu país seguís? 👇\n\n📲 Mandáselo a ese amigo que banca a los suyos\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #gpi #pokerlatino #rankingpoker",
+ "banderas": {
+  "Dzivielevski": "brasil",
+  "Toro Henao": "colombia",
+  "Nacho Barbero": "argentina",
+  "Gerardo Rodríguez": "peru",
+  "Nick Yunis": "chile",
+  "Diego Ponce": "mexico",
+  "Hernán Novick": "uruguay"
+ },
+ "laminas": [
+  {
+   "tipo": "portada",
+   "grito": "¡ranking!",
+   "titulo": "Los latinos del año",
+   "texto": "Quién lidera en cada país",
+   "fondo": "instagram/fotos/portada-campeones.jpg",
+   "arriba": true
+  },
+  {
+   "tipo": "dato",
+   "frase": "Dzivielevski encabeza la región con **3.462,84 puntos** y es 44 del mundo",
+   "nota": "Brasil arriba de todos"
+  },
+  {
+   "tipo": "dato",
+   "frase": "Segundo está Toro Henao con **3.008,10** y tercero Nacho Barbero con **2.840,71**",
+   "nota": "el podio latino 🏅"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "También lideran",
+   "filas": [
+    {
+     "quien": "Gerardo Rodríguez",
+     "premio": "2.406,91",
+     "que": "Perú"
+    },
+    {
+     "quien": "Nick Yunis",
+     "premio": "2.369,65",
+     "que": "Chile"
+    },
+    {
+     "quien": "Diego Ponce",
+     "premio": "2.149,83",
+     "que": "México"
+    },
+    {
+     "quien": "Hernán Novick",
+     "premio": "1.645,91",
+     "que": "Uruguay"
+    }
+   ]
+  },
+  {
+   "tipo": "dato",
+   "frase": "Cuentan los **13 mejores resultados** de cada jugador, con datos al 23 de diciembre",
+   "nota": "todavía podía moverse ⏳"
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿A quién seguís vos?",
+   "texto": "Contame en los comentarios 👇",
+   "boton": "📲 Mandáselo a un amigo",
+   "nota": "y seguinos en @elvigiaredactor"
+  }
+ ]
+}
