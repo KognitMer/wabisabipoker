@@ -1,13 +1,14 @@
 {
- "caption": "🤯 Ganó US$10 millones y todavía no le alcanza\n\nJumalon, campeón del mundo, necesita tres cobros para jugar el cierre del PGT (PokerGO Tour, un circuito de entradas altas). Un freeroll es un torneo sin costo de entrada.\n\n¿Te parece justa la regla? 👇\n\n📲 Mandáselo a ese amigo que discute todas las reglas\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n\n#poker #pokergotour #lasvegas #wsop",
+ "caption": "🤯 Ganó US$10 millones y todavía no le alcanza\n\nJumalon, campeón del mundo, necesita tres cobros para jugar el cierre del PGT (PokerGO Tour, un circuito de entradas altas). Un freeroll es un torneo sin costo de entrada.\n\n¿Te parece justa la regla? 👇\n\n📲 Mandáselo a ese amigo que discute todas las reglas\n🔍 Seguí a @elvigiaredactor\n📰 La nota completa está en el blog Wabi Sabi Poker\n📸 Foto de Poker.org\n\n#poker #pokergotour #lasvegas #wsop",
  "laminas": [
   {
    "tipo": "portada",
    "grito": "¡insólito!",
    "titulo": "Ni con US$10 millones",
    "texto": "El campeón del mundo, sin lugar asegurado",
-   "ciudad": "vegas",
-   "arriba": true
+   "arriba": true,
+   "fondo": "instagram/fotos/portada-jumalon.jpg",
+   "aire": 260
   },
   {
    "tipo": "dato",
